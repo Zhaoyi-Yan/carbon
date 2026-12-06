@@ -286,6 +286,7 @@ def agent(observation, configuration):
     bullet_speed = me["bulletSpeed"]
     bullets = observation["bullets"]
     own = sum(b["ownerId"] == me["id"] for b in bullets)
+    duel = len(observation["players"]) == 2
     zone = observation["zone"]
     target_paths = []
     muzzle_threats = []
@@ -389,6 +390,9 @@ def agent(observation, configuration):
         if is_bank:
             tolerance = min(tolerance, 0.055)
 
+    # A point waypoint is a poor destination in a duel with a clear shot:
+    # in safe space a scout can kite, instead of braking at its own coordinates.
+    skirmish = duel and target is not None and not is_bank and margin > 48 and now < zone["endSeconds"] - 2
     for move in (-1.0, 0.0, 1.0):
         for turn in possible:
             px, py, a = x, y, heading
@@ -417,12 +421,18 @@ def agent(observation, configuration):
                             storm += 5.0
                 if i == 0 and can_fire and (now < zone["endSeconds"] - 2.5 or gap < 80.0):
                     aligned = min(abs(angle_diff(a, aim)), abs(angle_diff(heading + applied * 0.25, aim)))
+                    shot_heading = a
+                    if duel:
+                        # Twelve physical frames have elapsed since the last trigger.
+                        # A ready gun fires on the first physics frame of this action.
+                        shot_heading = heading + applied * 0.25
+                        aligned = abs(angle_diff(shot_heading, aim))
                     if aligned <= tolerance and (not is_bank or abs(move) < 0.1):
                         if is_bank or world.clear(bx, by, shot_x, shot_y, SHELL):
                             cutoff = 82 if is_bank else min(76, max(39, gap * 0.52))
-                            _, obstacle, _ = world.cast(bx, by, cos(a), sin(a), cutoff, SHELL)
+                            _, obstacle, _ = world.cast(bx, by, cos(shot_heading), sin(shot_heading), cutoff, SHELL)
                             muzzle_safe = (not zone.get("reflectBullets") or not zone["active"] or
-                                           world.margin(bx + cos(a) * cutoff, by + sin(a) * cutoff, ring[0]) > SHELL)
+                                           world.margin(bx + cos(shot_heading) * cutoff, by + sin(shot_heading) * cutoff, ring[0]) > SHELL)
                             if obstacle is None and muzzle_safe:
                                 shot = True
                                 shot_value = max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
@@ -450,7 +460,18 @@ def agent(observation, configuration):
             if target:
                 cost_aim = abs(angle_diff(a, aim)) * (11.0 if gap < 215 else 5.0)
             urgency = 1.08 if margin < 40 or now > 105 else 0.50
-            score = progress * urgency - facing * 7.0 - risk * 5.4 - storm - spacing - cost_aim + shot_value
+            navigation = 0.0 if skirmish else progress * urgency - facing * 7.0
+            score = navigation - risk * 5.4 - storm - spacing - cost_aim + shot_value
+            if skirmish:
+                predicted_x = ex + vx * LOOK * dt * 0.65
+                predicted_y = ey + vy * LOOK * dt * 0.65
+                separation = hypot(px - predicted_x, py - predicted_y)
+                score -= 0.67 * max(0.0, 175.0 - separation)
+                score -= 0.20 * max(0.0, separation - 235.0)
+                score -= 14.0 * abs(angle_diff(a, aim))
+                # Crossing the line of sight forces the other hull to turn.
+                lateral = abs((px - x) * (ey - y) - (py - y) * (ex - x)) / max(1.0, gap)
+                score += 0.20 * lateral
             if target and gap < 140 and margin > 60 and now < 105:
                 score += min(0.0, hypot(px - ex, py - ey) - 105) * 0.18
             if now >= 113.0:

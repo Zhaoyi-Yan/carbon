@@ -12,6 +12,10 @@
 | [v6-tree-guard-batch](https://github.com/Zhaoyi-Yan/carbon/blob/v6-tree-guard-batch/submission.py) | 线上 yan-v3，护树时改换种植点或由空载采集员协防，CPU 批量采样 | 对冻结的 yan-v2 四图换边 5 胜 3 负，平均领先 176.63。[八局与提交记录](analysis/arena/yan-v3-qualification.md) |
 | [v7-claude-style](https://github.com/Zhaoyi-Yan/carbon/blob/v7-claude-style/submission.py) | 维护者提交的 yan-v4，Claude 本地最终版 | 对 yan-v3 三图换边 5 胜 1 负，平均领先 1042.18。[对局记录](ARENA.md) |
 
+## 坦克混战
+
+2026-12-06 本地采用 [YanTank-v2](experiments/tanks/yan_tank_v2.py)，标签 `tanks-v2`。相对线上冻结版 `tanks-v1-baseline`，最终候选在 24 张新图交换出生位。双人局胜负 8–8。四人、六人局分别有 12/16、10/16 场排在指定 v1 前。保留全部败局、单侧失利和超时测量。线上状态以维护者部署为准。[实验记录](experiments/tanks/iteration-v2.md)
+
 ## yan-v5 与 yan-v6
 
 线上 yan-v5 以标签 v8-yan-v5-multistyle 冻结。旧版 yan-v6 在六张新图换边 6 胜 6 负，场均分差 −41.54。[旧版实验](experiments/v6/README.md)
