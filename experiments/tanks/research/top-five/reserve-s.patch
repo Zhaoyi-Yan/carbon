@@ -1,0 +1,67 @@
+--- yan_tank_v3.py
++++ reserve-s.py
+@@ -1 +1 @@
+-"""YanTank-v3. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
+@@ -14 +14 @@
+-MELEE_TYPE = "barrage"
++MELEE_TYPE = "scout"
+@@ -68,0 +69 @@
++        self.shelter, self.shelter_tick = None, -100
+@@ -177,0 +179,21 @@
++
++    def find_cover(self, x, y, enemies, zone_scale):
++        # Only consider short, traversable segments. The return route must
++        # stay short enough to beat the next contraction of the arena.
++        sites = [(x, y)] + [(n["x"], n["y"]) for n in self.nodes.values()
++                           if 20 < hypot(n["x"] - x, n["y"] - y) <= 180
++                           and self.center_dist.get(n["id"], inf) < 390]
++        best, result = -inf, (x, y)
++        close = sorted(enemies, key=lambda e: hypot(e["x"] - x, e["y"] - y))[:3]
++        for px, py in sites:
++            if self.margin(px, py, zone_scale) < 45 or not self.clear(x, y, px, py, BODY + 1):
++                continue
++            distance = hypot(px - x, py - y)
++            score = -0.13 * distance - 0.10 * max(0.0, hypot(px - self.cx, py - self.cy) - 200.0)
++            for e in close:
++                gap = hypot(px - e["x"], py - e["y"])
++                if gap < 330 and self.clear(px, py, e["x"], e["y"], SHELL):
++                    score -= 20.0 + 0.30 * (330.0 - gap)
++            if score > best:
++                best, result = score, (px, py)
++        return result
+@@ -339,2 +361,5 @@
+-        if future_margin >= 72 and route <= 2.3 * middle + 120 and middle > 82:
+-            gx, gy = x, y
++        if future_margin >= 75 and route <= 2.0 * middle + 100 and 60 < middle < 290.0:
++            if tick - world.shelter_tick >= 36 or world.shelter is None:
++                world.shelter = world.find_cover(x, y, enemies, safe_scale(zone, now + 7))
++                world.shelter_tick = tick
++            gx, gy = world.shelter
+@@ -383 +408,4 @@
+-    can_fire = target is not None and own < me["maxBullets"] and tick - _last_fire >= 12
++    # Observations span four engine ticks. A held trigger fires on the
++    # first eligible physics step, including the middle of a decision.
++    fire_step = max(1, _last_fire + 10 - tick)
++    can_fire = target is not None and own < me["maxBullets"] and fire_step <= 4
+@@ -425,7 +453,2 @@
+-                    aligned = min(abs(angle_diff(a, aim)), abs(angle_diff(heading + applied * 0.25, aim)))
+-                    shot_heading = a
+-                    if duel:
+-                        # Twelve physical frames have elapsed since the last trigger.
+-                        # A ready gun fires on the first physics frame of this action.
+-                        shot_heading = heading + applied * 0.25
+-                        aligned = abs(angle_diff(shot_heading, aim))
++                    shot_heading = heading + applied * fire_step / 4
++                    aligned = abs(angle_diff(shot_heading, aim))
+@@ -464,0 +488,2 @@
++            if melee and (not target or margin < 85):
++                urgency = max(urgency, 0.8)
+@@ -476,0 +502,4 @@
++            if target and melee and gap > 200 and own >= me["maxBullets"] - 2:
++                if shot:
++                    score -= 16.0
++                    shot = False
+@@ -487 +516 @@
+-        _last_fire = tick
++        _last_fire = tick + fire_step

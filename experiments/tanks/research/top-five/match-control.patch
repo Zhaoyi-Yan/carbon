@@ -1,0 +1,251 @@
+--- yan_tank_v3.py
++++ match-control.py
+@@ -1 +1 @@
+-"""YanTank-v3. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
+@@ -10 +9,0 @@
+-LOOK = 8
+@@ -12,3 +11,3 @@
+-DUEL_RANGE_MIN = 105.0
+-DUEL_RANGE_MAX = DUEL_RANGE_MIN + 60.0
+-MELEE_TYPE = "barrage"
++DUEL_RANGE_MIN = 46.0
++FOUR_TYPE = "barrage"
++MELEE_TYPE = "scout"
+@@ -68,0 +68,4 @@
++        self.goal_node = self.last_waypoint = None
++        self.hunt_tick = -100
++        self.shelter, self.shelter_tick = None, -100
++        self.goal_steps = {}
+@@ -178,0 +182,58 @@
++    def intercept_route(self, x, y, ex, ey, tick):
++        if self.last_waypoint and tick - self.hunt_tick < 12 and hypot(x - self.last_waypoint[0], y - self.last_waypoint[1]) > 18:
++            return self.last_waypoint
++        self.hunt_tick = tick
++        if self.clear(x, y, ex, ey, BODY + 1):
++            self.last_waypoint = (ex, ey)
++            return self.last_waypoint
++
++        def anchor(px, py):
++            near = sorted(self.nodes.values(), key=lambda n: (n["x"] - px)**2 + (n["y"] - py)**2)[:8]
++            return next((n for n in near if self.clear(px, py, n["x"], n["y"], BODY + 0.5)), near[0])
++
++        source, goal = anchor(x, y), anchor(ex, ey)
++        if goal["id"] != self.goal_node:
++            self.goal_node, self.goal_steps = goal["id"], {}
++            dist = {self.goal_node: 0.0}
++            queue = [(0.0, self.goal_node)]
++            while queue:
++                cost, nid = heappop(queue)
++                if dist[nid] != cost:
++                    continue
++                n = self.nodes[nid]
++                for oid in n["neighbors"]:
++                    other = self.nodes[oid]
++                    nxt = cost + hypot(n["x"] - other["x"], n["y"] - other["y"])
++                    if nxt < dist.get(oid, inf):
++                        dist[oid], self.goal_steps[oid] = nxt, nid
++                        heappush(queue, (nxt, oid))
++        n = source
++        while n["id"] in self.goal_steps:
++            later = self.nodes[self.goal_steps[n["id"]]]
++            if not self.clear(x, y, later["x"], later["y"], BODY + 1):
++                break
++            n = later
++        self.last_waypoint = n["x"], n["y"]
++        return self.last_waypoint
++
++    def find_cover(self, x, y, enemies, zone_scale):
++        # Only consider short, traversable segments. The return route must
++        # stay short enough to beat the next contraction of the arena.
++        sites = [(x, y)] + [(n["x"], n["y"]) for n in self.nodes.values()
++                           if 20 < hypot(n["x"] - x, n["y"] - y) <= 180
++                           and self.center_dist.get(n["id"], inf) < 390]
++        best, result = -inf, (x, y)
++        close = sorted(enemies, key=lambda e: hypot(e["x"] - x, e["y"] - y))[:3]
++        for px, py in sites:
++            if self.margin(px, py, zone_scale) < 45 or not self.clear(x, y, px, py, BODY + 1):
++                continue
++            distance = hypot(px - x, py - y)
++            score = -0.13 * distance - 0.10 * max(0.0, hypot(px - self.cx, py - self.cy) - 200.0)
++            for e in close:
++                gap = hypot(px - e["x"], py - e["y"])
++                if gap < 330 and self.clear(px, py, e["x"], e["y"], SHELL):
++                    score -= 20.0 + 0.30 * (330.0 - gap)
++            if score > best:
++                best, result = score, (px, py)
++        return result
++
+@@ -268,0 +330,3 @@
++    field_size = len(observation["players"])
++    heads_up = field_size == 2
++    horizon = 8
+@@ -276 +340 @@
+-        opening_type = DUEL_TYPE if len(observation["players"]) == 2 else MELEE_TYPE
++        opening_type = {2: DUEL_TYPE, 4: FOUR_TYPE, 6: MELEE_TYPE}[field_size]
+@@ -291 +355,2 @@
+-    duel = len(observation["players"]) == 2
++    duel = len(enemies) == 1 and field_size != 4
++    kite = heads_up and speed > 1.12 * enemies[0]["moveSpeed"]
+@@ -292,0 +358 @@
++    lane_threats = []
+@@ -294,0 +361,7 @@
++    shell_count = defaultdict(int)
++    latest_shell = {}
++    cooldown = observation["rules"]["fireCooldown"]
++    for b in bullets:
++        owner = b["ownerId"]
++        shell_count[owner] += 1
++        latest_shell[owner] = min(latest_shell.get(owner, cooldown), b["age"])
+@@ -312 +385 @@
+-        if distance < 210 and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
++        if (field_size == 4 or kite or shell_count[ident] < enemy["maxBullets"]) and distance < (240 if heads_up and not kite else 210) and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
+@@ -314 +387,6 @@
+-                muzzle_threats.append((ex, ey, cos(enemy["angle"]), sin(enemy["angle"]), enemy["bulletSpeed"]))
++                ux, uy = cos(enemy["angle"]), sin(enemy["angle"])
++                delay = max(0.0, cooldown - latest_shell.get(ident, cooldown))
++                if heads_up and not kite:
++                    muzzle_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"], delay))
++                else:
++                    lane_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"]))
+@@ -339 +417 @@
+-        if future_margin >= 72 and route <= 2.3 * middle + 120 and middle > 82:
++        if field_size == 6 and future_margin >= 95 and route <= 1.9 * middle + 100 and 85 < middle < 340:
+@@ -340,0 +419,5 @@
++        elif field_size == 4 and future_margin >= 75 and route <= 2.0 * middle + 100 and 60 < middle < 290:
++            if tick - world.shelter_tick >= 36 or world.shelter is None:
++                world.shelter = world.find_cover(x, y, enemies, safe_scale(zone, now + 7))
++                world.shelter_tick = tick
++            gx, gy = world.shelter
+@@ -352,0 +436,6 @@
++    if heads_up and not kite and target is None and margin > 100 and now < 92:
++        rival = enemies[0]
++        if middle < 145.0 or hypot(rival["x"] - x, rival["y"] - y) < 395:
++            wx, wy = world.intercept_route(x, y, rival["x"], rival["y"], tick)
++            if world.margin(wx, wy, safe_scale(zone, now + 4.0)) > 60.0:
++                gx, gy = wx, wy
+@@ -359,2 +448,2 @@
+-    ring = [safe_scale(zone, now + dt * (i + 1)) for i in range(LOOK)]
+-    hazards = [[] for _ in range(LOOK)]
++    ring = [safe_scale(zone, now + dt * (i + 1)) for i in range(horizon)]
++    hazards = [[] for _ in range(horizon)]
+@@ -364 +453 @@
+-        if bs < 1 or hypot(bx - x, by - y) > (bs + speed) * LOOK * dt + 33:
++        if bs < 1 or hypot(bx - x, by - y) > (bs + speed) * horizon * dt + 33:
+@@ -368 +457 @@
+-        near_ring = zone.get("reflectBullets") and inside and world.margin(bx, by, ring[-1]) < bs * LOOK * dt + radius
++        near_ring = zone.get("reflectBullets") and inside and world.margin(bx, by, ring[-1]) < bs * horizon * dt + radius
+@@ -370 +459 @@
+-        for i in range(LOOK):
++        for i in range(horizon):
+@@ -380,0 +470,16 @@
++    # A rival can fire between two observations. Reserve space for a plausible
++    # first shot only where its path intersects ours at the same game time.
++    pending_shots = [[] for _ in range(horizon)]
++    for ex0, ey0, ux, uy, shell_speed, delay in muzzle_threats:
++        max_reach = 38.0 + shell_speed * dt * horizon
++        clear_to = world.cast(ex0, ey0, ux, uy, max_reach, SHELL)[0]
++        for i in range(horizon):
++            end = dt * (i + 1) - delay
++            if end <= 0:
++                continue
++            start_dist = 38.0 + shell_speed * max(0.0, end - dt)
++            end_dist = min(clear_to, 38.0 + shell_speed * end)
++            if end_dist <= start_dist:
++                break
++            pending_shots[i].append((ex0 + start_dist * ux, ey0 + start_dist * uy,
++                                     ex0 + end_dist * ux, ey0 + end_dist * uy))
+@@ -383 +488,3 @@
+-    can_fire = target is not None and own < me["maxBullets"] and tick - _last_fire >= 12
++    fire_step = max(1, _last_fire + 10 - tick) if field_size == 4 else 1
++    gun_ready = fire_step <= 4 if field_size == 4 else tick - _last_fire >= 12
++    can_fire = target is not None and own < me["maxBullets"] and gun_ready
+@@ -391 +498,5 @@
+-        tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
++        tolerance = min(0.42, 0.020 + 17.0 / max(36.0, gap - 35.0))
++        if field_size == 4 or kite:
++            tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
++            if melee and gap > 200 and own >= me["maxBullets"] - 2:
++                can_fire = False
+@@ -395,2 +506 @@
+-    # A point waypoint is a poor destination in a duel with a clear shot:
+-    # in safe space a scout can kite, instead of braking at its own coordinates.
++    # With one opponent left, use its predicted position as the approach target.
+@@ -405 +515 @@
+-            for i in range(LOOK):
++            for i in range(horizon):
+@@ -416 +526 @@
+-                        weight = 1.0 - 0.065 * i
++                        weight = 1.0 - 0.52 * i / horizon
+@@ -417,0 +528,4 @@
++                for hx, hy, tx, ty in pending_shots[i]:
++                    d2 = sweep_distance2(bx - tx, by - ty, px - hx, py - hy)
++                    if d2 < 26.0 ** 2:
++                        risk += (26.0 - sqrt(d2)) * 0.45
+@@ -427,4 +541,3 @@
+-                    if duel:
+-                        # Twelve physical frames have elapsed since the last trigger.
+-                        # A ready gun fires on the first physics frame of this action.
+-                        shot_heading = heading + applied * 0.25
++                    if duel or field_size == 4:
++                        # Evaluate heading at the actual physics step of the trigger.
++                        shot_heading = heading + applied * fire_step * 0.25
+@@ -440 +553 @@
+-                                shot_value = max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
++                                shot_value = (16.0 if gap < 95.0 and field_size != 4 and not kite else 0.0) + max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
+@@ -450,3 +563,3 @@
+-            for enemy_record, vx, vy in target_paths:
+-                d = hypot(px - enemy_record["x"] - vx * dt * LOOK * 0.55,
+-                          py - enemy_record["y"] - vy * dt * LOOK * 0.55)
++            for enemy_record, other_vx, other_vy in target_paths:
++                d = hypot(px - enemy_record["x"] - other_vx * dt * horizon * 0.55,
++                          py - enemy_record["y"] - other_vy * dt * horizon * 0.55)
+@@ -454,2 +567,2 @@
+-                    spacing += (78 - d) * (0.42 if len(enemies) > 1 else 0.29)
+-            for ex0, ey0, ux, uy, shell_speed in muzzle_threats:
++                    spacing += (78 - d) * (0.42 if melee else (0.29 if field_size == 4 or kite else 0.08))
++            for ex0, ey0, ux, uy, shell_speed in lane_threats:
+@@ -459 +572 @@
+-                if 10 < along < 42 + shell_speed * LOOK * dt:
++                if 10 < along < 42 + shell_speed * horizon * dt:
+@@ -464,0 +578,2 @@
++            if field_size == 4 and melee and (not target or margin < 85):
++                urgency = max(urgency, 0.8)
+@@ -465,0 +581,5 @@
++            if field_size == 6 and melee and target and margin > 65:
++                # Leave the direct line while the attacker's hull is turning.
++                projected_distance = hypot(px - ex, py - ey)
++                lateral = abs((px - x) * (ey - y) - (py - y) * (ex - x)) / max(1.0, gap)
++                navigation += 0.30 * lateral + 0.35 * min(0.0, projected_distance - 135.0)
+@@ -468,2 +588,4 @@
+-                predicted_x = ex + vx * LOOK * dt * 0.65
+-                predicted_y = ey + vy * LOOK * dt * 0.65
++                # A rival turning away leaves a brief opening for a close pass.
++                facing_us = abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"]))
++                predicted_x = ex + vx * horizon * dt * 0.65
++                predicted_y = ey + vy * horizon * dt * 0.65
+@@ -471,3 +593,12 @@
+-                score -= 0.67 * max(0.0, DUEL_RANGE_MIN - separation)
+-                score -= 0.20 * max(0.0, separation - DUEL_RANGE_MAX)
+-                score -= 14.0 * abs(angle_diff(a, aim))
++                lower = 105.0 if kite else DUEL_RANGE_MIN
++                score -= 0.67 * max(0.0, lower - separation)
++                if kite:
++                    score -= 0.20 * max(0.0, separation - 165.0)
++                    score -= 14.0 * abs(angle_diff(a, aim))
++                elif heads_up:
++                    score -= 0.80 * max(0.0, separation - 81.0)
++                    score -= 14.0 * abs(angle_diff(a, aim))
++                else:
++                    high = 58.0 if facing_us > 0.65 or shell_count[enemy["id"]] >= enemy["maxBullets"] else 95.0
++                    score -= 1.35 * max(0.0, separation - high)
++                    score -= 24.0 * abs(angle_diff(a, aim))
+@@ -476,2 +607,3 @@
+-                score += 0.20 * lateral
+-            if target and gap < 140 and margin > 60 and now < 105:
++                lateral_weight = 0.20 if heads_up else (0.42 if facing_us < 0.65 else 0.05)
++                score += lateral_weight * lateral
++            if (not duel or kite) and target and gap < 140 and margin > 60 and now < 105:
+@@ -487 +619 @@
+-        _last_fire = tick
++        _last_fire = tick + fire_step if field_size == 4 else tick
