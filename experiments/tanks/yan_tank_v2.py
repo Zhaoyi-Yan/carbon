@@ -8,7 +8,8 @@ BODY = 16.0
 SHELL = 5.0
 BIN = 96
 LOOK = 8
-BATTLE_TYPE = "scout"
+DUEL_TYPE = "scout"
+MELEE_TYPE = "barrage"
 
 _world = None
 _history = {}
@@ -269,9 +270,12 @@ def agent(observation, configuration):
         _world = World(observation["map"], observation["zone"])
         _history = {}
         _last_fire = -100
-    if observation["phase"] == "preparation" and me["canChangeTankType"] and me["tankType"] != BATTLE_TYPE:
-        return {"tankType": BATTLE_TYPE}
-    if observation["phase"] == "preparation" or not me["alive"]:
+    if observation["phase"] == "preparation":
+        opening_type = DUEL_TYPE if len(observation["players"]) == 2 else MELEE_TYPE
+        if me["canChangeTankType"] and me["tankType"] != opening_type:
+            return {"tankType": opening_type}
+        return {}
+    if not me["alive"]:
         return {}
     world = _world
     enemies = [p for p in observation["players"] if p["alive"] and p["id"] != me["id"]]
@@ -324,7 +328,14 @@ def agent(observation, configuration):
     radius = max(0.0, min(155.0, (107.0 - now) * 5.0))
     pickup = observation["capacityPickup"]
     collect = pickup["available"] and (not target or middle < 32)
-    if collect:
+    # In a melee, leave the center to opponents while the outer corridors
+    # still have enough room to wait and a short route back into the ring.
+    melee = len(enemies) >= 2
+    if melee:
+        future_margin = world.margin(x, y, safe_scale(zone, now + 5.0))
+        if future_margin >= 72 and route <= 2.3 * middle + 120 and middle > 82:
+            gx, gy = x, y
+    elif collect:
         if middle <= 15:
             gx, gy = x, y
     elif not must_center and middle < radius:
