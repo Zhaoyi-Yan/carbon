@@ -21,3 +21,5 @@ shasum -a 256 /tmp/type-as.py
 ```sh
 python fit_prior.py --manifest ../../results/top-five/prior-training.json --reader /path/to/read_replay.py --candidate /tmp/prior-v3.py --replays /path/to/replays --output /tmp/combat-trees.json
 ```
+
+日志中的短名 `v4` 是第一份冻结候选 A，`v4b` 是第二份冻结候选 B。两者均有可单独重建的补丁，与 v3 的全部对抗、混合场和外部对照均按文件 SHA 核对。

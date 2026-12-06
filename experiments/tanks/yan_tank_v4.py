@@ -9,7 +9,7 @@ SHELL = 5.0
 BIN = 96
 DUEL_TYPE = "scout"
 DUEL_RANGE_MIN = 46.0
-FOUR_TYPE = "barrage"
+FOUR_TYPE = "sniper"
 MELEE_TYPE = "scout"
 
 _world = None
@@ -353,6 +353,7 @@ def agent(observation, configuration):
     bullets = observation["bullets"]
     own = sum(b["ownerId"] == me["id"] for b in bullets)
     duel = len(enemies) == 1 and field_size != 4
+    faster_hull = heads_up and speed > 1.12 * enemies[0]["moveSpeed"]
     zone = observation["zone"]
     lane_threats = []
     target_paths = []
@@ -387,6 +388,8 @@ def agent(observation, configuration):
                 delay = max(0.0, cooldown - latest_shell.get(ident, cooldown))
                 if heads_up:
                     muzzle_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"], delay))
+                    if faster_hull:
+                        lane_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"]))
                 else:
                     lane_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"]))
         fx, fy = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.82)
@@ -432,7 +435,7 @@ def agent(observation, configuration):
             gx += (x - gx) * radius / middle
             gy += (y - gy) * radius / middle
 
-    if heads_up and target is None and margin > 100 and now < 92:
+    if heads_up and not faster_hull and target is None and margin > 100 and now < 92:
         rival = enemies[0]
         if middle < 145.0 or hypot(rival["x"] - x, rival["y"] - y) < 395:
             wx, wy = world.intercept_route(x, y, rival["x"], rival["y"], tick)
@@ -589,8 +592,15 @@ def agent(observation, configuration):
                 predicted_x = ex + vx * horizon * dt * 0.65
                 predicted_y = ey + vy * horizon * dt * 0.65
                 separation = hypot(px - predicted_x, py - predicted_y)
-                score -= 0.67 * max(0.0, DUEL_RANGE_MIN - separation)
-                if heads_up:
+                lower = DUEL_RANGE_MIN
+                if faster_hull and facing_us < 0.85 and shell_count[enemy["id"]] < enemy["maxBullets"]:
+                    lower = 100.0
+                score -= 0.67 * max(0.0, lower - separation)
+                if faster_hull:
+                    upper = lower + 50.0
+                    score -= 0.42 * max(0.0, separation - upper)
+                    score -= 14.0 * abs(angle_diff(a, aim))
+                elif heads_up:
                     score -= 0.80 * max(0.0, separation - 81.0)
                     score -= 14.0 * abs(angle_diff(a, aim))
                 else:
