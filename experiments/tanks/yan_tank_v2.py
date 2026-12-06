@@ -1,0 +1,454 @@
+"""YanTank-v2. Standalone entry point for the Python Tanks Arena."""
+
+from collections import defaultdict
+from heapq import heappop, heappush
+from math import atan2, cos, hypot, inf, pi, sin, sqrt
+
+BODY = 16.0
+SHELL = 5.0
+BIN = 96
+LOOK = 8
+BATTLE_TYPE = "scout"
+
+_world = None
+_history = {}
+_last_fire = -100
+
+
+def clamp(value, low=-1.0, high=1.0):
+    return max(low, min(high, value))
+
+
+def angle_diff(a, b):
+    return (a - b + pi) % (2 * pi) - pi
+
+
+def nearest(ax, ay, ux, uy, length, x, y):
+    foot = clamp((x - ax) * ux + (y - ay) * uy, 0.0, length)
+    return ax + foot * ux, ay + foot * uy
+
+
+def sweep_distance2(x, y, px, py):
+    dx, dy = x - px, y - py
+    length2 = dx * dx + dy * dy
+    if not length2:
+        return x * x + y * y
+    t = clamp(-(px * dx + py * dy) / length2, 0.0, 1.0)
+    return (px + dx * t) ** 2 + (py + dy * t) ** 2
+
+
+class World:
+    def __init__(self, arena_map, zone):
+        self.cx = zone["cx"]
+        self.cy = zone["cy"]
+        self.walls = []
+        self.bins = defaultdict(list)
+        for w in arena_map["walls"]:
+            ax, ay, bx, by = (w[key] for key in ("x1", "y1", "x2", "y2"))
+            length = hypot(bx - ax, by - ay)
+            if length <= 1e-6:
+                continue
+            index = len(self.walls)
+            self.walls.append((ax, ay, (bx - ax) / length, (by - ay) / length, length))
+            for cell in self.cells(ax, ay, bx, by, BODY + SHELL + 2):
+                self.bins[cell].append(index)
+        self.planes = []
+        outline = arena_map["outline"]
+        for p, q in zip(outline, outline[1:] + outline[:1]):
+            ax, ay = p["x"], p["y"]
+            dx, dy = q["x"] - ax, q["y"] - ay
+            length = hypot(dx, dy)
+            nx, ny = -dy / length, dx / length
+            half = (self.cx - ax) * nx + (self.cy - ay) * ny
+            self.planes.append((nx, ny, half) if half > 0 else (-nx, -ny, -half))
+        self.nodes = {node["id"]: node for node in arena_map["nodes"]}
+        self.center_dist, self.toward_center = self.center_routes()
+
+    @staticmethod
+    def cells(x, y, bx, by, padding=0.0):
+        x0, x1 = int((min(x, bx) - padding) // BIN), int((max(x, bx) + padding) // BIN)
+        y0, y1 = int((min(y, by) - padding) // BIN), int((max(y, by) + padding) // BIN)
+        return ((ix, iy) for ix in range(x0, x1 + 1) for iy in range(y0, y1 + 1))
+
+    def nearby(self, x, y, bx, by):
+        ids = self.bins.get((int(x // BIN), int(y // BIN)), ())
+        if int(x // BIN) == int(bx // BIN) and int(y // BIN) == int(by // BIN):
+            return ids
+        return {i for cell in self.cells(x, y, bx, by) for i in self.bins.get(cell, ())}
+
+    def cast(self, x, y, dx, dy, limit, radius):
+        """First contact of a moving disc against wall faces and endpoints."""
+        best = limit + 1e-5
+        normal = None
+        wall = None
+        for index in self.nearby(x, y, x + dx * limit, y + dy * limit):
+            ax, ay, ux, uy, length = self.walls[index]
+            rx, ry = x - ax, y - ay
+            cross = ux * ry - uy * rx
+            cross_v = ux * dy - uy * dx
+            side = 1 if cross >= 0.0 else -1
+            if cross_v * side < -1e-8:
+                t = (side * radius - cross) / cross_v
+                projection = (rx + t * dx) * ux + (ry + t * dy) * uy
+                if -1e-7 <= t < best and 0.0 <= projection <= length:
+                    best, normal, wall = max(0.0, t), (-uy * side, ux * side), index
+            if not radius:
+                continue
+            for px, py in ((rx, ry), (rx - ux * length, ry - uy * length)):
+                along = px * dx + py * dy
+                if along >= 0.0 or -along - radius >= best:
+                    continue
+                remaining = radius * radius - (px * px + py * py - along * along)
+                if remaining < 0.0:
+                    continue
+                t = -along - sqrt(remaining)
+                if -1e-7 <= t < best:
+                    best = max(0.0, t)
+                    normal = ((px + t * dx) / radius, (py + t * dy) / radius)
+                    wall = index
+        return best, normal, wall
+
+    def clear(self, x, y, bx, by, radius):
+        dx, dy = bx - x, by - y
+        distance = hypot(dx, dy)
+        return distance < 1e-5 or self.cast(x, y, dx / distance, dy / distance, distance, radius)[1] is None
+
+    def slide(self, x, y, bx, by):
+        for _ in range(2):
+            for i in self.bins.get((int(bx // BIN), int(by // BIN)), ()):
+                ax, ay, ux, uy, length = self.walls[i]
+                px, py = nearest(ax, ay, ux, uy, length, bx, by)
+                dx, dy = bx - px, by - py
+                norm2 = dx * dx + dy * dy
+                if 1e-12 < norm2 < (BODY + 0.04) ** 2:
+                    mult = (BODY + 0.04) / sqrt(norm2)
+                    bx, by = px + dx * mult, py + dy * mult
+        return bx, by
+
+    def margin(self, x, y, scale):
+        return min(scale * half + (x - self.cx) * nx + (y - self.cy) * ny
+                   for nx, ny, half in self.planes)
+
+    def center_routes(self):
+        closest = sorted(self.nodes.values(), key=lambda n: hypot(n["x"] - self.cx, n["y"] - self.cy))[:16]
+        dist, step, queue = {}, {}, []
+        for n in closest:
+            x, y = n["x"], n["y"]
+            if self.clear(x, y, self.cx, self.cy, BODY + 1):
+                d = hypot(x - self.cx, y - self.cy)
+                dist[n["id"]] = d
+                heappush(queue, (d, n["id"]))
+        while queue:
+            d, node_id = heappop(queue)
+            if d != dist[node_id]:
+                continue
+            n = self.nodes[node_id]
+            for other_id in n["neighbors"]:
+                other = self.nodes[other_id]
+                candidate = d + hypot(other["x"] - n["x"], other["y"] - n["y"])
+                if candidate < dist.get(other_id, inf):
+                    dist[other_id] = candidate
+                    step[other_id] = node_id
+                    heappush(queue, (candidate, other_id))
+        return dist, step
+
+    def waypoint(self, x, y):
+        direct = (self.cx, self.cy)
+        if self.clear(x, y, *direct, BODY + 1):
+            return direct, hypot(x - self.cx, y - self.cy)
+        nearby = sorted(self.nodes.values(), key=lambda n: (n["x"] - x) ** 2 + (n["y"] - y) ** 2)[:16]
+        reachable = []
+        for n in nearby:
+            distance = self.center_dist.get(n["id"], inf)
+            if distance < inf and self.clear(x, y, n["x"], n["y"], BODY + 0.55):
+                reachable.append((distance + hypot(n["x"] - x, n["y"] - y), n["id"]))
+        if not reachable:
+            return (nearby[0]["x"], nearby[0]["y"]), inf
+        distance, current = min(reachable)
+        while current in self.toward_center:
+            n = self.nodes[self.toward_center[current]]
+            if not self.clear(x, y, n["x"], n["y"], BODY + 1):
+                break
+            current = n["id"]
+        n = self.nodes[current]
+        return (n["x"], n["y"]), distance
+
+    def bullet_step(self, x, y, vx, vy, dt, radius, ring_scale):
+        speed = hypot(vx, vy)
+        dx, dy = vx / speed, vy / speed
+        left, bounces = speed * dt, 0
+        for _ in range(3):
+            distance, normal, _ = self.cast(x, y, dx, dy, left, radius)
+            # Bound an inside projectile by the inset faces of the next ring.
+            if ring_scale is not None:
+                for nx, ny, half in self.planes:
+                    approach = -(nx * dx + ny * dy)
+                    if approach <= 1e-8:
+                        continue
+                    gap = half * ring_scale + (x - self.cx) * nx + (y - self.cy) * ny - radius
+                    contact = max(0.0, gap / approach)
+                    if contact <= left and contact < distance:
+                        distance, normal = contact, (nx, ny)
+            if normal is None:
+                return x + left * dx, y + left * dy, dx * speed, dy * speed, bounces
+            nx, ny = normal
+            x, y = x + dx * distance + nx * 0.01, y + dy * distance + ny * 0.01
+            dot = dx * nx + dy * ny
+            dx, dy = dx - 2 * dot * nx, dy - 2 * dot * ny
+            left -= distance
+            bounces += 1
+        return x, y, dx * speed, dy * speed, bounces
+
+
+def firing_line(world, x, y, ex, ey, vx, vy, speed, allowance):
+    dx, dy = ex - x, ey - y
+    t = min(1.25, max(0.0, hypot(dx, dy) - 36.0) / speed)
+    for _ in range(3):
+        t = min(1.35, max(0.0, hypot(dx + vx * t, dy + vy * t) - 36.0) / speed)
+    fx, fy = ex + vx * t * allowance, ey + vy * t * allowance
+    if not world.clear(ex, ey, fx, fy, BODY - 2):
+        fx, fy = ex, ey
+    return fx, fy
+
+
+def bank_angle(world, x, y, ex, ey):
+    best = 360.0
+    result = None
+    for index in world.nearby(x - 120, y - 120, x + 120, y + 120):
+        ax, ay, ux, uy, length = world.walls[index]
+        side = 1.0 if ux * (y - ay) - uy * (x - ax) >= 0 else -1.0
+        nx, ny = -uy * side, ux * side
+        ax, ay = ax + nx * SHELL, ay + ny * SHELL
+        e = (ex - ax) * nx + (ey - ay) * ny
+        s = (x - ax) * nx + (y - ay) * ny
+        if min(e, s) < 9:
+            continue
+        mx, my = ex - 2 * e * nx, ey - 2 * e * ny
+        dx, dy = mx - x, my - y
+        distance = hypot(dx, dy)
+        if not 115 < distance < best:
+            continue
+        fraction = s / (s + e)
+        rx, ry = x + dx * fraction, y + dy * fraction
+        along = (rx - ax) * ux + (ry - ay) * uy
+        if not 12 < along < length - 12:
+            continue
+        hit, _, first_wall = world.cast(x, y, dx / distance, dy / distance, distance * fraction + 0.05, SHELL)
+        if first_wall != index or abs(hit - distance * fraction) > 0.5:
+            continue
+        if world.clear(rx + nx * 0.1, ry + ny * 0.1, ex, ey, SHELL):
+            result, best = atan2(dy, dx), distance
+    return result
+
+
+def safe_scale(zone, seconds):
+    start, end = zone["startSeconds"], zone["endSeconds"]
+    if seconds <= start or zone.get("phase") == "disabled":
+        return 1.0
+    final = sqrt(zone.get("finalAreaRatio", 0.0))
+    if seconds >= end:
+        return final
+    low, high = 1.0, final
+    if "holdAreaRatio" in zone:
+        hold = sqrt(zone["holdAreaRatio"])
+        if seconds < zone["holdStartSeconds"]:
+            end, high = zone["holdStartSeconds"], hold
+        elif seconds <= zone["holdEndSeconds"]:
+            return hold
+        else:
+            start, low = zone["holdEndSeconds"], hold
+    return low + (high - low) * (seconds - start) / (end - start)
+
+
+def agent(observation, configuration):
+    global _world, _history, _last_fire
+    tick, now = observation["tick"], observation["time"]
+    me = observation["self"]
+    x, y, heading = me["x"], me["y"], me["angle"]
+    if tick == 0 or _world is None:
+        _world = World(observation["map"], observation["zone"])
+        _history = {}
+        _last_fire = -100
+    if observation["phase"] == "preparation" and me["canChangeTankType"] and me["tankType"] != BATTLE_TYPE:
+        return {"tankType": BATTLE_TYPE}
+    if observation["phase"] == "preparation" or not me["alive"]:
+        return {}
+    world = _world
+    enemies = [p for p in observation["players"] if p["alive"] and p["id"] != me["id"]]
+    if not enemies:
+        return {}
+    dt, speed = observation["dt"], me["moveSpeed"]
+    rate = me["turnSpeed"] * dt
+    bullet_speed = me["bulletSpeed"]
+    bullets = observation["bullets"]
+    own = sum(b["ownerId"] == me["id"] for b in bullets)
+    zone = observation["zone"]
+    target_paths = []
+    muzzle_threats = []
+    choices = []
+    history = {}
+    for enemy in enemies:
+        ident, ex, ey = enemy["id"], enemy["x"], enemy["y"]
+        prev = _history.get(ident)
+        vx, vy = (0.0, 0.0) if prev is None else ((ex - prev[0]) / dt, (ey - prev[1]) / dt)
+        velocity = hypot(vx, vy)
+        if prev is not None and velocity <= enemy["moveSpeed"] * 1.12:
+            vx, vy = 0.72 * vx + 0.28 * prev[2], 0.72 * vy + 0.28 * prev[3]
+        else:
+            vx, vy = 0.0, 0.0
+        history[ident] = (ex, ey, vx, vy)
+        distance = hypot(ex - x, ey - y)
+        if distance > 420:
+            continue
+        target_paths.append((enemy, vx, vy))
+        # Reserve a dodge before a close opponent that already faces us fires.
+        if distance < 210 and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
+            if world.clear(ex, ey, x, y, SHELL):
+                muzzle_threats.append((ex, ey, cos(enemy["angle"]), sin(enemy["angle"]), enemy["bulletSpeed"]))
+        fx, fy = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.82)
+        aim = atan2(fy - y, fx - x)
+        if world.clear(x, y, fx, fy, SHELL + 0.5):
+            turn_cost = abs(angle_diff(aim, heading)) * 37
+            choices.append((distance + turn_cost + 9 * enemy["hp"], aim, enemy, False))
+        elif distance < 270 and (tick // 4 + len(choices)) % 3 == 0 and own <= me["maxBullets"] - 3:
+            bank = bank_angle(world, x, y, fx, fy)
+            if bank is not None:
+                choices.append((distance + 105, bank, enemy, True))
+    _history = history
+    target = min(choices, key=lambda item: item[0]) if choices else None
+    waypoint, route = world.waypoint(x, y)
+    gx, gy = waypoint
+    middle = hypot(x - world.cx, y - world.cy)
+    margin = world.margin(x, y, safe_scale(zone, now + 2.2))
+    must_center = now < 48.0 or route > 280 or margin < 85 or now >= 99.0
+    radius = max(0.0, min(155.0, (107.0 - now) * 5.0))
+    pickup = observation["capacityPickup"]
+    collect = pickup["available"] and (not target or middle < 32)
+    if collect:
+        if middle <= 15:
+            gx, gy = x, y
+    elif not must_center and middle < radius:
+        gx, gy = x, y
+    elif gx == world.cx and gy == world.cy and radius > 0 and margin > 65 and now < 99:
+        if 0 < middle <= radius:
+            gx, gy = x, y
+        elif middle > radius:
+            gx += (x - gx) * radius / middle
+            gy += (y - gy) * radius / middle
+
+    nav = atan2(gy - y, gx - x)
+    nav_distance = hypot(gx - x, gy - y)
+    nav_delta = angle_diff(nav, heading)
+    nav_turn = clamp(angle_diff(nav + (pi if abs(nav_delta) > pi / 2 else 0), heading) / rate)
+    aim_turn = clamp(angle_diff(target[1], heading) / rate) if target else nav_turn
+
+    ring = [safe_scale(zone, now + dt * (i + 1)) for i in range(LOOK)]
+    hazards = [[] for _ in range(LOOK)]
+    for b in bullets:
+        bx, by, vx, vy = (b[k] for k in ("x", "y", "vx", "vy"))
+        bs = hypot(vx, vy)
+        if bs < 1 or hypot(bx - x, by - y) > (bs + speed) * LOOK * dt + 33:
+            continue
+        radius = 6.5 if b.get("tankType") == "heavy" else SHELL
+        inside = world.margin(bx, by, zone["scale"]) >= 0
+        near_ring = zone.get("reflectBullets") and inside and world.margin(bx, by, ring[-1]) < bs * LOOK * dt + radius
+        bounced = False
+        for i in range(LOOK):
+            age = b["age"] + dt * (i + 1)
+            if age >= 10:
+                break
+            px, py = bx, by
+            bx, by, vx, vy, count = world.bullet_step(
+                bx, by, vx, vy, dt, radius, ring[i] if near_ring and now + (i + 1) * dt >= zone["startSeconds"] else None)
+            bounced |= count > 0
+            if b["ownerId"] != me["id"] or age > 0.25 or bounced:
+                hazards[i].append((px, py, bx, by, radius - SHELL))
+
+    active = world.margin(x, y, zone["scale"]) >= 0
+    initial_gap = nav_distance
+    can_fire = target is not None and own < me["maxBullets"] and tick - _last_fire >= 12
+    possible = sorted({-1.0, -0.55, 0.0, 0.55, 1.0, nav_turn, aim_turn})
+    best = (-inf, 0.0, 0.0, False)
+    if target:
+        _, aim, enemy, is_bank = target
+        ex, ey, vx, vy = history[enemy["id"]]
+        shot_x, shot_y = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.73)
+        gap = hypot(ex - x, ey - y)
+        tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
+        if is_bank:
+            tolerance = min(tolerance, 0.055)
+
+    for move in (-1.0, 0.0, 1.0):
+        for turn in possible:
+            px, py, a = x, y, heading
+            risk, storm, spacing = 0.0, 0.0, 0.0
+            shot = False
+            shot_value = 0.0
+            turn_step = turn * rate
+            for i in range(LOOK):
+                # Apply the candidate briefly, then continue straight to
+                # measure whether the dodge actually clears the projectile.
+                applied = turn_step if i < 2 else 0.0
+                distance = move * speed * dt
+                bx, by = world.slide(px, py, px + cos(a + applied * 0.625) * distance,
+                                     py + sin(a + applied * 0.625) * distance)
+                a += applied
+                for hx, hy, tx, ty, extra in hazards[i]:
+                    d2 = sweep_distance2(bx - tx, by - ty, px - hx, py - hy)
+                    if d2 < (34.0 + extra) ** 2:
+                        weight = 1.0 - 0.065 * i
+                        risk += weight * (34.0 + extra - sqrt(d2)) * (1.0 if d2 < (22.0 + extra) ** 2 else 0.16)
+                if now + dt * (i + 1) >= zone["startSeconds"]:
+                    m = world.margin(bx, by, ring[i])
+                    if m < 24:
+                        storm += 0.13 * (24 - m)
+                        if active and m < 0:
+                            storm += 5.0
+                if i == 0 and can_fire and (now < zone["endSeconds"] - 2.5 or gap < 80.0):
+                    aligned = min(abs(angle_diff(a, aim)), abs(angle_diff(heading + applied * 0.25, aim)))
+                    if aligned <= tolerance and (not is_bank or abs(move) < 0.1):
+                        if is_bank or world.clear(bx, by, shot_x, shot_y, SHELL):
+                            cutoff = 82 if is_bank else min(76, max(39, gap * 0.52))
+                            _, obstacle, _ = world.cast(bx, by, cos(a), sin(a), cutoff, SHELL)
+                            muzzle_safe = (not zone.get("reflectBullets") or not zone["active"] or
+                                           world.margin(bx + cos(a) * cutoff, by + sin(a) * cutoff, ring[0]) > SHELL)
+                            if obstacle is None and muzzle_safe:
+                                shot = True
+                                shot_value = max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
+                                if own >= me["maxBullets"] - 2 and gap > 170:
+                                    shot_value *= 0.44
+                px, py = bx, by
+            progress = initial_gap - hypot(gx - px, gy - py)
+            if initial_gap > 8:
+                inertia = abs(angle_diff(nav, a))
+                facing = min(inertia, pi - inertia)
+            else:
+                facing = 0.0
+            for enemy_record, vx, vy in target_paths:
+                d = hypot(px - enemy_record["x"] - vx * dt * LOOK * 0.55,
+                          py - enemy_record["y"] - vy * dt * LOOK * 0.55)
+                if d < 78:
+                    spacing += (78 - d) * (0.42 if len(enemies) > 1 else 0.29)
+            for ex0, ey0, ux, uy, shell_speed in muzzle_threats:
+                # Score the escape from the forward shot lane at its arrival distance.
+                along = (px - ex0) * ux + (py - ey0) * uy
+                lateral = abs((px - ex0) * uy - (py - ey0) * ux)
+                if 10 < along < 42 + shell_speed * LOOK * dt:
+                    spacing += max(0.0, 36.0 - lateral) * 1.5
+            cost_aim = 0.0
+            if target:
+                cost_aim = abs(angle_diff(a, aim)) * (11.0 if gap < 215 else 5.0)
+            urgency = 1.08 if margin < 40 or now > 105 else 0.50
+            score = progress * urgency - facing * 7.0 - risk * 5.4 - storm - spacing - cost_aim + shot_value
+            if target and gap < 140 and margin > 60 and now < 105:
+                score += min(0.0, hypot(px - ex, py - ey) - 105) * 0.18
+            if now >= 113.0:
+                score -= hypot(px - world.cx, py - world.cy) * 0.35
+            if initial_gap <= 8 and not target:
+                score -= abs(turn) * 0.15
+            if score > best[0]:
+                best = (score, move, turn, shot)
+    _, move, turn, fire = best
+    if fire:
+        _last_fire = tick
+    return {"move": move, "turn": turn, "fire": fire}
