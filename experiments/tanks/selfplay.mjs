@@ -43,6 +43,7 @@ const arena = new ArenaEngine({ seed, participants: seats, style: 'rooms', size:
   centerStyle: 'random', storm: true });
 const baselineSeat = (candidateSeat + count / 2) % count;
 const workers = [];
+let firstWithin120 = null;
 try {
   for (const [i] of seats.entries()) {
     const strategy = i === candidateSeat ? candidate : i === baselineSeat ? baseline : (filler || baseline);
@@ -52,6 +53,10 @@ try {
       maximumMs: 0, over100ms: 0, exit: once(child, 'exit') });
   }
   while (arena.status !== 'finished') {
+    if (count === 2 && arena.time >= arena.config.preparationSeconds && firstWithin120 === null) {
+      const [a, b] = arena.players.map(player => player.tank);
+      if (Math.hypot(a.x - b.x, a.y - b.y) <= 120) firstWithin120 = arena.time;
+    }
     const actions = Object.fromEntries(await Promise.all(arena.players.filter(p => p.alive).map(async p => {
       const w = workers[Number(p.id)];
       const obs = arena.observation(p.id, { includeMap: arena.tick === 0 });
@@ -77,7 +82,11 @@ try {
     type: p.tankType, kills: p.kills, cause: p.cause, hp: p.hp, eliminatedTick: p.eliminatedTick,
     maximumMs: +workers[+p.id].maximumMs.toFixed(2), over100ms: workers[+p.id].over100ms,
   }));
-  console.log(JSON.stringify({ seed, count, centerStyle: arena.maze.centerStyle, candidateSeat,
+  const firstHit = count === 2 ? arena.events.find(e => e.type === 'damage') : undefined;
+  const duel = count === 2 ? { firstWithin120, firstDamageTick: firstHit?.tick ?? null,
+    firstDamagedSeats: firstHit ? [...new Set(arena.events.filter(e => e.type === 'damage' &&
+      e.tick === firstHit.tick).map(e => Number(e.playerId)))] : [] } : undefined;
+  console.log(JSON.stringify({ duel, seed, count, centerStyle: arena.maze.centerStyle, candidateSeat,
     baselineSeat, finish: arena.finishReason, tick: arena.tick, rows }));
 } finally {
   for (const { child } of workers) if (child.exitCode === null) child.kill();
