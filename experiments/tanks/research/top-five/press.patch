@@ -1,0 +1,74 @@
+--- yan_tank_v3.py
++++ press.py
+@@ -1 +1 @@
+-"""YanTank-v3. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
+@@ -12,3 +12,3 @@
+-DUEL_RANGE_MIN = 105.0
+-DUEL_RANGE_MAX = DUEL_RANGE_MIN + 60.0
+-MELEE_TYPE = "barrage"
++DUEL_RANGE_MIN = 46.0
++DUEL_RANGE_MAX = DUEL_RANGE_MIN + 35.0
++MELEE_TYPE = "scout"
+@@ -291 +291 @@
+-    duel = len(observation["players"]) == 2
++    duel = len(enemies) == 1
+@@ -294,0 +295,7 @@
++    shell_count = defaultdict(int)
++    latest_shell = {}
++    cooldown = observation["rules"]["fireCooldown"]
++    for b in bullets:
++        owner = b["ownerId"]
++        shell_count[owner] += 1
++        latest_shell[owner] = min(latest_shell.get(owner, cooldown), b["age"])
+@@ -312 +319 @@
+-        if distance < 210 and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
++        if shell_count[ident] < enemy["maxBullets"] and distance < 240 and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
+@@ -314 +321,3 @@
+-                muzzle_threats.append((ex, ey, cos(enemy["angle"]), sin(enemy["angle"]), enemy["bulletSpeed"]))
++                ux, uy = cos(enemy["angle"]), sin(enemy["angle"])
++                delay = max(0.0, cooldown - latest_shell.get(ident, cooldown))
++                muzzle_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"], delay))
+@@ -380,0 +390,16 @@
++    # A rival can fire between two observations. Reserve space for a plausible
++    # first shot only where its path intersects ours at the same game time.
++    pending_shots = [[] for _ in range(LOOK)]
++    for ex0, ey0, ux, uy, shell_speed, delay in muzzle_threats:
++        max_reach = 38.0 + shell_speed * dt * LOOK
++        clear_to = world.cast(ex0, ey0, ux, uy, max_reach, SHELL)[0]
++        for i in range(LOOK):
++            end = dt * (i + 1) - delay
++            if end <= 0:
++                continue
++            start_dist = 38.0 + shell_speed * max(0.0, end - dt)
++            end_dist = min(clear_to, 38.0 + shell_speed * end)
++            if end_dist <= start_dist:
++                break
++            pending_shots[i].append((ex0 + start_dist * ux, ey0 + start_dist * uy,
++                                     ex0 + end_dist * ux, ey0 + end_dist * uy))
+@@ -391 +416 @@
+-        tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
++        tolerance = min(0.42, 0.020 + 17.0 / max(36.0, gap - 35.0))
+@@ -417,0 +443,4 @@
++                for hx, hy, tx, ty in pending_shots[i]:
++                    d2 = sweep_distance2(bx - tx, by - ty, px - hx, py - hy)
++                    if d2 < 26.0 ** 2:
++                        risk += (26.0 - sqrt(d2)) * 0.45
+@@ -440 +469 @@
+-                                shot_value = max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
++                                shot_value = (16.0 if gap < 95.0 else 0.0) + max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
+@@ -454,7 +483 @@
+-                    spacing += (78 - d) * (0.42 if len(enemies) > 1 else 0.29)
+-            for ex0, ey0, ux, uy, shell_speed in muzzle_threats:
+-                # Score the escape from the forward shot lane at its arrival distance.
+-                along = (px - ex0) * ux + (py - ey0) * uy
+-                lateral = abs((px - ex0) * uy - (py - ey0) * ux)
+-                if 10 < along < 42 + shell_speed * LOOK * dt:
+-                    spacing += max(0.0, 36.0 - lateral) * 1.5
++                    spacing += (78 - d) * (0.42 if len(enemies) > 1 else 0.08)
+@@ -472 +495 @@
+-                score -= 0.20 * max(0.0, separation - DUEL_RANGE_MAX)
++                score -= 0.80 * max(0.0, separation - DUEL_RANGE_MAX)
+@@ -477 +500 @@
+-            if target and gap < 140 and margin > 60 and now < 105:
++            if not duel and target and gap < 140 and margin > 60 and now < 105:

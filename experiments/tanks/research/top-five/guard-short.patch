@@ -1,0 +1,56 @@
+--- yan_tank_v3.py
++++ guard-short.py
+@@ -1 +1 @@
+-"""YanTank-v3. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
+@@ -12,3 +12,3 @@
+-DUEL_RANGE_MIN = 105.0
+-DUEL_RANGE_MAX = DUEL_RANGE_MIN + 60.0
+-MELEE_TYPE = "barrage"
++DUEL_RANGE_MIN = 45.0
++DUEL_RANGE_MAX = DUEL_RANGE_MIN + 35.0
++MELEE_TYPE = "scout"
+@@ -291 +291 @@
+-    duel = len(observation["players"]) == 2
++    duel = len(enemies) == 1
+@@ -292,0 +293,3 @@
++    in_flight = defaultdict(int)
++    for b in bullets:
++        in_flight[b["ownerId"]] += 1
+@@ -312 +315 @@
+-        if distance < 210 and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
++        if distance < 210 and in_flight[ident] < enemy["maxBullets"] and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
+@@ -352,0 +356,2 @@
++    watch = min(enemies, key=lambda p: hypot(p["x"] - x, p["y"] - y))
++    watch_angle = atan2(watch["y"] - y, watch["x"] - x)
+@@ -357 +362 @@
+-    aim_turn = clamp(angle_diff(target[1], heading) / rate) if target else nav_turn
++    aim_turn = clamp(angle_diff(target[1] if target else watch_angle, heading) / rate)
+@@ -391 +396 @@
+-        tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
++        tolerance = min(0.30, 0.025 + 16.0 / max(38.0, gap - 32.0))
+@@ -397 +402 @@
+-    skirmish = duel and target is not None and not is_bank and margin > 48 and now < zone["endSeconds"] - 2
++    skirmish = target is not None and not is_bank and margin > 48 and now < zone["endSeconds"] - 2
+@@ -408 +413 @@
+-                applied = turn_step if i < 2 else 0.0
++                applied = turn_step if i < 3 else 0.0
+@@ -416 +421 @@
+-                        weight = 1.0 - 0.065 * i
++                        weight = 1.0 - 0.48 * i / LOOK
+@@ -465,0 +471,2 @@
++            if target is None:
++                navigation -= (13.0 if initial_gap < 12 else 5.5) * abs(angle_diff(a, watch_angle))
+@@ -471,2 +478,7 @@
+-                score -= 0.67 * max(0.0, DUEL_RANGE_MIN - separation)
+-                score -= 0.20 * max(0.0, separation - DUEL_RANGE_MAX)
++                if duel:
++                    low, high = DUEL_RANGE_MIN, DUEL_RANGE_MAX
++                else:
++                    low, high = 125.0, 225.0
++                    score += 0.30 * progress
++                score -= 0.60 * max(0.0, low - separation)
++                score -= 0.58 * max(0.0, separation - high)
+@@ -477 +489 @@
+-            if target and gap < 140 and margin > 60 and now < 105:
++            if not duel and target and gap < 140 and margin > 60 and now < 105:

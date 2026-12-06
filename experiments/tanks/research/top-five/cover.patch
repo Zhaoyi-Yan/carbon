@@ -1,0 +1,63 @@
+--- yan_tank_v3.py
++++ cover.py
+@@ -1 +1 @@
+-"""YanTank-v3. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
+@@ -10 +10 @@
+-LOOK = 8
++LOOK = 10
+@@ -12,3 +12,3 @@
+-DUEL_RANGE_MIN = 105.0
+-DUEL_RANGE_MAX = DUEL_RANGE_MIN + 60.0
+-MELEE_TYPE = "barrage"
++DUEL_RANGE_MIN = 48.0
++DUEL_RANGE_MAX = DUEL_RANGE_MIN + 35.0
++MELEE_TYPE = "scout"
+@@ -291 +291 @@
+-    duel = len(observation["players"]) == 2
++    duel = len(enemies) == 1
+@@ -292,0 +293,3 @@
++    in_flight = defaultdict(int)
++    for b in bullets:
++        in_flight[b["ownerId"]] += 1
+@@ -312 +315 @@
+-        if distance < 210 and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
++        if distance < 210 and in_flight[ident] < enemy["maxBullets"] and abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"])) < 0.55:
+@@ -339 +342,2 @@
+-        if future_margin >= 72 and route <= 2.3 * middle + 120 and middle > 82:
++        # Reach cover within a short retreat of the next safe zone.
++        if future_margin >= 95 and route <= 1.9 * middle + 100 and 85 < middle < 340:
+@@ -391 +395 @@
+-        tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
++        tolerance = min(0.30, 0.025 + 17.0 / max(38.0, gap - 32.0))
+@@ -416 +420 @@
+-                        weight = 1.0 - 0.065 * i
++                        weight = 1.0 - 0.052 * i
+@@ -440 +444 @@
+-                                shot_value = max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
++                                shot_value = (13.0 if gap < 100 else 0.0) + max(5.0, 17.0 - gap * 0.027) + (4.0 if enemy["hp"] == 1 else 0.0)
+@@ -465,0 +470,5 @@
++            if melee and target and margin > 65:
++                # Leave the direct line while the attacker's hull is turning.
++                projected_distance = hypot(px - ex, py - ey)
++                lateral = abs((px - x) * (ey - y) - (py - y) * (ex - x)) / max(1.0, gap)
++                navigation += 0.30 * lateral + 0.35 * min(0.0, projected_distance - 135.0)
+@@ -471,2 +480,7 @@
+-                score -= 0.67 * max(0.0, DUEL_RANGE_MIN - separation)
+-                score -= 0.20 * max(0.0, separation - DUEL_RANGE_MAX)
++                # Close decisively on an isolated opponent. Keep more room when
++                # another live player can intervene, or our own gun is saturated.
++                low, high = DUEL_RANGE_MIN, DUEL_RANGE_MAX
++                if own >= me["maxBullets"] and gap > 80.0:
++                    low, high = max(low, 110.0), max(high, 155.0)
++                score -= 0.52 * max(0.0, low - separation)
++                score -= 0.56 * max(0.0, separation - high)
+@@ -476,2 +490,6 @@
+-                score += 0.20 * lateral
+-            if target and gap < 140 and margin > 60 and now < 105:
++                enemy_facing = abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"]))
++                # A turning opponent cannot threaten both a flank and a close pass.
++                if enemy_facing > 0.90 and own < me["maxBullets"]:
++                    score -= 0.45 * max(0.0, separation - 48.0)
++                score += (0.32 if enemy_facing < 0.6 else 0.12) * lateral
++            if not duel and target and gap < 140 and margin > 60 and now < 105:
