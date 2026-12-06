@@ -1,0 +1,1938 @@
+[
+  {
+    "stage": "challenge",
+    "count": 2,
+    "candidate": "v3",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 5,
+    "mean": 0,
+    "seats": {
+      "0": -20,
+      "1": 20
+    }
+  },
+  {
+    "stage": "challenge",
+    "count": 2,
+    "candidate": "v3",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 8,
+    "tie": 0,
+    "behind": 2,
+    "mean": 60,
+    "seats": {
+      "0": 20,
+      "1": 100
+    }
+  },
+  {
+    "stage": "challenge",
+    "count": 2,
+    "candidate": "v4b",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 8,
+    "tie": 0,
+    "behind": 2,
+    "mean": 60,
+    "seats": {
+      "0": 100,
+      "1": 20
+    }
+  },
+  {
+    "stage": "challenge",
+    "count": 2,
+    "candidate": "v4b",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 8,
+    "tie": 0,
+    "behind": 2,
+    "mean": 60,
+    "seats": {
+      "0": 60,
+      "1": 60
+    }
+  },
+  {
+    "stage": "confirm2",
+    "count": 2,
+    "candidate": "v4b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 24,
+    "ahead": 15,
+    "tie": 0,
+    "behind": 9,
+    "mean": 25,
+    "seats": {
+      "0": 0,
+      "1": 50
+    }
+  },
+  {
+    "stage": "confirm2",
+    "count": 4,
+    "candidate": "v4b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 24,
+    "ahead": 12,
+    "tie": 0,
+    "behind": 12,
+    "mean": 1.39,
+    "seats": {
+      "0": 5.56,
+      "2": -2.78
+    }
+  },
+  {
+    "stage": "confirm2",
+    "count": 6,
+    "candidate": "v4b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 16,
+    "ahead": 12,
+    "tie": 0,
+    "behind": 4,
+    "mean": 27.5,
+    "seats": {
+      "0": 32.5,
+      "3": 22.5
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "policy-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": 0,
+    "seats": {
+      "0": 0,
+      "1": 0
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "policy-sb",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 0,
+    "mean": 100,
+    "seats": {
+      "0": 100,
+      "1": 100
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "type-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 3,
+    "mean": -50,
+    "seats": {
+      "0": -100,
+      "1": 0
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "type-barrage",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 4,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "type-cruiser",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 3,
+    "mean": -50,
+    "seats": {
+      "0": 0,
+      "1": -100
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "type-hh",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 4,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 2,
+    "candidate": "type-sniper",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 4,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "policy-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": -8.33,
+    "seats": {
+      "0": -16.67,
+      "2": 0
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "policy-sa",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 1,
+    "mean": 33.33,
+    "seats": {
+      "0": 50.0,
+      "2": 16.67
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "policy-sb",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 4,
+    "mean": -58.33,
+    "seats": {
+      "0": -50.0,
+      "2": -66.67
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "type-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 0,
+    "mean": 66.67,
+    "seats": {
+      "0": 100,
+      "2": 33.33
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "type-cruiser",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": -25.0,
+    "seats": {
+      "0": -83.33,
+      "2": 33.33
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "type-hh",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": 0.0,
+    "seats": {
+      "0": -50.0,
+      "2": 50.0
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "type-sa",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 4,
+    "mean": -58.33,
+    "seats": {
+      "0": -66.67,
+      "2": -50.0
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 4,
+    "candidate": "type-sniper",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 3,
+    "mean": -33.33,
+    "seats": {
+      "0": 0.0,
+      "2": -66.67
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "policy-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": -5,
+    "seats": {
+      "0": 20,
+      "3": -30
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "policy-sa",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": 10,
+    "seats": {
+      "0": -40,
+      "3": 60
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "policy-sb",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 3,
+    "mean": -20,
+    "seats": {
+      "0": -50,
+      "3": 10
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "type-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 1,
+    "mean": 35,
+    "seats": {
+      "0": 50,
+      "3": 20
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "type-cruiser",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 1,
+    "mean": 5,
+    "seats": {
+      "0": 30,
+      "3": -20
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "type-hh",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 3,
+    "mean": -45,
+    "seats": {
+      "0": -20,
+      "3": -70
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "type-sa",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 3,
+    "mean": -15,
+    "seats": {
+      "0": -30,
+      "3": 0
+    }
+  },
+  {
+    "stage": "dev",
+    "count": 6,
+    "candidate": "type-sniper",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 4,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 2,
+    "mean": 10,
+    "seats": {
+      "0": 40,
+      "3": -20
+    }
+  },
+  {
+    "stage": "held",
+    "count": 2,
+    "candidate": "v4",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 24,
+    "ahead": 18,
+    "tie": 0,
+    "behind": 6,
+    "mean": 50,
+    "seats": {
+      "0": 66.67,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "held",
+    "count": 4,
+    "candidate": "v4",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 16,
+    "ahead": 9,
+    "tie": 0,
+    "behind": 7,
+    "mean": -2.08,
+    "seats": {
+      "0": 8.33,
+      "2": -12.5
+    }
+  },
+  {
+    "stage": "held",
+    "count": 6,
+    "candidate": "v4",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 16,
+    "ahead": 10,
+    "tie": 0,
+    "behind": 6,
+    "mean": 15,
+    "seats": {
+      "0": 0,
+      "3": 30
+    }
+  },
+  {
+    "stage": "late-dev",
+    "count": 4,
+    "candidate": "late-n",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 16.67,
+    "seats": {
+      "0": 22.22,
+      "2": 11.11
+    }
+  },
+  {
+    "stage": "late-dev",
+    "count": 4,
+    "candidate": "late-risk",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 5,
+    "mean": -33.33,
+    "seats": {
+      "0": -55.56,
+      "2": -11.11
+    }
+  },
+  {
+    "stage": "late-dev",
+    "count": 4,
+    "candidate": "late-risk-n",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": -16.67,
+    "seats": {
+      "0": -22.22,
+      "2": -11.11
+    }
+  },
+  {
+    "stage": "late-dev",
+    "count": 4,
+    "candidate": "late-risk-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": -5.56,
+    "seats": {
+      "0": 33.33,
+      "2": -44.44
+    }
+  },
+  {
+    "stage": "late-dev",
+    "count": 4,
+    "candidate": "late-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": -5.56,
+    "seats": {
+      "0": 11.11,
+      "2": -22.22
+    }
+  },
+  {
+    "stage": "late-mixed-dev",
+    "count": 4,
+    "candidate": "late-n",
+    "baseline": "v3",
+    "filler": "v1",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 25.0,
+    "seats": {
+      "0": 33.33,
+      "2": 16.67
+    }
+  },
+  {
+    "stage": "late-mixed-dev",
+    "count": 4,
+    "candidate": "late-s",
+    "baseline": "v3",
+    "filler": "v1",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 27.78,
+    "seats": {
+      "0": 33.33,
+      "2": 22.22
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-close",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-close",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-close",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 2,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 2,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-control",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 2,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 2,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-flank",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 66.67,
+    "seats": {
+      "0": 33.33,
+      "1": 100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-flank",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 6,
+    "tie": 0,
+    "behind": 0,
+    "mean": 100,
+    "seats": {
+      "0": 100,
+      "1": 100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-flank",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 2,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 2,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-kite",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 66.67,
+    "seats": {
+      "0": 33.33,
+      "1": 100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-kite",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 6,
+    "tie": 0,
+    "behind": 0,
+    "mean": 100,
+    "seats": {
+      "0": 100,
+      "1": 100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "match-kite",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 2,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 2,
+    "mean": -100,
+    "seats": {
+      "0": -100,
+      "1": -100
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "v3",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "v3",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 66.67,
+    "seats": {
+      "0": 100,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "v4",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "match-dev",
+    "count": 2,
+    "candidate": "v4",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 66.67,
+    "seats": {
+      "0": 33.33,
+      "1": 100
+    }
+  },
+  {
+    "stage": "mixed",
+    "count": 4,
+    "candidate": "v4",
+    "baseline": "v3",
+    "filler": "v1",
+    "games": 8,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 6,
+    "mean": -29.17,
+    "seats": {
+      "0": -16.67,
+      "2": -41.67
+    }
+  },
+  {
+    "stage": "mixed",
+    "count": 6,
+    "candidate": "v4",
+    "baseline": "v3",
+    "filler": "example",
+    "games": 8,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 4,
+    "mean": -7.5,
+    "seats": {
+      "0": -30,
+      "3": 15
+    }
+  },
+  {
+    "stage": "mixed2",
+    "count": 4,
+    "candidate": "v4b",
+    "baseline": "v3",
+    "filler": "v1",
+    "games": 10,
+    "ahead": 8,
+    "tie": 0,
+    "behind": 2,
+    "mean": 30.0,
+    "seats": {
+      "0": 33.33,
+      "2": 26.67
+    }
+  },
+  {
+    "stage": "mixed2",
+    "count": 6,
+    "candidate": "v4b",
+    "baseline": "v3",
+    "filler": "example",
+    "games": 8,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 3,
+    "mean": 7.5,
+    "seats": {
+      "0": 25,
+      "3": -10
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 2,
+    "candidate": "fusion-a",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 6,
+    "tie": 0,
+    "behind": 2,
+    "mean": 50,
+    "seats": {
+      "0": 50,
+      "1": 50
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 2,
+    "candidate": "fusion-route",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 6,
+    "tie": 0,
+    "behind": 2,
+    "mean": 50,
+    "seats": {
+      "0": 100,
+      "1": 0
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 2,
+    "candidate": "fusion-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 4,
+    "mean": 0,
+    "seats": {
+      "0": 0,
+      "1": 0
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 4,
+    "candidate": "fusion-a",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 5,
+    "mean": -25.0,
+    "seats": {
+      "0": -33.33,
+      "2": -16.67
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 4,
+    "candidate": "fusion-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 5,
+    "mean": -25.0,
+    "seats": {
+      "0": -33.33,
+      "2": -16.67
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 4,
+    "candidate": "reserve-b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 1,
+    "mean": 45.83,
+    "seats": {
+      "0": 25.0,
+      "2": 66.67
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 4,
+    "candidate": "reserve-n",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 3,
+    "mean": 20.83,
+    "seats": {
+      "0": 8.33,
+      "2": 33.33
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 4,
+    "candidate": "reserve-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 6,
+    "tie": 0,
+    "behind": 2,
+    "mean": 25.0,
+    "seats": {
+      "0": -8.33,
+      "2": 58.33
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 6,
+    "candidate": "fusion-a",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 1,
+    "mean": 35,
+    "seats": {
+      "0": 25,
+      "3": 45
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 6,
+    "candidate": "fusion-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 5,
+    "mean": -17.5,
+    "seats": {
+      "0": 0,
+      "3": -35
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 6,
+    "candidate": "reserve-b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 5,
+    "mean": -17.5,
+    "seats": {
+      "0": -60,
+      "3": 25
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 6,
+    "candidate": "reserve-n",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 3,
+    "mean": 5,
+    "seats": {
+      "0": 25,
+      "3": -15
+    }
+  },
+  {
+    "stage": "qual",
+    "count": 6,
+    "candidate": "reserve-s",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 6,
+    "mean": -22.5,
+    "seats": {
+      "0": -30,
+      "3": -15
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "cover",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 100,
+      "1": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "duel",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": -33.33,
+      "1": 100
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "guard",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 0,
+    "seats": {
+      "0": -33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "guard-assault",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -33.33,
+    "seats": {
+      "0": -33.33,
+      "1": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "guard-heavy",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -33.33,
+    "seats": {
+      "0": 33.33,
+      "1": -100
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "guard-short",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "hunt",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 3,
+    "mean": 40,
+    "seats": {
+      "0": 20,
+      "1": 60
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "hunt-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 7,
+    "tie": 0,
+    "behind": 3,
+    "mean": 40,
+    "seats": {
+      "0": 20,
+      "1": 60
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "hunt-route",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 10,
+    "ahead": 8,
+    "tie": 0,
+    "behind": 2,
+    "mean": 60,
+    "seats": {
+      "0": 60,
+      "1": 60
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "policy-sb",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 100,
+      "1": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "press",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 0,
+    "seats": {
+      "0": -33.33,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "press-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 0,
+    "seats": {
+      "0": 33.33,
+      "1": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "prior-assault",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 0,
+    "seats": {
+      "0": -100,
+      "1": 100
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "prior-scout",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -33.33,
+    "seats": {
+      "0": -100,
+      "1": 33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "prior-tempo",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 0,
+    "seats": {
+      "0": 33.33,
+      "1": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 2,
+    "candidate": "prior-v3",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 5,
+    "mean": -66.67,
+    "seats": {
+      "0": -100,
+      "1": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "cover",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 38.89,
+    "seats": {
+      "0": 55.56,
+      "2": 22.22
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "finalduel",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 5,
+    "mean": -50.0,
+    "seats": {
+      "0": -55.56,
+      "2": -44.44
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "guard",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -5.56,
+    "seats": {
+      "0": -11.11,
+      "2": 0.0
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "guard-assault",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -22.22,
+    "seats": {
+      "0": 11.11,
+      "2": -55.56
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "guard-heavy",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 6,
+    "mean": -61.11,
+    "seats": {
+      "0": -55.56,
+      "2": -66.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "guard-short",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 27.78,
+    "seats": {
+      "0": 22.22,
+      "2": 33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "press",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -11.11,
+    "seats": {
+      "0": -44.44,
+      "2": 22.22
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "prior-assault",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": -11.11,
+    "seats": {
+      "0": 0.0,
+      "2": -22.22
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "prior-scout",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": -0.0,
+    "seats": {
+      "0": 11.11,
+      "2": -11.11
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "prior-tempo",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 16.67,
+    "seats": {
+      "0": 66.67,
+      "2": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "prior-v3",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -38.89,
+    "seats": {
+      "0": -55.56,
+      "2": -22.22
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "shelter",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 5.56,
+    "seats": {
+      "0": -0.0,
+      "2": 11.11
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "shelter-b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": -11.11,
+    "seats": {
+      "0": -22.22,
+      "2": 0.0
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "tempo",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 33.33,
+    "seats": {
+      "0": 11.11,
+      "2": 55.56
+    }
+  },
+  {
+    "stage": "select",
+    "count": 4,
+    "candidate": "type-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 11.11,
+    "seats": {
+      "0": 0.0,
+      "2": 22.22
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "cover",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 0,
+    "tie": 0,
+    "behind": 6,
+    "mean": -36.67,
+    "seats": {
+      "0": -40,
+      "3": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "finalduel",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 23.33,
+    "seats": {
+      "0": 0,
+      "3": 46.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "guard",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 0,
+    "seats": {
+      "0": 33.33,
+      "3": -33.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "guard-assault",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 20,
+    "seats": {
+      "0": 13.33,
+      "3": 26.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "guard-heavy",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": -6.67,
+    "seats": {
+      "0": 13.33,
+      "3": -26.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "guard-short",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 1,
+    "tie": 0,
+    "behind": 5,
+    "mean": -26.67,
+    "seats": {
+      "0": -26.67,
+      "3": -26.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "press",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 0,
+    "seats": {
+      "0": -26.67,
+      "3": 26.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "prior-assault",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 1,
+    "mean": 40,
+    "seats": {
+      "0": 80,
+      "3": 0
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "prior-scout",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 0,
+    "seats": {
+      "0": 26.67,
+      "3": -26.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "prior-tempo",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 20,
+    "seats": {
+      "0": 13.33,
+      "3": 26.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "prior-v3",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 6.67,
+    "seats": {
+      "0": -6.67,
+      "3": 20
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "shelter",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 20,
+    "seats": {
+      "0": 33.33,
+      "3": 6.67
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "shelter-b",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 2,
+    "mean": 23.33,
+    "seats": {
+      "0": -6.67,
+      "3": 53.33
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "tempo",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 3,
+    "tie": 0,
+    "behind": 3,
+    "mean": 16.67,
+    "seats": {
+      "0": 13.33,
+      "3": 20
+    }
+  },
+  {
+    "stage": "select",
+    "count": 6,
+    "candidate": "type-as",
+    "baseline": "v3",
+    "filler": "v3",
+    "games": 6,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 4,
+    "mean": -3.33,
+    "seats": {
+      "0": 6.67,
+      "3": -13.33
+    }
+  },
+  {
+    "stage": "styles",
+    "count": 2,
+    "candidate": "v3",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 5,
+    "tie": 0,
+    "behind": 3,
+    "mean": 25,
+    "seats": {
+      "0": 100,
+      "1": -50
+    }
+  },
+  {
+    "stage": "styles",
+    "count": 2,
+    "candidate": "v3",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 6,
+    "tie": 0,
+    "behind": 2,
+    "mean": 50,
+    "seats": {
+      "0": 50,
+      "1": 50
+    }
+  },
+  {
+    "stage": "styles",
+    "count": 2,
+    "candidate": "v4",
+    "baseline": "tempest-public",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 2,
+    "tie": 0,
+    "behind": 6,
+    "mean": -50,
+    "seats": {
+      "0": -50,
+      "1": -50
+    }
+  },
+  {
+    "stage": "styles",
+    "count": 2,
+    "candidate": "v4",
+    "baseline": "type-as",
+    "filler": "v3",
+    "games": 8,
+    "ahead": 4,
+    "tie": 0,
+    "behind": 4,
+    "mean": 0,
+    "seats": {
+      "0": 0,
+      "1": 0
+    }
+  }
+]

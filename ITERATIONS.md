@@ -14,6 +14,8 @@
 
 ## 坦克混战
 
+2026-12-06 本地采用 [YanTank-v4](experiments/tanks/yan_tank_v4.py)，标签 `tanks-v4`。对冻结的线上 v3，在 32 张新图换位的 64 场复核里，双人 15 胜 9 负，四人 12 场领先、12 场落后，六人 12 场领先、4 场落后。混合场四人 8 场领先、2 场落后，六人 5 场领先、3 场落后。v4 正式排名待验证。[车型实验、外部对照与败局](experiments/tanks/top-five-20261206.md)
+
 2026-12-06 本地采用 [YanTank-v3](experiments/tanks/yan_tank_v3.py)，标签 `tanks-v3`。分析综合榜前三与 v2 的 62 个正式赛回放后，将双人直射交战偏好距离缩到 105–165。对线上已验证的 v2 在 12 张独立图交换出生位，22 胜 2 负。多人逻辑沿用 v2，四人和六人换位回归的平均分差均为 0。[回放分析与逐局结果](experiments/tanks/leader-study-20261206.md)
 
 2026-12-06 本地采用 [YanTank-v2](experiments/tanks/yan_tank_v2.py)，标签 `tanks-v2`。相对线上冻结版 `tanks-v1-baseline`，最终候选在 24 张新图交换出生位。双人局胜负 8–8。四人、六人局分别有 12/16、10/16 场排在指定 v1 前。保留全部败局、单侧失利和超时测量。线上状态以维护者部署为准。[实验记录](experiments/tanks/iteration-v2.md)
