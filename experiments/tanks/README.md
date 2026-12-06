@@ -2,6 +2,8 @@
 
 本地采用版为 [YanTank-v3](yan_tank_v3.py)，标签 `tanks-v3`。v3 只调整双人局直接交火时的偏好距离，在 12 张独立地图换位对阵 v2 取得 22 胜 2 负。[前三回放与新图复核](leader-study-20261206.md)
 
+2026-12-06 已将 `tanks-v3` 对应的策略提交到正式赛，上传文件 SHA-256 为 `5010f3d42e98fd978c34a327d5982307720e91bb1ddafb58a38f54c4b76653df`。平台策略 ID 为 `29e9e8f738aaab96491c8a04bd61e3e8`，初始型号为弹幕型，站内源码私有。提交回执确认已安排 18 局定级赛。[v3 官方对局](https://117.72.210.134/api/tanks/matches?strategy=29e9e8f738aaab96491c8a04bd61e3e8)
+
 线上已验证的基线为 [YanTank-v2](yan_tank_v2.py)，标签 `tanks-v2`。双人准备期换轻骑，四人及六人保持弹幕型。2026-12-06 已向正式赛提交标签对应的单文件，网站策略 ID 为 `4abd8fa8f1069ff2a7b805f5088c3844`，站内源码私有。平台已安排 18 局定级赛。12:00 北京时间的正式赛快照中，v2 已有 20 场计分对局，综合榜第 28。上一代线上冻结标签为 `tanks-v1-baseline`。[v2 官方对局](https://117.72.210.134/api/tanks/matches?strategy=4abd8fa8f1069ff2a7b805f5088c3844) [本轮测试与逐局记录](iteration-v2.md)
 
 ## YanTank-v1
