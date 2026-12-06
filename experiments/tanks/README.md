@@ -1,6 +1,6 @@
 # 坦克混战
 
-本地采用版为 [YanTank-v2](yan_tank_v2.py)，标签 `tanks-v2`。双人准备期换轻骑，四人及六人保持弹幕型。线上已验证的主力仍为 YanTank-v1（`tanks-v1-baseline`）。下一轮先对阵当时已上线的最强版本，并记录本地采用版的同图换位结果。维护者决定天梯提交。[本轮测试与逐局记录](iteration-v2.md)
+本地采用版为 [YanTank-v2](yan_tank_v2.py)，标签 `tanks-v2`。双人准备期换轻骑，四人及六人保持弹幕型。2026-12-06 已向正式赛提交标签对应的单文件，网站策略 ID 为 `4abd8fa8f1069ff2a7b805f5088c3844`，站内源码私有。平台已安排 18 局定级赛。提交回执时完赛 0 局；待定级结果确认后，再判断下一轮线上最强基线。上一代线上冻结标签为 `tanks-v1-baseline`。[v2 官方对局](https://117.72.210.134/api/tanks/matches?strategy=4abd8fa8f1069ff2a7b805f5088c3844) [本轮测试与逐局记录](iteration-v2.md)
 
 ## YanTank-v1
 
