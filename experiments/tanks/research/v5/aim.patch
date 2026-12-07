@@ -1,0 +1,37 @@
+--- a/experiments/tanks/yan_tank_v4.py
++++ b/experiments/tanks/yan_tank_v4.py
+@@ -1 +1 @@
+-"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v5. Standalone entry point for the Python Tanks Arena."""
+@@ -490,2 +490,4 @@
+-    fire_step = max(1, _last_fire + 10 - tick) if field_size == 4 else 1
+-    gun_ready = fire_step <= 4 if field_size == 4 else tick - _last_fire >= 12
++    time_trigger = True
++    track_trigger = time_trigger or field_size == 4
++    fire_step = max(1, _last_fire + 10 - tick) if track_trigger else 1
++    gun_ready = fire_step <= 4 if track_trigger else tick - _last_fire >= 12
+@@ -543 +545,11 @@
+-                    if duel or field_size == 4:
++                    shot_origin_x, shot_origin_y = bx, by
++                    if time_trigger:
++                        # Actions span four physics ticks. Aim from the interpolated
++                        # position on the tick when the cooldown actually expires.
++                        fraction = fire_step / 4
++                        shot_origin_x = x + (bx - x) * fraction
++                        shot_origin_y = y + (by - y) * fraction
++                        shot_heading = heading + applied * fraction
++                        desired = aim if is_bank else atan2(shot_y - shot_origin_y, shot_x - shot_origin_x)
++                        aligned = abs(angle_diff(shot_heading, desired))
++                    elif duel or field_size == 4:
+@@ -548 +560 @@
+-                        if is_bank or world.clear(bx, by, shot_x, shot_y, SHELL):
++                        if is_bank or world.clear(shot_origin_x, shot_origin_y, shot_x, shot_y, SHELL):
+@@ -550 +562 @@
+-                            _, obstacle, _ = world.cast(bx, by, cos(shot_heading), sin(shot_heading), cutoff, SHELL)
++                            _, obstacle, _ = world.cast(shot_origin_x, shot_origin_y, cos(shot_heading), sin(shot_heading), cutoff, SHELL)
+@@ -552 +564 @@
+-                                           world.margin(bx + cos(shot_heading) * cutoff, by + sin(shot_heading) * cutoff, ring[0]) > SHELL)
++                                           world.margin(shot_origin_x + cos(shot_heading) * cutoff, shot_origin_y + sin(shot_heading) * cutoff, ring[0]) > SHELL)
+@@ -624 +636 @@
+-        _last_fire = tick + fire_step if field_size == 4 else tick
++        _last_fire = tick + fire_step if track_trigger else tick

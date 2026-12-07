@@ -1,0 +1,2091 @@
+{
+  "engine_source": "https://117.72.210.134/tanks/",
+  "engine_sha256": {
+    "src/arena/engine.js": "6991f19f477b52fc948fccae1cd4cd90cee477726b6b359eb0e817313fd31cd1",
+    "src/arena/maps.js": "08fe642d2e5f4880fed2856ea25e674405cbe6f9eec467099ac9daaa008b2c62",
+    "src/arena/storm-projectiles.js": "d32f043018f182e4c484bf8e6759c1089922960732726373a122a84fee3f2cd3",
+    "src/arena/storm.js": "2ccc9440bc229923584e84337768907f7cadd806d96154b831bd22c59fe9753d",
+    "src/arena/tank-types.js": "a72458dc30b346d27fae6722c9935eb23125ab9639b129374ae7aabb7cae9fe8",
+    "src/bullet.js": "c5b77fa4ecda0930060a290a9a8610cb2ee42333ca1554d037cd1f36e9ef910e",
+    "src/collision.js": "90d5533467097032db9b339e0a28946a93e3bf2a75b6abb3f28a130b5e7f7ba6",
+    "src/config.js": "4056b1d0be05a5f10f97ef35bf4c4397afc8a5d05b0086a30977198829f76093",
+    "src/mine.js": "a9361ff09025ecb85bc4173d027ec67848b9a6805bc48a261e9617e1a3d94193",
+    "src/tank.js": "2ffd7dbb62752964862d67f776924fffec73ea40e8853b4a0828eb4b35766b31",
+    "src/upgrades.js": "da2a33d797b0a63855ad3cc33136559a1b7d0e8aaccf7eb4948227bed35d908b"
+  },
+  "runner": "experiments/tanks/selfplay.mjs",
+  "runner_sha256": "c01feb3320987ad979456f740fa7a8bb57fca342e3fef85fe41ea85003a943ff",
+  "versions": {
+    "aim": "76002e5fa306e2097d6078b2a9d45234cb5b1b78ac66ca2d5eee94c5cabd9948",
+    "aim-alt": "f7701470eb338bcc17dc1d7d2441d84ba77073850b8a66391760a926eedd3b84",
+    "both": "5feb08dcbc922604f88752d18d8acb654c46b22d2b56b24d9114de37566629f9",
+    "both-alt": "b8cbfadff47cc4310c9391bc6a5c40279c2c26c6262d9374334f9d35a932a1dd",
+    "burst": "474a78b0d48e73e458808191b3598e3edf6b76ab553bf217f84ec666e7c3932e",
+    "guard-post": "79f525539cc9ac90fc8cdca43e4d61b8c4e830c12bb580429f2b6a6c29998d87",
+    "hull-alt": "343dd16da58092f608b126403ec3b01a3c1089588f8da03e8220ec490010cde8",
+    "hull-control": "b6dd0de13d5232190597ddc64aa19af70e18550bd6ec1a67b0daeb90990ed301",
+    "lead": "31e2241468748cd7d503eb50e2b0dd27ef52f2b88c7de1e92a97f1d39f817d37",
+    "opponent-assault": "d936c05c340cce2a34d71becf9083af12167d0d3f66cbcc948f5ccfc35c7b896",
+    "opponent-barrage": "d431858afd5f64e041101442734d6a7dda1a5c6a098bdbd6c71b9347a9d6b913",
+    "opponent-cruiser": "66a0aa0332434ef02c33ece748de0012a75de3bdef9589b0b6b4a98506b9ec0a",
+    "opponent-heavy": "c3aba788924135f3a2bbf6fc67fb65712bc959e42af983eb850869685326e2fb",
+    "opponent-scout": "175c1292112a7413014f2ebe3c970b9064847512c628dfebee0eb9879c40db19",
+    "opponent-sniper": "a3b4fec1938f5a6087e57156d91416f316b645c2692cccfe26d747b93828d903",
+    "post": "58b6781043e192c04ca9655de587f0365479d8b4addad5ae18abb4140d92b88b",
+    "route": "07281647dd9a82b1b26ab7f49e257370287f2ca5e1f22129262fa9a3ca2710e2",
+    "route-alt": "4a7ae02dda4af0158a92ae7d6553f4c64687af3cd4d9bea5fe30d818032c6407",
+    "space": "b3c3f307e229f0b8bcca00f05c40e62ee1c209d6619f4a8efcaf221d4eb44bd7",
+    "space-alt": "b298873e8de5a72792cd853ae78e9e67f2f362526b3623ac346e7b2ef00fe5a9",
+    "v1": "b7391bea1da727efbf8f6618cf86479673a19709b35ba49391bd44e1507cd4b1",
+    "v3": "5010f3d42e98fd978c34a327d5982307720e91bb1ddafb58a38f54c4b76653df",
+    "v4": "7c50714f9fba84bd9afc25d36eb9172e0272f69ab93f4786dd5bfde862ef7b59",
+    "v5": "ef993e2523a9e7a83a032d018726a361fcbd9c6186f110ad74453e8e1d4f0300",
+    "v5-same": "5f973e77a5ea690b6639607a1f72c5e4e1a0be6f4c35eaef4a428ac9abe2342c",
+    "v5b": "82d08d62f34c4b2f3d1ac7f11acf6290e46d88319912a803f0a005a42a17284d",
+    "v5b-same": "fafcda455fe88aa066ea7e7d44df332cd534a7c82e4927f9b7b1cdec7111da53"
+  },
+  "attempts": 691,
+  "valid": 676,
+  "groups": [
+    {
+      "stage": "ablate",
+      "players": 2,
+      "candidate": "v5-same",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 4,
+      "first": 4,
+      "mean": 0,
+      "seats": {
+        "0": -50,
+        "1": 50
+      },
+      "interval": [
+        -75.0,
+        75.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 1
+    },
+    {
+      "stage": "ablate-b",
+      "players": 2,
+      "candidate": "v5b-same",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 6,
+      "games": 12,
+      "ahead": 10,
+      "tied": 0,
+      "behind": 2,
+      "first": 10,
+      "mean": 66.667,
+      "seats": {
+        "0": 100,
+        "1": 33.333
+      },
+      "interval": [
+        33.33,
+        100.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "held",
+      "players": 2,
+      "candidate": "v5",
+      "baseline": "hull-control",
+      "filler": "v4",
+      "maps": 14,
+      "games": 28,
+      "ahead": 14,
+      "tied": 0,
+      "behind": 14,
+      "first": 14,
+      "mean": 0,
+      "seats": {
+        "0": -14.286,
+        "1": 14.286
+      },
+      "interval": [
+        -35.71,
+        35.71
+      ],
+      "one_side_loss": 8,
+      "lost_pair": 3
+    },
+    {
+      "stage": "held",
+      "players": 2,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 14,
+      "games": 28,
+      "ahead": 25,
+      "tied": 0,
+      "behind": 3,
+      "first": 25,
+      "mean": 78.571,
+      "seats": {
+        "0": 71.429,
+        "1": 85.714
+      },
+      "interval": [
+        57.14,
+        100.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "held",
+      "players": 4,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 10,
+      "games": 20,
+      "ahead": 9,
+      "tied": 0,
+      "behind": 11,
+      "first": 6,
+      "mean": -3.333,
+      "seats": {
+        "0": -30.0,
+        "2": 23.333
+      },
+      "interval": [
+        -28.33,
+        20.0
+      ],
+      "one_side_loss": 5,
+      "lost_pair": 3
+    },
+    {
+      "stage": "held",
+      "players": 6,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 10,
+      "games": 20,
+      "ahead": 6,
+      "tied": 0,
+      "behind": 14,
+      "first": 4,
+      "mean": -20,
+      "seats": {
+        "0": -14,
+        "3": -26
+      },
+      "interval": [
+        -42.0,
+        -1.0
+      ],
+      "one_side_loss": 6,
+      "lost_pair": 4
+    },
+    {
+      "stage": "held-b",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "hull-control",
+      "filler": "v4",
+      "maps": 18,
+      "games": 36,
+      "ahead": 32,
+      "tied": 0,
+      "behind": 4,
+      "first": 32,
+      "mean": 77.778,
+      "seats": {
+        "0": 77.778,
+        "1": 77.778
+      },
+      "interval": [
+        50.0,
+        100.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 1
+    },
+    {
+      "stage": "held-b",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 18,
+      "games": 36,
+      "ahead": 23,
+      "tied": 0,
+      "behind": 13,
+      "first": 23,
+      "mean": 27.778,
+      "seats": {
+        "0": 44.444,
+        "1": 11.111
+      },
+      "interval": [
+        0.0,
+        55.56
+      ],
+      "one_side_loss": 11,
+      "lost_pair": 1
+    },
+    {
+      "stage": "held-b",
+      "players": 4,
+      "candidate": "v5b",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 12,
+      "games": 24,
+      "ahead": 17,
+      "tied": 0,
+      "behind": 7,
+      "first": 9,
+      "mean": 20.833,
+      "seats": {
+        "0": 19.444,
+        "2": 22.222
+      },
+      "interval": [
+        -5.56,
+        43.06
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 2
+    },
+    {
+      "stage": "held-b",
+      "players": 6,
+      "candidate": "v5b",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 12,
+      "games": 24,
+      "ahead": 12,
+      "tied": 0,
+      "behind": 12,
+      "first": 6,
+      "mean": 0,
+      "seats": {
+        "0": 25,
+        "3": -25
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 12,
+      "lost_pair": 0
+    },
+    {
+      "stage": "mixed",
+      "players": 4,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v3",
+      "maps": 4,
+      "games": 8,
+      "ahead": 6,
+      "tied": 0,
+      "behind": 2,
+      "first": 4,
+      "mean": 33.333,
+      "seats": {
+        "0": 8.333,
+        "2": 58.333
+      },
+      "interval": [
+        16.67,
+        50.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "mixed",
+      "players": 6,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v1",
+      "maps": 4,
+      "games": 8,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 3,
+      "first": 5,
+      "mean": 12.5,
+      "seats": {
+        "0": -25,
+        "3": 50
+      },
+      "interval": [
+        -5.0,
+        30.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "mixed-b",
+      "players": 4,
+      "candidate": "v5b",
+      "baseline": "v4",
+      "filler": "v3",
+      "maps": 5,
+      "games": 10,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 7,
+      "first": 2,
+      "mean": -23.333,
+      "seats": {
+        "0": -40.0,
+        "2": -6.667
+      },
+      "interval": [
+        -70.0,
+        13.33
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 2
+    },
+    {
+      "stage": "mixed-b",
+      "players": 6,
+      "candidate": "v5b",
+      "baseline": "v4",
+      "filler": "v1",
+      "maps": 5,
+      "games": 10,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 5,
+      "first": 5,
+      "mean": 0,
+      "seats": {
+        "0": -8,
+        "3": 8
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 5,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-b",
+      "players": 2,
+      "candidate": "burst",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 0,
+      "first": 2,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-b",
+      "players": 2,
+      "candidate": "lead",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 0,
+      "first": 2,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-b",
+      "players": 4,
+      "candidate": "guard-post",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 1,
+      "first": 1,
+      "mean": -16.667,
+      "seats": {
+        "0": -100,
+        "2": 66.667
+      },
+      "interval": [
+        -16.67,
+        -16.67
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-b",
+      "players": 4,
+      "candidate": "post",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 1,
+      "first": 1,
+      "mean": 0.0,
+      "seats": {
+        "0": 66.667,
+        "2": -66.667
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "aim",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 0,
+      "first": 2,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "aim-alt",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 1,
+      "first": 1,
+      "mean": 0,
+      "seats": {
+        "0": -100,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "both",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 0,
+      "first": 2,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "both-alt",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 1,
+      "first": 1,
+      "mean": 0,
+      "seats": {
+        "0": 100,
+        "1": -100
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "hull-alt",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 0,
+      "first": 2,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "space",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 1,
+      "first": 1,
+      "mean": 0,
+      "seats": {
+        "0": -100,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 2,
+      "candidate": "space-alt",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 0,
+      "first": 2,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "online-check",
+      "players": 6,
+      "candidate": "route",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 0,
+      "tied": 0,
+      "behind": 2,
+      "first": 0,
+      "mean": -60,
+      "seats": {
+        "0": -40,
+        "3": -80
+      },
+      "interval": [
+        -60.0,
+        -60.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 1
+    },
+    {
+      "stage": "online-check",
+      "players": 6,
+      "candidate": "route-alt",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 1,
+      "games": 2,
+      "ahead": 0,
+      "tied": 0,
+      "behind": 2,
+      "first": 0,
+      "mean": -20,
+      "seats": {
+        "0": -20,
+        "3": -20
+      },
+      "interval": [
+        -20.0,
+        -20.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 1
+    },
+    {
+      "stage": "refine",
+      "players": 2,
+      "candidate": "burst",
+      "baseline": "hull-control",
+      "filler": "hull-control",
+      "maps": 5,
+      "games": 10,
+      "ahead": 7,
+      "tied": 0,
+      "behind": 3,
+      "first": 7,
+      "mean": 40,
+      "seats": {
+        "0": 60,
+        "1": 20
+      },
+      "interval": [
+        0.0,
+        80.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "refine",
+      "players": 2,
+      "candidate": "lead",
+      "baseline": "hull-control",
+      "filler": "hull-control",
+      "maps": 5,
+      "games": 10,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 5,
+      "first": 5,
+      "mean": 0,
+      "seats": {
+        "0": -20,
+        "1": 20
+      },
+      "interval": [
+        -80.0,
+        80.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 2
+    },
+    {
+      "stage": "refine",
+      "players": 2,
+      "candidate": "v5",
+      "baseline": "hull-control",
+      "filler": "hull-control",
+      "maps": 5,
+      "games": 10,
+      "ahead": 3,
+      "tied": 1,
+      "behind": 6,
+      "first": 4,
+      "mean": -30,
+      "seats": {
+        "0": -20,
+        "1": -40
+      },
+      "interval": [
+        -70.0,
+        0.0
+      ],
+      "one_side_loss": 4,
+      "lost_pair": 1
+    },
+    {
+      "stage": "refine",
+      "players": 4,
+      "candidate": "guard-post",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 5,
+      "games": 10,
+      "ahead": 7,
+      "tied": 0,
+      "behind": 3,
+      "first": 4,
+      "mean": 30.0,
+      "seats": {
+        "0": 20.0,
+        "2": 40.0
+      },
+      "interval": [
+        3.33,
+        60.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "refine",
+      "players": 4,
+      "candidate": "post",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 5,
+      "games": 10,
+      "ahead": 9,
+      "tied": 0,
+      "behind": 1,
+      "first": 4,
+      "mean": 46.667,
+      "seats": {
+        "0": 33.333,
+        "2": 60.0
+      },
+      "interval": [
+        13.33,
+        70.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "refine",
+      "players": 4,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 5,
+      "games": 10,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 5,
+      "first": 3,
+      "mean": 0.0,
+      "seats": {
+        "0": -13.333,
+        "2": 13.333
+      },
+      "interval": [
+        -23.33,
+        23.33
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 1
+    },
+    {
+      "stage": "refine",
+      "players": 6,
+      "candidate": "guard-post",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 5,
+      "games": 10,
+      "ahead": 1,
+      "tied": 2,
+      "behind": 7,
+      "first": 3,
+      "mean": -20,
+      "seats": {
+        "0": -4,
+        "3": -36
+      },
+      "interval": [
+        -36.0,
+        -4.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 3
+    },
+    {
+      "stage": "refine",
+      "players": 6,
+      "candidate": "post",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 5,
+      "games": 10,
+      "ahead": 3,
+      "tied": 2,
+      "behind": 5,
+      "first": 3,
+      "mean": -12,
+      "seats": {
+        "0": -44,
+        "3": 20
+      },
+      "interval": [
+        -28.0,
+        4.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 1
+    },
+    {
+      "stage": "refine",
+      "players": 6,
+      "candidate": "v5",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 5,
+      "games": 10,
+      "ahead": 3,
+      "tied": 2,
+      "behind": 5,
+      "first": 3,
+      "mean": -6,
+      "seats": {
+        "0": -16,
+        "3": 4
+      },
+      "interval": [
+        -34.0,
+        18.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 1
+    },
+    {
+      "stage": "regress",
+      "players": 2,
+      "candidate": "v5",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 3,
+      "games": 6,
+      "ahead": 6,
+      "tied": 0,
+      "behind": 0,
+      "first": 6,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "regress",
+      "players": 4,
+      "candidate": "v5",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 1,
+      "mean": 22.222,
+      "seats": {
+        "0": 22.222,
+        "2": 22.222
+      },
+      "interval": [
+        -50.0,
+        66.67
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 1
+    },
+    {
+      "stage": "regress",
+      "players": 6,
+      "candidate": "v5",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 3,
+      "games": 6,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 4,
+      "first": 2,
+      "mean": -26.667,
+      "seats": {
+        "0": -13.333,
+        "3": -40
+      },
+      "interval": [
+        -50.0,
+        0.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 1
+    },
+    {
+      "stage": "regress-b",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 4,
+      "games": 8,
+      "ahead": 7,
+      "tied": 0,
+      "behind": 1,
+      "first": 7,
+      "mean": 75,
+      "seats": {
+        "0": 50,
+        "1": 100
+      },
+      "interval": [
+        25.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "regress-b",
+      "players": 4,
+      "candidate": "v5b",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 4,
+      "games": 8,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 4,
+      "first": 3,
+      "mean": 16.667,
+      "seats": {
+        "0": 16.667,
+        "2": 16.667
+      },
+      "interval": [
+        -29.17,
+        62.5
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 1
+    },
+    {
+      "stage": "regress-b",
+      "players": 6,
+      "candidate": "v5b",
+      "baseline": "v3",
+      "filler": "v3",
+      "maps": 4,
+      "games": 8,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 3,
+      "first": 2,
+      "mean": 5,
+      "seats": {
+        "0": 30,
+        "3": -20
+      },
+      "interval": [
+        -20.0,
+        30.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "select",
+      "players": 2,
+      "candidate": "aim",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 3,
+      "first": 5,
+      "mean": 25,
+      "seats": {
+        "0": 0,
+        "1": 50
+      },
+      "interval": [
+        -50.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "select",
+      "players": 2,
+      "candidate": "space-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 7,
+      "tied": 0,
+      "behind": 1,
+      "first": 7,
+      "mean": 75,
+      "seats": {
+        "0": 100,
+        "1": 50
+      },
+      "interval": [
+        25.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "select",
+      "players": 4,
+      "candidate": "aim-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 6,
+      "first": 1,
+      "mean": -29.167,
+      "seats": {
+        "0": -25.0,
+        "2": -33.333
+      },
+      "interval": [
+        -66.67,
+        4.17
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 2
+    },
+    {
+      "stage": "select",
+      "players": 4,
+      "candidate": "both",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 3,
+      "first": 2,
+      "mean": 16.667,
+      "seats": {
+        "0": 41.667,
+        "2": -8.333
+      },
+      "interval": [
+        -8.33,
+        50.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "select",
+      "players": 6,
+      "candidate": "space",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 4,
+      "first": 1,
+      "mean": 7.5,
+      "seats": {
+        "0": 0,
+        "3": 15
+      },
+      "interval": [
+        -25.0,
+        32.5
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 1
+    },
+    {
+      "stage": "select",
+      "players": 6,
+      "candidate": "space-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 4,
+      "games": 8,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 5,
+      "first": 1,
+      "mean": -20,
+      "seats": {
+        "0": -40,
+        "3": 0
+      },
+      "interval": [
+        -52.5,
+        5.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "aim",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 1,
+      "first": 5,
+      "mean": 66.667,
+      "seats": {
+        "0": 33.333,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "aim-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 4,
+      "first": 2,
+      "mean": -33.333,
+      "seats": {
+        "0": -33.333,
+        "1": -33.333
+      },
+      "interval": [
+        -100.0,
+        0.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "both",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 3,
+      "mean": 0,
+      "seats": {
+        "0": -33.333,
+        "1": 33.333
+      },
+      "interval": [
+        -100.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "both-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 3,
+      "mean": 0,
+      "seats": {
+        "0": 33.333,
+        "1": -33.333
+      },
+      "interval": [
+        -100.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "hull-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 1,
+      "first": 5,
+      "mean": 66.667,
+      "seats": {
+        "0": 33.333,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "space",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 1,
+      "first": 5,
+      "mean": 66.667,
+      "seats": {
+        "0": 100,
+        "1": 33.333
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 2,
+      "candidate": "space-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 6,
+      "tied": 0,
+      "behind": 0,
+      "first": 6,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "aim",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 3,
+      "mean": 16.667,
+      "seats": {
+        "0": 33.333,
+        "2": -0.0
+      },
+      "interval": [
+        0.0,
+        33.33
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "aim-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 4,
+      "mean": 27.778,
+      "seats": {
+        "0": 66.667,
+        "2": -11.111
+      },
+      "interval": [
+        -16.67,
+        83.33
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "both",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 1,
+      "mean": 33.333,
+      "seats": {
+        "0": -11.111,
+        "2": 77.778
+      },
+      "interval": [
+        0.0,
+        66.67
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "both-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 3,
+      "mean": 16.667,
+      "seats": {
+        "0": 22.222,
+        "2": 11.111
+      },
+      "interval": [
+        0.0,
+        50.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "hull-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 0,
+      "tied": 0,
+      "behind": 6,
+      "first": 0,
+      "mean": -55.556,
+      "seats": {
+        "0": -55.556,
+        "2": -55.556
+      },
+      "interval": [
+        -66.67,
+        -33.33
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 3
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "route",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 3,
+      "mean": 27.778,
+      "seats": {
+        "0": 33.333,
+        "2": 22.222
+      },
+      "interval": [
+        0.0,
+        66.67
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "route-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 4,
+      "first": 2,
+      "mean": -11.111,
+      "seats": {
+        "0": -0.0,
+        "2": -22.222
+      },
+      "interval": [
+        -66.67,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 2
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "space",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 1,
+      "mean": 11.111,
+      "seats": {
+        "0": 33.333,
+        "2": -11.111
+      },
+      "interval": [
+        0.0,
+        16.67
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 4,
+      "candidate": "space-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 1,
+      "mean": -11.111,
+      "seats": {
+        "0": -22.222,
+        "2": 0.0
+      },
+      "interval": [
+        -66.67,
+        33.33
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "aim",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 1,
+      "first": 3,
+      "mean": 20,
+      "seats": {
+        "0": 20,
+        "3": 20
+      },
+      "interval": [
+        -10.0,
+        40.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "aim-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 1,
+      "mean": -10,
+      "seats": {
+        "0": 6.667,
+        "3": -26.667
+      },
+      "interval": [
+        -30.0,
+        0.0
+      ],
+      "one_side_loss": 3,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "both",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 5,
+      "first": 0,
+      "mean": -43.333,
+      "seats": {
+        "0": -53.333,
+        "3": -33.333
+      },
+      "interval": [
+        -90.0,
+        0.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 2
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "both-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 0,
+      "mean": 10,
+      "seats": {
+        "0": 6.667,
+        "3": 13.333
+      },
+      "interval": [
+        -10.0,
+        40.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "hull-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 1,
+      "mean": 23.333,
+      "seats": {
+        "0": 6.667,
+        "3": 40
+      },
+      "interval": [
+        -20.0,
+        80.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "route",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 3,
+      "first": 1,
+      "mean": -30,
+      "seats": {
+        "0": -20,
+        "3": -40
+      },
+      "interval": [
+        -90.0,
+        30.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "route-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 1,
+      "mean": 3.333,
+      "seats": {
+        "0": 6.667,
+        "3": 0
+      },
+      "interval": [
+        -30.0,
+        40.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "space",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 5,
+      "tied": 0,
+      "behind": 1,
+      "first": 2,
+      "mean": 26.667,
+      "seats": {
+        "0": 53.333,
+        "3": 0
+      },
+      "interval": [
+        0.0,
+        50.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "tactics",
+      "players": 6,
+      "candidate": "space-alt",
+      "baseline": "v4",
+      "filler": "v4",
+      "maps": 3,
+      "games": 6,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 2,
+      "first": 3,
+      "mean": 33.333,
+      "seats": {
+        "0": 26.667,
+        "3": 40
+      },
+      "interval": [
+        10.0,
+        80.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v4",
+      "baseline": "opponent-assault",
+      "filler": "opponent-assault",
+      "maps": 2,
+      "games": 4,
+      "ahead": 1,
+      "tied": 0,
+      "behind": 3,
+      "first": 1,
+      "mean": -50,
+      "seats": {
+        "0": -100,
+        "1": 0
+      },
+      "interval": [
+        -100.0,
+        0.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 1
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v4",
+      "baseline": "opponent-barrage",
+      "filler": "opponent-barrage",
+      "maps": 2,
+      "games": 4,
+      "ahead": 0,
+      "tied": 0,
+      "behind": 4,
+      "first": 0,
+      "mean": -100,
+      "seats": {
+        "0": -100,
+        "1": -100
+      },
+      "interval": [
+        -100.0,
+        -100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 2
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v4",
+      "baseline": "opponent-cruiser",
+      "filler": "opponent-cruiser",
+      "maps": 2,
+      "games": 4,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 2,
+      "first": 2,
+      "mean": 0,
+      "seats": {
+        "0": 100,
+        "1": -100
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v4",
+      "baseline": "opponent-heavy",
+      "filler": "opponent-heavy",
+      "maps": 2,
+      "games": 4,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 2,
+      "first": 2,
+      "mean": 0,
+      "seats": {
+        "0": -100,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v4",
+      "baseline": "opponent-scout",
+      "filler": "opponent-scout",
+      "maps": 2,
+      "games": 4,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 2,
+      "first": 2,
+      "mean": 0,
+      "seats": {
+        "0": 0,
+        "1": 0
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "one_side_loss": 2,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v4",
+      "baseline": "opponent-sniper",
+      "filler": "opponent-sniper",
+      "maps": 2,
+      "games": 4,
+      "ahead": 2,
+      "tied": 0,
+      "behind": 2,
+      "first": 2,
+      "mean": 0,
+      "seats": {
+        "0": 0,
+        "1": 0
+      },
+      "interval": [
+        -100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 1
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "opponent-assault",
+      "filler": "opponent-assault",
+      "maps": 2,
+      "games": 4,
+      "ahead": 4,
+      "tied": 0,
+      "behind": 0,
+      "first": 4,
+      "mean": 100,
+      "seats": {
+        "0": 100,
+        "1": 100
+      },
+      "interval": [
+        100.0,
+        100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "opponent-barrage",
+      "filler": "opponent-barrage",
+      "maps": 2,
+      "games": 4,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 1,
+      "first": 3,
+      "mean": 50,
+      "seats": {
+        "0": 0,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "opponent-cruiser",
+      "filler": "opponent-cruiser",
+      "maps": 2,
+      "games": 4,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 1,
+      "first": 3,
+      "mean": 50,
+      "seats": {
+        "0": 100,
+        "1": 0
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "opponent-heavy",
+      "filler": "opponent-heavy",
+      "maps": 2,
+      "games": 4,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 1,
+      "first": 3,
+      "mean": 50,
+      "seats": {
+        "0": 100,
+        "1": 0
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "opponent-scout",
+      "filler": "opponent-scout",
+      "maps": 2,
+      "games": 4,
+      "ahead": 0,
+      "tied": 0,
+      "behind": 4,
+      "first": 0,
+      "mean": -100,
+      "seats": {
+        "0": -100,
+        "1": -100
+      },
+      "interval": [
+        -100.0,
+        -100.0
+      ],
+      "one_side_loss": 0,
+      "lost_pair": 2
+    },
+    {
+      "stage": "types",
+      "players": 2,
+      "candidate": "v5b",
+      "baseline": "opponent-sniper",
+      "filler": "opponent-sniper",
+      "maps": 2,
+      "games": 4,
+      "ahead": 3,
+      "tied": 0,
+      "behind": 1,
+      "first": 3,
+      "mean": 50,
+      "seats": {
+        "0": 0,
+        "1": 100
+      },
+      "interval": [
+        0.0,
+        100.0
+      ],
+      "one_side_loss": 1,
+      "lost_pair": 0
+    }
+  ]
+}

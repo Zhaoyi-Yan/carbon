@@ -1,0 +1,84 @@
+--- a/experiments/tanks/yan_tank_v4.py
++++ b/experiments/tanks/yan_tank_v4.py
+@@ -1 +1 @@
+-"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v5. Standalone entry point for the Python Tanks Arena."""
+@@ -355 +355,2 @@
+-    duel = len(enemies) == 1 and field_size != 4
++    cover_route = field_size == 4
++    duel = len(enemies) == 1 and field_size != 4 and not cover_route
+@@ -358,0 +360 @@
++    watch_reload = field_size in (2, 6)
+@@ -419 +421,12 @@
+-        if field_size == 6 and future_margin >= 95 and route <= 1.9 * middle + 100 and 85 < middle < 340:
++        if cover_route:
++            # Use travel time along the maze, including a buffer for turning.
++            retreat_time = clamp(route / speed + 2.0, 4.0, 14.0)
++            safe_margin = world.margin(x, y, safe_scale(zone, now + retreat_time))
++            if safe_margin > 65 and route < 2.3 * middle + 120 and middle > 78:
++                gx, gy = x, y
++                if target is not None or lane_threats:
++                    if tick - world.shelter_tick >= 24 or world.shelter is None:
++                        world.shelter = world.find_cover(x, y, enemies, safe_scale(zone, now + retreat_time))
++                        world.shelter_tick = tick
++                    gx, gy = world.shelter
++        elif field_size == 6 and future_margin >= 95 and route <= 1.9 * middle + 100 and 85 < middle < 340:
+@@ -490,2 +503,4 @@
+-    fire_step = max(1, _last_fire + 10 - tick) if field_size == 4 else 1
+-    gun_ready = fire_step <= 4 if field_size == 4 else tick - _last_fire >= 12
++    time_trigger = field_size == 4
++    track_trigger = time_trigger or field_size == 4
++    fire_step = max(1, _last_fire + 10 - tick) if track_trigger else 1
++    gun_ready = fire_step <= 4 if track_trigger else tick - _last_fire >= 12
+@@ -499,0 +515,7 @@
++        if watch_reload:
++            # Compare the rival's turn/reload time with our approach time.
++            bearing_error = abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"]))
++            turn_delay = max(0.0, bearing_error - 0.12) / enemy["turnSpeed"]
++            reload_delay = max(0.0, cooldown - latest_shell.get(enemy["id"], cooldown))
++            rival_ready = (shell_count[enemy["id"]] < enemy["maxBullets"]
++                           and max(turn_delay, reload_delay) < 0.24)
+@@ -543 +565,11 @@
+-                    if duel or field_size == 4:
++                    shot_origin_x, shot_origin_y = bx, by
++                    if time_trigger:
++                        # Actions span four physics ticks. Aim from the interpolated
++                        # position on the tick when the cooldown actually expires.
++                        fraction = fire_step / 4
++                        shot_origin_x = x + (bx - x) * fraction
++                        shot_origin_y = y + (by - y) * fraction
++                        shot_heading = heading + applied * fraction
++                        desired = aim if is_bank else atan2(shot_y - shot_origin_y, shot_x - shot_origin_x)
++                        aligned = abs(angle_diff(shot_heading, desired))
++                    elif duel or field_size == 4:
+@@ -548 +580 @@
+-                        if is_bank or world.clear(bx, by, shot_x, shot_y, SHELL):
++                        if is_bank or world.clear(shot_origin_x, shot_origin_y, shot_x, shot_y, SHELL):
+@@ -550 +582 @@
+-                            _, obstacle, _ = world.cast(bx, by, cos(shot_heading), sin(shot_heading), cutoff, SHELL)
++                            _, obstacle, _ = world.cast(shot_origin_x, shot_origin_y, cos(shot_heading), sin(shot_heading), cutoff, SHELL)
+@@ -552 +584 @@
+-                                           world.margin(bx + cos(shot_heading) * cutoff, by + sin(shot_heading) * cutoff, ring[0]) > SHELL)
++                                           world.margin(shot_origin_x + cos(shot_heading) * cutoff, shot_origin_y + sin(shot_heading) * cutoff, ring[0]) > SHELL)
+@@ -587,0 +620,6 @@
++            if watch_reload and melee and target and not is_bank and margin > 55:
++                separation = hypot(px - ex, py - ey)
++                if rival_ready:
++                    navigation += 0.45 * min(0.0, separation - 152.0)
++                elif enemy["hp"] == 1 and own < me["maxBullets"]:
++                    navigation -= 0.32 * max(0.0, separation - 108.0)
+@@ -596 +634,3 @@
+-                if faster_hull and facing_us < 0.85 and shell_count[enemy["id"]] < enemy["maxBullets"]:
++                if watch_reload:
++                    lower = 108.0 if rival_ready else 38.0
++                elif faster_hull and facing_us < 0.85 and shell_count[enemy["id"]] < enemy["maxBullets"]:
+@@ -599 +639,5 @@
+-                if faster_hull:
++                if watch_reload:
++                    upper = lower + (48.0 if rival_ready else 26.0)
++                    score -= 0.65 * max(0.0, separation - upper)
++                    score -= (12.0 if rival_ready else 22.0) * abs(angle_diff(a, aim))
++                elif faster_hull:
+@@ -624 +668 @@
+-        _last_fire = tick + fire_step if field_size == 4 else tick
++        _last_fire = tick + fire_step if track_trigger else tick

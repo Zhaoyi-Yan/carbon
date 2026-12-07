@@ -1,0 +1,34 @@
+--- a/experiments/tanks/yan_tank_v4.py
++++ b/experiments/tanks/yan_tank_v4.py
+@@ -1 +1 @@
+-"""YanTank-v4. Standalone entry point for the Python Tanks Arena."""
++"""YanTank-v5. Standalone entry point for the Python Tanks Arena."""
+@@ -358,0 +359 @@
++    watch_reload = True
+@@ -499,0 +501,7 @@
++        if watch_reload:
++            # Compare the rival's turn/reload time with our approach time.
++            bearing_error = abs(angle_diff(atan2(y - ey, x - ex), enemy["angle"]))
++            turn_delay = max(0.0, bearing_error - 0.12) / enemy["turnSpeed"]
++            reload_delay = max(0.0, cooldown - latest_shell.get(enemy["id"], cooldown))
++            rival_ready = (shell_count[enemy["id"]] < enemy["maxBullets"]
++                           and max(turn_delay, reload_delay) < 0.24)
+@@ -587,0 +596,6 @@
++            if watch_reload and melee and target and not is_bank and margin > 55:
++                separation = hypot(px - ex, py - ey)
++                if rival_ready:
++                    navigation += 0.45 * min(0.0, separation - 152.0)
++                elif enemy["hp"] == 1 and own < me["maxBullets"]:
++                    navigation -= 0.32 * max(0.0, separation - 108.0)
+@@ -596 +610,3 @@
+-                if faster_hull and facing_us < 0.85 and shell_count[enemy["id"]] < enemy["maxBullets"]:
++                if watch_reload:
++                    lower = 108.0 if rival_ready else 38.0
++                elif faster_hull and facing_us < 0.85 and shell_count[enemy["id"]] < enemy["maxBullets"]:
+@@ -599 +615,5 @@
+-                if faster_hull:
++                if watch_reload:
++                    upper = lower + (48.0 if rival_ready else 26.0)
++                    score -= 0.65 * max(0.0, separation - upper)
++                    score -= (12.0 if rival_ready else 22.0) * abs(angle_diff(a, aim))
++                elif faster_hull:
