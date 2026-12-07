@@ -33,3 +33,7 @@ python "$d/prepare.py" "$REPLAYS" "$WORK"
 python "$d/fit.py" "$WORK"
 python "$d/duel.py" "$WORK"
 ```
+
+## 败局复盘
+
+按步核算了采矿、缴获、树收入与投入，并在相同起点验证回仓、采矿和拦截选择。[经济分解、独立挑战与终局对照](../warm-v10-review/README.md)

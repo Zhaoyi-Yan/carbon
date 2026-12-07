@@ -45,11 +45,11 @@ def assets(state,side):
     return values(players[side])-values(players[1-side])
 
 
-def rollout(m, root, config, past, trackers, joint, side, tick, seed):
+def rollout(m, root, config, past, trackers, joint, side, tick, seed, terminal=False):
     state,env=restore(root,config)
     trackers=copy.deepcopy(trackers)
     result={}
-    for offset in range(min(20,299-tick)):
+    for offset in range(299-tick if terminal else min(20,299-tick)):
         t=tick+offset
         ps=state[0].observation.players
         if offset:
@@ -65,7 +65,10 @@ def rollout(m, root, config, past, trackers, joint, side, tick, seed):
         past=ps
         if offset+1 in (1,5,10,20):
             result[offset+1]=assets(state,side)
-        if any(st.status!='ACTIVE' for st in state):
+        if t + 1 == 299 or any(st.status!='ACTIVE' for st in state):
+            if terminal:
+                final = [st.reward for st in state]
+                result['final'] = float(final[side] - final[1-side])
             break
     return result
 
