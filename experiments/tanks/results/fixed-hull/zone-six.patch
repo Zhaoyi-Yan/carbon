@@ -1,0 +1,8 @@
+--- yan_tank_fixed.py
++++ zone-six.py
+@@ -349 +349 @@
+-    duel = len(enemies) == 1 and field_size != 4
++    duel = heads_up
+@@ -413 +413 @@
+-        if field_size == 6 and future_margin >= 95 and route <= 1.9 * middle + 100 and 85 < middle < 340:
++        if field_size == 6 and future_margin >= 72 and route <= 2.3 * middle + 120 and middle > 82:
