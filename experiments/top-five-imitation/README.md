@@ -49,3 +49,7 @@ python "$d/joint.py" /path/to/cache
 python "$d/examples.py" /path/to/cache
 python "$d/verify.py" /path/to/cache
 ```
+
+## 基于线上 v10 的微调
+
+只用前五回放微调 v10 原有主策略网络。新候选在四张新图上与冻结 v10 换位打满八局，得到 2 胜 6 负，留在实验分支。[训练与逐局结果](warm-v10/README.md)
