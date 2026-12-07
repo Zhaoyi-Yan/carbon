@@ -1,0 +1,45 @@
+{
+  "candidate": "v5b",
+  "sha256": "82d08d62f34c4b2f3d1ac7f11acf6290e46d88319912a803f0a005a42a17284d",
+  "original_chassis_sha256": "fafcda455fe88aa066ea7e7d44df332cd534a7c82e4927f9b7b1cdec7111da53",
+  "hulls": [
+    "assault",
+    "sniper",
+    "scout"
+  ],
+  "choices": {
+    "2": "burst",
+    "4": "post",
+    "6": "v4"
+  },
+  "screen_means": {
+    "2": {
+      "lead": 0,
+      "burst": 40,
+      "v5": -30
+    },
+    "4": {
+      "post": 46.6666668,
+      "guard-post": 30.0000001,
+      "v5": 0.0
+    },
+    "6": {
+      "post": -12,
+      "guard-post": -20,
+      "v5": -6
+    }
+  },
+  "stages": [
+    "regress-b",
+    "held-b",
+    "mixed-b",
+    "types"
+  ],
+  "held_maps": [
+    18,
+    12,
+    12
+  ],
+  "v4_sha256": "7c50714f9fba84bd9afc25d36eb9172e0272f69ab93f4786dd5bfde862ef7b59",
+  "v3_sha256": "5010f3d42e98fd978c34a327d5982307720e91bb1ddafb58a38f54c4b76653df"
+}

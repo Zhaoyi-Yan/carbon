@@ -69,6 +69,7 @@ class World:
         self.hunt_tick = -100
         self.shelter, self.shelter_tick = None, -100
         self.goal_steps = {}
+        self.post, self.post_tick = None, -100
 
     @staticmethod
     def cells(x, y, bx, by, padding=0.0):
@@ -237,6 +238,30 @@ class World:
                 best, result = score, (px, py)
         return result
 
+
+    def safe_post(self, x, y, enemies, scale, quiet_radius):
+        sites = [(x, y)]
+        for node in self.nodes.values():
+            nx, ny = node["x"], node["y"]
+            if 25 < hypot(nx - x, ny - y) < 185 and self.center_dist.get(node["id"], inf) < quiet_radius + 160:
+                if self.clear(x, y, nx, ny, BODY + 1):
+                    sites.append((nx, ny))
+        best = -inf
+        destination = x, y
+        for sx, sy in sites:
+            margin = self.margin(sx, sy, scale)
+            score = -0.17 * hypot(sx - x, sy - y) - 1.8 * max(0.0, 60 - margin)
+            score -= 0.65 * max(0.0, hypot(sx - self.cx, sy - self.cy) - quiet_radius)
+            for rival in enemies:
+                gap = hypot(rival["x"] - sx, rival["y"] - sy)
+                if gap < 380:
+                    score -= 0.16 * max(0.0, 175 - gap)
+                    if self.clear(sx, sy, rival["x"], rival["y"], SHELL):
+                        score -= 22.0 + 0.28 * (380 - gap)
+            if score > best:
+                best, destination = score, (sx, sy)
+        return destination
+
     def bullet_step(self, x, y, vx, vy, dt, radius, ring_scale):
         speed = hypot(vx, vy)
         dx, dy = vx / speed, vy / speed
@@ -357,7 +382,7 @@ def agent(observation, configuration):
     faster_hull = heads_up and speed > 1.12 * enemies[0]["moveSpeed"]
     zone = observation["zone"]
     lane_threats = []
-    watch_reload = field_size in (2, 6)
+    watch_reload = field_size == 2
     target_paths = []
     muzzle_threats = []
     shell_count = defaultdict(int)
@@ -379,6 +404,11 @@ def agent(observation, configuration):
         else:
             vx, vy = 0.0, 0.0
         history[ident] = (ex, ey, vx, vy)
+        if heads_up and prev is not None:
+            # Project only velocity along the rival hull and discount a tight turn.
+            forward_x, forward_y = cos(enemy["angle"]), sin(enemy["angle"])
+            forward_speed = vx * forward_x + vy * forward_y
+            vx, vy = forward_speed * forward_x, forward_speed * forward_y
         distance = hypot(ex - x, ey - y)
         if distance > 420:
             continue
@@ -394,7 +424,7 @@ def agent(observation, configuration):
                         lane_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"]))
                 else:
                     lane_threats.append((ex, ey, ux, uy, enemy["bulletSpeed"]))
-        fx, fy = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.82)
+        fx, fy = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.96 if heads_up else 0.82)
         aim = atan2(fy - y, fx - x)
         if world.clear(x, y, fx, fy, SHELL + 0.5):
             turn_cost = abs(angle_diff(aim, heading)) * 37
@@ -448,6 +478,20 @@ def agent(observation, configuration):
             gx += (x - gx) * radius / middle
             gy += (y - gy) * radius / middle
 
+
+    if field_size in (4,) and len(enemies) > 1:
+        # Move to a shielded corridor that will still have a route into the next ring.
+        lead = clamp(route / speed + 3.0, 5.0, 15.0)
+        future_scale = safe_scale(zone, now + lead)
+        if world.margin(x, y, future_scale) > 45 and route < 2.4 * middle + 150:
+            if world.post is None or tick - world.post_tick >= 32:
+                quiet_radius = max(45.0, min(345.0, (110 - now) * 5.5))
+                world.post = world.safe_post(x, y, enemies, future_scale, quiet_radius)
+                world.post_tick = tick
+            gx, gy = world.post
+        else:
+            gx, gy = waypoint
+
     if heads_up and not faster_hull and target is None and margin > 100 and now < 92:
         rival = enemies[0]
         if middle < 145.0 or hypot(rival["x"] - x, rival["y"] - y) < 395:
@@ -500,7 +544,7 @@ def agent(observation, configuration):
                                      ex0 + end_dist * ux, ey0 + end_dist * uy))
     active = world.margin(x, y, zone["scale"]) >= 0
     initial_gap = nav_distance
-    time_trigger = field_size == 4
+    time_trigger = field_size in (2, 4)
     track_trigger = time_trigger or field_size == 4
     fire_step = max(1, _last_fire + 10 - tick) if track_trigger else 1
     gun_ready = fire_step <= 4 if track_trigger else tick - _last_fire >= 12
@@ -510,7 +554,7 @@ def agent(observation, configuration):
     if target:
         _, aim, enemy, is_bank = target
         ex, ey, vx, vy = history[enemy["id"]]
-        shot_x, shot_y = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.73)
+        shot_x, shot_y = firing_line(world, x, y, ex, ey, vx, vy, bullet_speed, 0.96 if heads_up else 0.73)
         gap = hypot(ex - x, ey - y)
         if watch_reload:
             # Compare the rival's turn/reload time with our approach time.
@@ -520,6 +564,10 @@ def agent(observation, configuration):
             rival_ready = (shell_count[enemy["id"]] < enemy["maxBullets"]
                            and max(turn_delay, reload_delay) < 0.24)
         tolerance = min(0.42, 0.020 + 17.0 / max(36.0, gap - 35.0))
+        if heads_up:
+            tolerance = min(0.32, 0.025 + 15.0 / max(40.0, gap - 35))
+            if own >= me["maxBullets"] - 1 and gap > 155 and enemy["hp"] > 1:
+                can_fire = False
         if field_size == 4:
             tolerance = min(0.18, 0.030 + 13.0 / max(45.0, gap))
             if melee and gap > 200 and own >= me["maxBullets"] - 2:
@@ -632,7 +680,7 @@ def agent(observation, configuration):
                 separation = hypot(px - predicted_x, py - predicted_y)
                 lower = DUEL_RANGE_MIN
                 if watch_reload:
-                    lower = 108.0 if rival_ready else 38.0
+                    lower = (77.0 if rival_ready else 45.0) if heads_up else (108.0 if rival_ready else 38.0)
                 elif faster_hull and facing_us < 0.85 and shell_count[enemy["id"]] < enemy["maxBullets"]:
                     lower = 100.0
                 score -= 0.67 * max(0.0, lower - separation)
@@ -654,6 +702,8 @@ def agent(observation, configuration):
                 # Crossing the line of sight forces the other hull to turn.
                 lateral = abs((px - x) * (ey - y) - (py - y) * (ex - x)) / max(1.0, gap)
                 lateral_weight = 0.20 if heads_up else (0.42 if facing_us < 0.65 else 0.05)
+                if heads_up:
+                    lateral_weight = 0.85 if rival_ready else 0.25
                 score += lateral_weight * lateral
             if not duel and target and gap < 140 and margin > 60 and now < 105:
                 score += min(0.0, hypot(px - ex, py - ey) - 105) * 0.18
