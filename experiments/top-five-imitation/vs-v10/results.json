@@ -1,0 +1,1971 @@
+{
+  "standard_all": {
+    "games": 16,
+    "wins": 0,
+    "draws": 0,
+    "losses": 16,
+    "mean_score_margin": -9142.0,
+    "median_score_margin": -7135.88
+  },
+  "standard_299_steps": {
+    "games": 7,
+    "wins": 0,
+    "draws": 0,
+    "losses": 7,
+    "mean_score_margin": -13726.69,
+    "median_score_margin": -16162.77
+  },
+  "standard_early_eliminations": {
+    "games": 9,
+    "wins": 0,
+    "draws": 0,
+    "losses": 9,
+    "mean_score_margin": -5576.14,
+    "median_score_margin": -5643.07
+  },
+  "standard_technical": {
+    "games": 0,
+    "wins": 0,
+    "draws": 0,
+    "losses": 0,
+    "mean_score_margin": null,
+    "median_score_margin": null
+  },
+  "standard_per_seat": [
+    {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "mean_score_margin": -10872.34,
+      "median_score_margin": -10014.33
+    },
+    {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "mean_score_margin": -7411.66,
+      "median_score_margin": -6081.35
+    }
+  ],
+  "diagnostic_completed": {
+    "games": 14,
+    "wins": 0,
+    "draws": 0,
+    "losses": 14,
+    "mean_score_margin": -9210.05,
+    "median_score_margin": -7765.75
+  },
+  "diagnostic_technical": [
+    {
+      "seed": 1003654027,
+      "map_sha256": "8f6e354fb915b612864e3ccc75616ee7859753ea83da602822fd0bd799ceff74",
+      "v11_seat": 1,
+      "turns": 66,
+      "status": "forfeit",
+      "v11_result": "win",
+      "scores": null,
+      "failure": [
+        [
+          "v10",
+          {
+            "kind": "error",
+            "phase": "act",
+            "turn": 66,
+            "detail": "ZeroDivisionError: float division by zero"
+          }
+        ]
+      ],
+      "ending": "forfeit"
+    },
+    {
+      "seed": 579791512,
+      "map_sha256": "0dfa5ec2836e87e3645961d76fd49a8dd06e1b9c049ff138860a69e53869a969",
+      "v11_seat": 0,
+      "turns": 56,
+      "status": "forfeit",
+      "v11_result": "win",
+      "scores": null,
+      "failure": [
+        [
+          "v10",
+          {
+            "kind": "error",
+            "phase": "act",
+            "turn": 56,
+            "detail": "ZeroDivisionError: float division by zero"
+          }
+        ]
+      ],
+      "ending": "forfeit"
+    }
+  ],
+  "standard_stages_full_games_only": {
+    "50": {
+      "n": 7,
+      "v11": {
+        "cash": 34.01,
+        "cargo": 46.64,
+        "collectors": 2.86,
+        "planters": 1.29,
+        "trees": 1.86
+      },
+      "v10": {
+        "cash": 327.21,
+        "cargo": 289.24,
+        "collectors": 7,
+        "planters": 2,
+        "trees": 7.86
+      }
+    },
+    "100": {
+      "n": 7,
+      "v11": {
+        "cash": 45.58,
+        "cargo": 67.86,
+        "collectors": 2.43,
+        "planters": 1.14,
+        "trees": 1.43
+      },
+      "v10": {
+        "cash": 3024.47,
+        "cargo": 458.38,
+        "collectors": 7.14,
+        "planters": 2.57,
+        "trees": 8.86
+      }
+    },
+    "150": {
+      "n": 7,
+      "v11": {
+        "cash": 280.96,
+        "cargo": 92.75,
+        "collectors": 3,
+        "planters": 0.57,
+        "trees": 1.43
+      },
+      "v10": {
+        "cash": 5861.02,
+        "cargo": 713.84,
+        "collectors": 7,
+        "planters": 2.86,
+        "trees": 9.29
+      }
+    },
+    "200": {
+      "n": 7,
+      "v11": {
+        "cash": 526.25,
+        "cargo": 98.44,
+        "collectors": 3.57,
+        "planters": 1.14,
+        "trees": 1.71
+      },
+      "v10": {
+        "cash": 9047.86,
+        "cargo": 442.99,
+        "collectors": 7.14,
+        "planters": 2.57,
+        "trees": 8.71
+      }
+    },
+    "250": {
+      "n": 7,
+      "v11": {
+        "cash": 724.77,
+        "cargo": 143.67,
+        "collectors": 4.29,
+        "planters": 1.29,
+        "trees": 2.14
+      },
+      "v10": {
+        "cash": 11857.24,
+        "cargo": 472.6,
+        "collectors": 7.86,
+        "planters": 2.14,
+        "trees": 9
+      }
+    },
+    "280": {
+      "n": 7,
+      "v11": {
+        "cash": 1033.92,
+        "cargo": 179.16,
+        "collectors": 4.14,
+        "planters": 0.71,
+        "trees": 2.29
+      },
+      "v10": {
+        "cash": 13638.2,
+        "cargo": 526.97,
+        "collectors": 8,
+        "planters": 1.43,
+        "trees": 7.14
+      }
+    },
+    "290": {
+      "n": 7,
+      "v11": {
+        "cash": 1122.73,
+        "cargo": 221.14,
+        "collectors": 3.29,
+        "planters": 0.71,
+        "trees": 1.57
+      },
+      "v10": {
+        "cash": 14340.32,
+        "cargo": 433.51,
+        "collectors": 7.57,
+        "planters": 1.43,
+        "trees": 5.86
+      }
+    },
+    "299": {
+      "n": 7,
+      "v11": {
+        "cash": 1318.61,
+        "cargo": 70.09,
+        "collectors": 2.57,
+        "planters": 0.43,
+        "trees": 1.57
+      },
+      "v10": {
+        "cash": 15045.29,
+        "cargo": 113.08,
+        "collectors": 6.14,
+        "planters": 1.43,
+        "trees": 3.86
+      }
+    }
+  },
+  "games": [
+    {
+      "seed": 1003654027,
+      "map_sha256": "8f6e354fb915b612864e3ccc75616ee7859753ea83da602822fd0bd799ceff74",
+      "v11_seat": 1,
+      "turns": 102,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -199,
+        "v10": 3433.64
+      },
+      "failure": [],
+      "cash": {
+        "v11": 1.08,
+        "v10": 3403.72
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 1.08,
+            "cargo": 67.4,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 285.41,
+            "cargo": 246.51,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 10
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 1.08,
+            "cargo": 144.1,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3415.78,
+            "cargo": 435.74,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 8
+          }
+        },
+        "102": {
+          "v11": {
+            "cash": 1.08,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3403.72,
+            "cargo": 668.14,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 1.08,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 579791512,
+      "map_sha256": "0dfa5ec2836e87e3645961d76fd49a8dd06e1b9c049ff138860a69e53869a969",
+      "v11_seat": 0,
+      "turns": 94,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -207,
+        "v10": 3232.04
+      },
+      "failure": [],
+      "cash": {
+        "v11": 15.02,
+        "v10": 3293.18
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 15.02,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 1,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 197.19,
+            "cargo": 294.21,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "94": {
+          "v11": {
+            "cash": 15.02,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3293.18,
+            "cargo": 1050.71,
+            "collectors": 8,
+            "planters": 1,
+            "trees": 9
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 15.02,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 3244424724,
+      "map_sha256": "dfc447a55c2447c7a7adf7e6401b88ba455e01beb295fb93094bd9b57440f2eb",
+      "v11_seat": 0,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 3586.8,
+        "v10": 11287.34
+      },
+      "failure": [],
+      "cash": {
+        "v11": 3586.8,
+        "v10": 11287.34
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 141.56,
+            "cargo": 78.44,
+            "collectors": 4,
+            "planters": 0,
+            "trees": 2
+          },
+          "v10": {
+            "cash": 267.63,
+            "cargo": 202.45,
+            "collectors": 7,
+            "planters": 1,
+            "trees": 8
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 33.61,
+            "cargo": 102.89,
+            "collectors": 5,
+            "planters": 3,
+            "trees": 2
+          },
+          "v10": {
+            "cash": 2243.77,
+            "cargo": 104.39,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 10
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 595.87,
+            "cargo": 30.0,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 6
+          },
+          "v10": {
+            "cash": 4584.66,
+            "cargo": 340.07,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 6
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 1309.57,
+            "cargo": 140.91,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 5
+          },
+          "v10": {
+            "cash": 6727.62,
+            "cargo": 592.24,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 1
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 2119.61,
+            "cargo": 514.24,
+            "collectors": 6,
+            "planters": 4,
+            "trees": 5
+          },
+          "v10": {
+            "cash": 8882.44,
+            "cargo": 540.29,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 3038.68,
+            "cargo": 20.81,
+            "collectors": 5,
+            "planters": 3,
+            "trees": 8
+          },
+          "v10": {
+            "cash": 10246.33,
+            "cargo": 537.51,
+            "collectors": 8,
+            "planters": 1,
+            "trees": 2
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 3083.67,
+            "cargo": 266.56,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 7
+          },
+          "v10": {
+            "cash": 10573.67,
+            "cargo": 591.75,
+            "collectors": 7,
+            "planters": 1,
+            "trees": 2
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 3586.8,
+            "cargo": 58.44,
+            "collectors": 4,
+            "planters": 1,
+            "trees": 6
+          },
+          "v10": {
+            "cash": 11287.34,
+            "cargo": 5.97,
+            "collectors": 5,
+            "planters": 1,
+            "trees": 0
+          }
+        }
+      }
+    },
+    {
+      "seed": 579791512,
+      "map_sha256": "0dfa5ec2836e87e3645961d76fd49a8dd06e1b9c049ff138860a69e53869a969",
+      "v11_seat": 1,
+      "turns": 127,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -174,
+        "v10": 5469.07
+      },
+      "failure": [],
+      "cash": {
+        "v11": 23.66,
+        "v10": 5493.93
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 18.26,
+            "cargo": 149.54,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 177.85,
+            "cargo": 521.01,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 23.66,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3621.81,
+            "cargo": 541.89,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 8
+          }
+        },
+        "127": {
+          "v11": {
+            "cash": 23.66,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 5493.93,
+            "cargo": 246.97,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 10
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 23.66,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 1003654027,
+      "map_sha256": "8f6e354fb915b612864e3ccc75616ee7859753ea83da602822fd0bd799ceff74",
+      "v11_seat": 0,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 249.94,
+        "v10": 16553.56
+      },
+      "failure": [],
+      "cash": {
+        "v11": 249.94,
+        "v10": 16553.56
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 35.39,
+            "cargo": 0,
+            "collectors": 3,
+            "planters": 1,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 20.88,
+            "cargo": 311.52,
+            "collectors": 5,
+            "planters": 2,
+            "trees": 7
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 4.85,
+            "cargo": 1.91,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 2914.09,
+            "cargo": 336.93,
+            "collectors": 7,
+            "planters": 2,
+            "trees": 10
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 4.85,
+            "cargo": 107.48,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 5911.87,
+            "cargo": 935.49,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 10
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 2.38,
+            "cargo": 203.65,
+            "collectors": 2,
+            "planters": 1,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 9699.06,
+            "cargo": 57.58,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 12
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 158.16,
+            "cargo": 342.51,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 13041.46,
+            "cargo": 339.72,
+            "collectors": 9,
+            "planters": 1,
+            "trees": 9
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 173.95,
+            "cargo": 513.75,
+            "collectors": 3,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 14733.51,
+            "cargo": 597.75,
+            "collectors": 8,
+            "planters": 1,
+            "trees": 8
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 249.94,
+            "cargo": 525.91,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 15660.2,
+            "cargo": 359.33,
+            "collectors": 9,
+            "planters": 1,
+            "trees": 9
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 249.94,
+            "cargo": 24.18,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 16553.56,
+            "cargo": 587.52,
+            "collectors": 8,
+            "planters": 1,
+            "trees": 7
+          }
+        }
+      }
+    },
+    {
+      "seed": 3244424724,
+      "map_sha256": "dfc447a55c2447c7a7adf7e6401b88ba455e01beb295fb93094bd9b57440f2eb",
+      "v11_seat": 1,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 1337.68,
+        "v10": 17500.45
+      },
+      "failure": [],
+      "cash": {
+        "v11": 1337.68,
+        "v10": 17500.45
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 1.42,
+            "cargo": 71.15,
+            "collectors": 1,
+            "planters": 1,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 615.4,
+            "cargo": 273.75,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 12
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 19.97,
+            "cargo": 0,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 3878.06,
+            "cargo": 533.08,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 7
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 15.27,
+            "cargo": 59.05,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 7287.12,
+            "cargo": 796.86,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 12
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 58.49,
+            "cargo": 193.12,
+            "collectors": 3,
+            "planters": 2,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 11379.29,
+            "cargo": 495.66,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 357.99,
+            "cargo": 80.21,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 3
+          },
+          "v10": {
+            "cash": 14172.79,
+            "cargo": 384.18,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 7
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 1038.63,
+            "cargo": 150.51,
+            "collectors": 9,
+            "planters": 0,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 15696.17,
+            "cargo": 960.83,
+            "collectors": 9,
+            "planters": 0,
+            "trees": 6
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 1186.5,
+            "cargo": 274.61,
+            "collectors": 8,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 16454.06,
+            "cargo": 805.52,
+            "collectors": 9,
+            "planters": 0,
+            "trees": 4
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 1337.68,
+            "cargo": 352.83,
+            "collectors": 6,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 17500.45,
+            "cargo": 143.23,
+            "collectors": 8,
+            "planters": 0,
+            "trees": 3
+          }
+        }
+      }
+    },
+    {
+      "seed": 3535913276,
+      "map_sha256": "be8d4cab75cdb9a93b985c94bb11ba84ddff41cce8ca1ea1939eb53e7a0ca90d",
+      "v11_seat": 1,
+      "turns": 103,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -198,
+        "v10": 2907.76
+      },
+      "failure": [],
+      "cash": {
+        "v11": 28.15,
+        "v10": 2935.53
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 31.44,
+            "cargo": 20.75,
+            "collectors": 2,
+            "planters": 2,
+            "trees": 2
+          },
+          "v10": {
+            "cash": 156.47,
+            "cargo": 56.48,
+            "collectors": 7,
+            "planters": 2,
+            "trees": 7
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 28.15,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 2624.03,
+            "cargo": 422.95,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "103": {
+          "v11": {
+            "cash": 28.15,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 2935.53,
+            "cargo": 294.02,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 11
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 28.15,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 2219885988,
+      "map_sha256": "074eee539ac67cc90b71c394556a3b01d9fd5464c6a066ab2832af126ed8a272",
+      "v11_seat": 1,
+      "turns": 139,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -162,
+        "v10": 6357.64
+      },
+      "failure": [],
+      "cash": {
+        "v11": 14.76,
+        "v10": 6383.62
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 22.33,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 1,
+            "trees": 2
+          },
+          "v10": {
+            "cash": 486.68,
+            "cargo": 265.99,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 14.76,
+            "cargo": 176.1,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3742.54,
+            "cargo": 417.48,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 10
+          }
+        },
+        "139": {
+          "v11": {
+            "cash": 14.76,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 6383.62,
+            "cargo": 956.62,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 11
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 14.76,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 3535913276,
+      "map_sha256": "be8d4cab75cdb9a93b985c94bb11ba84ddff41cce8ca1ea1939eb53e7a0ca90d",
+      "v11_seat": 0,
+      "turns": 231,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -70,
+        "v10": 11974.23
+      },
+      "failure": [],
+      "cash": {
+        "v11": 28.46,
+        "v10": 11956.47
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 23.25,
+            "cargo": 29.2,
+            "collectors": 1,
+            "planters": 1,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 414.36,
+            "cargo": 565.1,
+            "collectors": 5,
+            "planters": 3,
+            "trees": 12
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 28.46,
+            "cargo": 29.78,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3401.4,
+            "cargo": 649.67,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 28.46,
+            "cargo": 189.64,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 6376.11,
+            "cargo": 1028.65,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 28.46,
+            "cargo": 411.11,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 9869.44,
+            "cargo": 735.46,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "231": {
+          "v11": {
+            "cash": 28.46,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 11956.47,
+            "cargo": 945.21,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 12
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 28.46,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 1853323256,
+      "map_sha256": "5c749b7374a77406f1e9c5f9b4ca5bad3712319a10d04fe4e3b24e154047231f",
+      "v11_seat": 1,
+      "turns": 149,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -152,
+        "v10": 6419.22
+      },
+      "failure": [],
+      "cash": {
+        "v11": 27.57,
+        "v10": 6451.59
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 6.59,
+            "cargo": 81.96,
+            "collectors": 5,
+            "planters": 1,
+            "trees": 2
+          },
+          "v10": {
+            "cash": 193.96,
+            "cargo": 198.93,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 6
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 12.34,
+            "cargo": 77.21,
+            "collectors": 2,
+            "planters": 1,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 2779.06,
+            "cargo": 670.81,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 10
+          }
+        },
+        "149": {
+          "v11": {
+            "cash": 27.57,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 6451.59,
+            "cargo": 410.65,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 10
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 27.57,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 2219885988,
+      "map_sha256": "074eee539ac67cc90b71c394556a3b01d9fd5464c6a066ab2832af126ed8a272",
+      "v11_seat": 0,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 191.56,
+        "v10": 18876.04
+      },
+      "failure": [],
+      "cash": {
+        "v11": 191.56,
+        "v10": 18876.04
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 16.4,
+            "cargo": 0,
+            "collectors": 2,
+            "planters": 3,
+            "trees": 2
+          },
+          "v10": {
+            "cash": 393.48,
+            "cargo": 308.41,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 7
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 16.59,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3850.21,
+            "cargo": 537.13,
+            "collectors": 7,
+            "planters": 2,
+            "trees": 10
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 16.59,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 7235.34,
+            "cargo": 649.48,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 12
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 78.63,
+            "cargo": 0,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 10923.4,
+            "cargo": 914.32,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 13
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 18.63,
+            "cargo": 1.03,
+            "collectors": 3,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 14977.81,
+            "cargo": 764.32,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 176.26,
+            "cargo": 0,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 17296.0,
+            "cargo": 459.08,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 12
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 176.26,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 18334.33,
+            "cargo": 249.31,
+            "collectors": 7,
+            "planters": 2,
+            "trees": 9
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 191.56,
+            "cargo": 12.1,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 18876.04,
+            "cargo": 26.47,
+            "collectors": 6,
+            "planters": 2,
+            "trees": 6
+          }
+        }
+      }
+    },
+    {
+      "seed": 1540218120,
+      "map_sha256": "65f78928792f25f4697d21a32eef85629abe7a806ab43e0f43461b4c93252d35",
+      "v11_seat": 1,
+      "turns": 53,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -248,
+        "v10": 997.2
+      },
+      "failure": [],
+      "cash": {
+        "v11": 14.4,
+        "v10": 1031.17
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 14.4,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 871.32,
+            "cargo": 241.94,
+            "collectors": 8,
+            "planters": 1,
+            "trees": 10
+          }
+        },
+        "53": {
+          "v11": {
+            "cash": 14.4,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 1031.17,
+            "cargo": 216.1,
+            "collectors": 8,
+            "planters": 1,
+            "trees": 10
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 14.4,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 1853323256,
+      "map_sha256": "5c749b7374a77406f1e9c5f9b4ca5bad3712319a10d04fe4e3b24e154047231f",
+      "v11_seat": 0,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 3608.34,
+        "v10": 9086.27
+      },
+      "failure": [],
+      "cash": {
+        "v11": 3608.34,
+        "v10": 9086.27
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 21.69,
+            "cargo": 125.87,
+            "collectors": 5,
+            "planters": 3,
+            "trees": 5
+          },
+          "v10": {
+            "cash": 146.82,
+            "cargo": 399.57,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 5
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 145.37,
+            "cargo": 321.02,
+            "collectors": 5,
+            "planters": 5,
+            "trees": 7
+          },
+          "v10": {
+            "cash": 1601.69,
+            "cargo": 800.09,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 4
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 1306.6,
+            "cargo": 332.49,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 4
+          },
+          "v10": {
+            "cash": 3803.76,
+            "cargo": 947.71,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 4
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 2075.29,
+            "cargo": 125.88,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 5
+          },
+          "v10": {
+            "cash": 5654.91,
+            "cargo": 414.5,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 2
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 2333.29,
+            "cargo": 67.7,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 7
+          },
+          "v10": {
+            "cash": 6833.57,
+            "cargo": 471.15,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 6
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 2717.92,
+            "cargo": 379.9,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 7
+          },
+          "v10": {
+            "cash": 8252.33,
+            "cargo": 443.61,
+            "collectors": 9,
+            "planters": 1,
+            "trees": 0
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 2906.83,
+            "cargo": 480.88,
+            "collectors": 6,
+            "planters": 2,
+            "trees": 4
+          },
+          "v10": {
+            "cash": 8535.91,
+            "cargo": 546.91,
+            "collectors": 7,
+            "planters": 1,
+            "trees": 1
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 3608.34,
+            "cargo": 43.07,
+            "collectors": 6,
+            "planters": 2,
+            "trees": 5
+          },
+          "v10": {
+            "cash": 9086.27,
+            "cargo": 0,
+            "collectors": 4,
+            "planters": 1,
+            "trees": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 1493535696,
+      "map_sha256": "3a9c5d06f198f85f8b4e347a6c0090e631dd0dcf5056fd9eb029a291591ab083",
+      "v11_seat": 0,
+      "turns": 198,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": -103,
+        "v10": 7881.42
+      },
+      "failure": [],
+      "cash": {
+        "v11": 11.09,
+        "v10": 7914.64
+      },
+      "ending": "referee_elimination",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 19.56,
+            "cargo": 98.29,
+            "collectors": 4,
+            "planters": 3,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 223.56,
+            "cargo": 234.24,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 10
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 10.19,
+            "cargo": 57.39,
+            "collectors": 3,
+            "planters": 3,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 2489.06,
+            "cargo": 149.05,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 9
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 15.34,
+            "cargo": 74.4,
+            "collectors": 2,
+            "planters": 1,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 4738.06,
+            "cargo": 272.43,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 8
+          }
+        },
+        "198": {
+          "v11": {
+            "cash": 11.09,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 7914.64,
+            "cargo": 131.18,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 10
+          }
+        }
+      },
+      "eliminated_side_final_assets": {
+        "cash": 11.09,
+        "cargo": 0,
+        "collectors": 0,
+        "planters": 0,
+        "trees": 0
+      }
+    },
+    {
+      "seed": 1540218120,
+      "map_sha256": "65f78928792f25f4697d21a32eef85629abe7a806ab43e0f43461b4c93252d35",
+      "v11_seat": 0,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 182.35,
+        "v10": 15526.83
+      },
+      "failure": [],
+      "cash": {
+        "v11": 182.35,
+        "v10": 15526.83
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 6.81,
+            "cargo": 51.0,
+            "collectors": 2,
+            "planters": 1,
+            "trees": 3
+          },
+          "v10": {
+            "cash": 389.18,
+            "cargo": 165.13,
+            "collectors": 6,
+            "planters": 2,
+            "trees": 6
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 83.88,
+            "cargo": 0,
+            "collectors": 2,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 2993.93,
+            "cargo": 497.92,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 23.88,
+            "cargo": 115.52,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 5721.93,
+            "cargo": 1070.08,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 119.19,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 9237.19,
+            "cargo": 436.56,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 12
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 12.71,
+            "cargo": 0,
+            "collectors": 4,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 12477.33,
+            "cargo": 205.5,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 18.41,
+            "cargo": 189.18,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 14288.52,
+            "cargo": 180.32,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 11
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 182.35,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 14953.35,
+            "cargo": 217.78,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 9
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 182.35,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 15526.83,
+            "cargo": 24.24,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 5
+          }
+        }
+      }
+    },
+    {
+      "seed": 1493535696,
+      "map_sha256": "3a9c5d06f198f85f8b4e347a6c0090e631dd0dcf5056fd9eb029a291591ab083",
+      "v11_seat": 1,
+      "turns": 299,
+      "status": "completed",
+      "v11_result": "loss",
+      "scores": {
+        "v11": 73.58,
+        "v10": 16486.56
+      },
+      "failure": [],
+      "cash": {
+        "v11": 73.58,
+        "v10": 16486.56
+      },
+      "ending": "horizon",
+      "checkpoints": {
+        "50": {
+          "v11": {
+            "cash": 14.81,
+            "cargo": 0,
+            "collectors": 3,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 457.08,
+            "cargo": 363.82,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 10
+          }
+        },
+        "100": {
+          "v11": {
+            "cash": 14.81,
+            "cargo": 49.22,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 3689.53,
+            "cargo": 399.1,
+            "collectors": 7,
+            "planters": 3,
+            "trees": 10
+          }
+        },
+        "150": {
+          "v11": {
+            "cash": 3.68,
+            "cargo": 4.72,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 6482.47,
+            "cargo": 257.18,
+            "collectors": 6,
+            "planters": 3,
+            "trees": 10
+          }
+        },
+        "200": {
+          "v11": {
+            "cash": 40.18,
+            "cargo": 25.5,
+            "collectors": 3,
+            "planters": 0,
+            "trees": 1
+          },
+          "v10": {
+            "cash": 9713.54,
+            "cargo": 190.05,
+            "collectors": 6,
+            "planters": 2,
+            "trees": 10
+          }
+        },
+        "250": {
+          "v11": {
+            "cash": 72.99,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 12615.28,
+            "cargo": 603.02,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 12
+          }
+        },
+        "280": {
+          "v11": {
+            "cash": 73.58,
+            "cargo": 0,
+            "collectors": 1,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 14954.54,
+            "cargo": 509.71,
+            "collectors": 8,
+            "planters": 2,
+            "trees": 11
+          }
+        },
+        "290": {
+          "v11": {
+            "cash": 73.58,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 15870.69,
+            "cargo": 263.96,
+            "collectors": 7,
+            "planters": 2,
+            "trees": 7
+          }
+        },
+        "299": {
+          "v11": {
+            "cash": 73.58,
+            "cargo": 0,
+            "collectors": 0,
+            "planters": 0,
+            "trees": 0
+          },
+          "v10": {
+            "cash": 16486.56,
+            "cargo": 4.16,
+            "collectors": 5,
+            "planters": 2,
+            "trees": 5
+          }
+        }
+      }
+    }
+  ]
+}

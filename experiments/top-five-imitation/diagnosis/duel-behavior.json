@@ -1,0 +1,1157 @@
+{
+ "aggregate": {
+  "first50": {
+   "v11": {
+    "turns": 800,
+    "cargo_arriving_per_turn": 3.59,
+    "low_cash_treeless_pct": 47.75,
+    "mean_workers": 3.13,
+    "mean_trees": 0.79,
+    "alternating_pct": 1.21,
+    "still_pct": 3.56
+   },
+   "v10": {
+    "turns": 800,
+    "cargo_arriving_per_turn": 8.83,
+    "low_cash_treeless_pct": 15.38,
+    "mean_workers": 5.81,
+    "mean_trees": 3.3,
+    "alternating_pct": 2.32,
+    "still_pct": 0.0
+   }
+  },
+  "51to150": {
+   "v11": {
+    "turns": 1317,
+    "cargo_arriving_per_turn": 2.79,
+    "low_cash_treeless_pct": 56.26,
+    "mean_workers": 2.96,
+    "mean_trees": 0.87,
+    "alternating_pct": 1.51,
+    "still_pct": 5.87
+   },
+   "v10": {
+    "turns": 1317,
+    "cargo_arriving_per_turn": 43.21,
+    "low_cash_treeless_pct": 0.0,
+    "mean_workers": 9.82,
+    "mean_trees": 9.76,
+    "alternating_pct": 3.57,
+    "still_pct": 0.15
+   }
+  },
+  "after150": {
+   "v11": {
+    "turns": 1172,
+    "cargo_arriving_per_turn": 7.42,
+    "low_cash_treeless_pct": 34.98,
+    "mean_workers": 4.29,
+    "mean_trees": 1.54,
+    "alternating_pct": 0.91,
+    "still_pct": 2.85
+   },
+   "v10": {
+    "turns": 1172,
+    "cargo_arriving_per_turn": 50.99,
+    "low_cash_treeless_pct": 0.0,
+    "mean_workers": 9.75,
+    "mean_trees": 8.57,
+    "alternating_pct": 1.87,
+    "still_pct": 0.07
+   }
+  },
+  "all": {
+   "v11": {
+    "turns": 3289,
+    "cargo_arriving_per_turn": 4.63,
+    "low_cash_treeless_pct": 46.61,
+    "mean_workers": 3.48,
+    "mean_trees": 1.09,
+    "alternating_pct": 1.16,
+    "still_pct": 3.98
+   },
+   "v10": {
+    "turns": 3289,
+    "cargo_arriving_per_turn": 37.62,
+    "low_cash_treeless_pct": 3.74,
+    "mean_workers": 8.82,
+    "mean_trees": 7.77,
+    "alternating_pct": 2.7,
+    "still_pct": 0.1
+   }
+  }
+ },
+ "per_game": [
+  {
+   "seed": 1003654027,
+   "v11_seat": 1,
+   "turns": 102,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 575.920000000001,
+      "tree_turns": 0,
+      "worker_turns": 80,
+      "no_tree_no_recruit_money_turns": 49,
+      "collector_windows": 58,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 11.083200000000001
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 2560.2499999999995,
+      "tree_turns": 139,
+      "worker_turns": 250,
+      "no_tree_no_recruit_money_turns": 8,
+      "collector_windows": 154,
+      "positive_base_arrivals": 7,
+      "arriving_cargo": 346.34909999999996,
+      "offbase_alternating_no_gain_4": 7
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 52,
+      "cash_turns": 56.15999999999994,
+      "tree_turns": 0,
+      "worker_turns": 51,
+      "no_tree_no_recruit_money_turns": 52,
+      "collector_windows": 51
+     },
+     "v10": {
+      "turns": 52,
+      "cash_turns": 91415.66,
+      "tree_turns": 630,
+      "worker_turns": 517,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 432,
+      "offbase_alternating_no_gain_4": 40,
+      "positive_base_arrivals": 10,
+      "arriving_cargo": 1625.4961469999998
+     }
+    }
+   }
+  },
+  {
+   "seed": 579791512,
+   "v11_seat": 0,
+   "turns": 94,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 713.2999999999995,
+      "tree_turns": 20,
+      "worker_turns": 84,
+      "no_tree_no_recruit_money_turns": 34,
+      "collector_windows": 32,
+      "positive_base_arrivals": 3,
+      "arriving_cargo": 50.72024999999999
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 2219.9799999999996,
+      "tree_turns": 199,
+      "worker_turns": 253,
+      "no_tree_no_recruit_money_turns": 5,
+      "collector_windows": 142,
+      "positive_base_arrivals": 9,
+      "arriving_cargo": 315.546,
+      "offbase_alternating_no_gain_4": 1
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 44,
+      "cash_turns": 660.8799999999997,
+      "tree_turns": 0,
+      "worker_turns": 43,
+      "no_tree_no_recruit_money_turns": 44
+     },
+     "v10": {
+      "turns": 44,
+      "cash_turns": 71951.74999999999,
+      "tree_turns": 457,
+      "worker_turns": 439,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 352,
+      "offbase_alternating_no_gain_4": 16,
+      "positive_base_arrivals": 12,
+      "arriving_cargo": 2109.813
+     }
+    }
+   }
+  },
+  {
+   "seed": 3244424724,
+   "v11_seat": 0,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 2486.1000000000004,
+      "tree_turns": 48,
+      "worker_turns": 242,
+      "no_tree_no_recruit_money_turns": 15,
+      "collector_windows": 125,
+      "positive_base_arrivals": 12,
+      "arriving_cargo": 501.6687
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 3311.0700000000006,
+      "tree_turns": 164,
+      "worker_turns": 306,
+      "no_tree_no_recruit_money_turns": 14,
+      "collector_windows": 160,
+      "positive_base_arrivals": 8,
+      "arriving_cargo": 457.5831
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 17814.98,
+      "tree_turns": 310,
+      "worker_turns": 781,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 462,
+      "positive_base_arrivals": 15,
+      "arriving_cargo": 866.81833869,
+      "offbase_alternating_no_gain_4": 3
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 211364.82,
+      "tree_turns": 796,
+      "worker_turns": 977,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 624,
+      "positive_base_arrivals": 28,
+      "arriving_cargo": 3555.3639524999994,
+      "offbase_alternating_no_gain_4": 4
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 272453.3300000001,
+      "tree_turns": 834,
+      "worker_turns": 1414,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 947,
+      "offbase_alternating_no_gain_4": 1,
+      "positive_base_arrivals": 32,
+      "arriving_cargo": 2720.0738307,
+      "offbase_still_no_gain_4": 7
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 1161113.1700000004,
+      "tree_turns": 709,
+      "worker_turns": 1420,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 1005,
+      "positive_base_arrivals": 56,
+      "arriving_cargo": 6294.479397449997,
+      "offbase_alternating_no_gain_4": 1
+     }
+    }
+   }
+  },
+  {
+   "seed": 579791512,
+   "v11_seat": 1,
+   "turns": 127,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1105.07,
+      "tree_turns": 16,
+      "worker_turns": 127,
+      "no_tree_no_recruit_money_turns": 29,
+      "collector_windows": 81,
+      "positive_base_arrivals": 4,
+      "arriving_cargo": 133.71006899999998
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 2488.0899999999997,
+      "tree_turns": 205,
+      "worker_turns": 287,
+      "no_tree_no_recruit_money_turns": 4,
+      "collector_windows": 164,
+      "positive_base_arrivals": 10,
+      "arriving_cargo": 290.86499999999995
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 77,
+      "cash_turns": 2014.4200000000028,
+      "tree_turns": 0,
+      "worker_turns": 78,
+      "no_tree_no_recruit_money_turns": 68,
+      "collector_windows": 70,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 65.4008980248,
+      "offbase_still_no_gain_4": 27
+     },
+     "v10": {
+      "turns": 77,
+      "cash_turns": 221162.78999999998,
+      "tree_turns": 833,
+      "worker_turns": 756,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 517,
+      "positive_base_arrivals": 23,
+      "arriving_cargo": 3856.2934410299995,
+      "offbase_alternating_no_gain_4": 5
+     }
+    }
+   }
+  },
+  {
+   "seed": 1003654027,
+   "v11_seat": 0,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1752.22,
+      "tree_turns": 47,
+      "worker_turns": 104,
+      "no_tree_no_recruit_money_turns": 11,
+      "collector_windows": 59,
+      "positive_base_arrivals": 2,
+      "arriving_cargo": 214.14449999999997,
+      "offbase_alternating_no_gain_4": 9
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 1373.0700000000004,
+      "tree_turns": 115,
+      "worker_turns": 229,
+      "no_tree_no_recruit_money_turns": 8,
+      "collector_windows": 124,
+      "positive_base_arrivals": 5,
+      "arriving_cargo": 221.8263,
+      "offbase_alternating_no_gain_4": 12
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 2473.9199999999946,
+      "tree_turns": 19,
+      "worker_turns": 170,
+      "no_tree_no_recruit_money_turns": 64,
+      "collector_windows": 124,
+      "offbase_alternating_no_gain_4": 2,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 106.29149999999998,
+      "offbase_still_no_gain_4": 34
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 269403.1599999999,
+      "tree_turns": 969,
+      "worker_turns": 935,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 686,
+      "offbase_alternating_no_gain_4": 35,
+      "positive_base_arrivals": 28,
+      "arriving_cargo": 4450.087799999999
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 16539.440000000017,
+      "tree_turns": 13,
+      "worker_turns": 370,
+      "no_tree_no_recruit_money_turns": 53,
+      "collector_windows": 300,
+      "positive_base_arrivals": 4,
+      "arriving_cargo": 447.53629374498684,
+      "offbase_still_no_gain_4": 4,
+      "offbase_alternating_no_gain_4": 2
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 1664580.8400000003,
+      "tree_turns": 1486,
+      "worker_turns": 1466,
+      "no_tree_no_recruit_money_turns": 0,
+      "positive_base_arrivals": 59,
+      "arriving_cargo": 8654.072699999999,
+      "collector_windows": 1172,
+      "offbase_alternating_no_gain_4": 28
+     }
+    }
+   }
+  },
+  {
+   "seed": 3244424724,
+   "v11_seat": 1,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 470.22000000000077,
+      "tree_turns": 0,
+      "worker_turns": 147,
+      "no_tree_no_recruit_money_turns": 47,
+      "collector_windows": 79,
+      "positive_base_arrivals": 3,
+      "arriving_cargo": 71.4267,
+      "offbase_still_no_gain_4": 9
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 5621.119999999999,
+      "tree_turns": 262,
+      "worker_turns": 340,
+      "no_tree_no_recruit_money_turns": 5,
+      "collector_windows": 214,
+      "positive_base_arrivals": 9,
+      "arriving_cargo": 440.9154,
+      "offbase_alternating_no_gain_4": 9
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 1722.2199999999998,
+      "tree_turns": 24,
+      "worker_turns": 184,
+      "no_tree_no_recruit_money_turns": 74,
+      "collector_windows": 135,
+      "positive_base_arrivals": 2,
+      "arriving_cargo": 65.62632957599999,
+      "offbase_alternating_no_gain_4": 13,
+      "offbase_still_no_gain_4": 16
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 404731.68999999994,
+      "tree_turns": 1072,
+      "worker_turns": 995,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 746,
+      "offbase_alternating_no_gain_4": 54,
+      "positive_base_arrivals": 33,
+      "arriving_cargo": 4694.9931,
+      "offbase_still_no_gain_4": 14
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 50720.340000000026,
+      "tree_turns": 174,
+      "worker_turns": 977,
+      "no_tree_no_recruit_money_turns": 43,
+      "collector_windows": 799,
+      "positive_base_arrivals": 25,
+      "arriving_cargo": 1899.5484199096177,
+      "offbase_alternating_no_gain_4": 15,
+      "offbase_still_no_gain_4": 19
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 1869259.4599999993,
+      "tree_turns": 1296,
+      "worker_turns": 1456,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 1116,
+      "positive_base_arrivals": 60,
+      "arriving_cargo": 8095.669036499999,
+      "offbase_alternating_no_gain_4": 20
+     }
+    }
+   }
+  },
+  {
+   "seed": 3535913276,
+   "v11_seat": 1,
+   "turns": 103,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1498.09,
+      "tree_turns": 87,
+      "worker_turns": 203,
+      "no_tree_no_recruit_money_turns": 5,
+      "collector_windows": 83,
+      "positive_base_arrivals": 7,
+      "arriving_cargo": 265.1442
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 1944.93,
+      "tree_turns": 143,
+      "worker_turns": 292,
+      "no_tree_no_recruit_money_turns": 5,
+      "collector_windows": 144,
+      "positive_base_arrivals": 10,
+      "arriving_cargo": 400.9932,
+      "offbase_alternating_no_gain_4": 3
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 53,
+      "cash_turns": 1424.0900000000006,
+      "tree_turns": 20,
+      "worker_turns": 87,
+      "no_tree_no_recruit_money_turns": 31,
+      "collector_windows": 50,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 70.61693559599999
+     },
+     "v10": {
+      "turns": 53,
+      "cash_turns": 57835.770000000004,
+      "tree_turns": 534,
+      "worker_turns": 521,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 365,
+      "positive_base_arrivals": 12,
+      "arriving_cargo": 2068.8513000000003,
+      "offbase_alternating_no_gain_4": 18
+     }
+    }
+   }
+  },
+  {
+   "seed": 2219885988,
+   "v11_seat": 1,
+   "turns": 139,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1033.98,
+      "tree_turns": 68,
+      "worker_turns": 127,
+      "no_tree_no_recruit_money_turns": 7,
+      "collector_windows": 35,
+      "positive_base_arrivals": 5,
+      "arriving_cargo": 104.43767999999999
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 4432.64,
+      "tree_turns": 197,
+      "worker_turns": 319,
+      "no_tree_no_recruit_money_turns": 5,
+      "collector_windows": 181,
+      "positive_base_arrivals": 12,
+      "arriving_cargo": 575.7447299999999,
+      "offbase_alternating_no_gain_4": 11
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 89,
+      "cash_turns": 2338.200000000004,
+      "tree_turns": 47,
+      "worker_turns": 136,
+      "no_tree_no_recruit_money_turns": 40,
+      "collector_windows": 108,
+      "offbase_still_no_gain_4": 8
+     },
+     "v10": {
+      "turns": 89,
+      "cash_turns": 307752.6300000001,
+      "tree_turns": 909,
+      "worker_turns": 888,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 707,
+      "offbase_alternating_no_gain_4": 36,
+      "positive_base_arrivals": 30,
+      "arriving_cargo": 4483.865400000001
+     }
+    }
+   }
+  },
+  {
+   "seed": 3535913276,
+   "v11_seat": 0,
+   "turns": 231,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1319.5900000000004,
+      "tree_turns": 0,
+      "worker_turns": 130,
+      "no_tree_no_recruit_money_turns": 39,
+      "collector_windows": 74,
+      "positive_base_arrivals": 7,
+      "arriving_cargo": 213.2569575,
+      "offbase_alternating_no_gain_4": 2
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 5153.869999999999,
+      "tree_turns": 197,
+      "worker_turns": 303,
+      "no_tree_no_recruit_money_turns": 5,
+      "collector_windows": 172,
+      "positive_base_arrivals": 11,
+      "arriving_cargo": 392.87489999999997,
+      "offbase_alternating_no_gain_4": 1
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 2752.8400000000024,
+      "tree_turns": 8,
+      "worker_turns": 108,
+      "no_tree_no_recruit_money_turns": 92,
+      "collector_windows": 100
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 356575.93000000005,
+      "tree_turns": 1035,
+      "worker_turns": 999,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 779,
+      "positive_base_arrivals": 33,
+      "arriving_cargo": 4919.7309,
+      "offbase_alternating_no_gain_4": 22
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 81,
+      "cash_turns": 2305.260000000002,
+      "tree_turns": 0,
+      "worker_turns": 80,
+      "no_tree_no_recruit_money_turns": 81,
+      "collector_windows": 80
+     },
+     "v10": {
+      "turns": 81,
+      "cash_turns": 758252.4899999999,
+      "tree_turns": 802,
+      "worker_turns": 810,
+      "no_tree_no_recruit_money_turns": 0,
+      "positive_base_arrivals": 29,
+      "arriving_cargo": 4622.653499999999,
+      "collector_windows": 648,
+      "offbase_alternating_no_gain_4": 12
+     }
+    }
+   }
+  },
+  {
+   "seed": 1853323256,
+   "v11_seat": 1,
+   "turns": 149,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1126.0499999999997,
+      "tree_turns": 48,
+      "worker_turns": 207,
+      "no_tree_no_recruit_money_turns": 23,
+      "collector_windows": 105,
+      "positive_base_arrivals": 5,
+      "arriving_cargo": 178.7385,
+      "offbase_alternating_no_gain_4": 2
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 2768.7999999999993,
+      "tree_turns": 101,
+      "worker_turns": 272,
+      "no_tree_no_recruit_money_turns": 6,
+      "collector_windows": 147,
+      "positive_base_arrivals": 10,
+      "arriving_cargo": 398.2026
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 99,
+      "cash_turns": 2239.3199999999993,
+      "tree_turns": 79,
+      "worker_turns": 243,
+      "no_tree_no_recruit_money_turns": 45,
+      "positive_base_arrivals": 6,
+      "arriving_cargo": 303.49651228383357,
+      "collector_windows": 195,
+      "offbase_alternating_no_gain_4": 4
+     },
+     "v10": {
+      "turns": 99,
+      "cash_turns": 299583.3499999999,
+      "tree_turns": 936,
+      "worker_turns": 966,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 656,
+      "offbase_alternating_no_gain_4": 9,
+      "positive_base_arrivals": 27,
+      "arriving_cargo": 4547.477025
+     }
+    }
+   }
+  },
+  {
+   "seed": 2219885988,
+   "v11_seat": 0,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1378.0300000000002,
+      "tree_turns": 33,
+      "worker_turns": 187,
+      "no_tree_no_recruit_money_turns": 18,
+      "collector_windows": 82,
+      "positive_base_arrivals": 9,
+      "arriving_cargo": 260.663751
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 3512.58,
+      "tree_turns": 139,
+      "worker_turns": 314,
+      "no_tree_no_recruit_money_turns": 12,
+      "collector_windows": 192,
+      "positive_base_arrivals": 14,
+      "arriving_cargo": 558.2358,
+      "offbase_alternating_no_gain_4": 4
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 1441.1499999999994,
+      "tree_turns": 46,
+      "worker_turns": 199,
+      "no_tree_no_recruit_money_turns": 73,
+      "collector_windows": 95,
+      "offbase_alternating_no_gain_4": 2,
+      "positive_base_arrivals": 2,
+      "arriving_cargo": 30.809268000000003,
+      "offbase_still_no_gain_4": 23
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 370917.91,
+      "tree_turns": 1087,
+      "worker_turns": 980,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 685,
+      "offbase_alternating_no_gain_4": 17,
+      "positive_base_arrivals": 33,
+      "arriving_cargo": 5016.224399999999
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 8105.9100000000135,
+      "tree_turns": 0,
+      "worker_turns": 313,
+      "no_tree_no_recruit_money_turns": 95,
+      "collector_windows": 301,
+      "positive_base_arrivals": 4,
+      "arriving_cargo": 264.9681684249364,
+      "offbase_alternating_no_gain_4": 6,
+      "offbase_still_no_gain_4": 32
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 1965742.2099999997,
+      "tree_turns": 1528,
+      "worker_turns": 1467,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 1116,
+      "positive_base_arrivals": 73,
+      "arriving_cargo": 8788.141109999999,
+      "offbase_alternating_no_gain_4": 15,
+      "offbase_still_no_gain_4": 5
+     }
+    }
+   }
+  },
+  {
+   "seed": 1540218120,
+   "v11_seat": 1,
+   "turns": 53,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 800.3999999999992,
+      "tree_turns": 0,
+      "worker_turns": 118,
+      "no_tree_no_recruit_money_turns": 49,
+      "collector_windows": 61,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 24.402,
+      "offbase_still_no_gain_4": 32
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 6486.5,
+      "tree_turns": 221,
+      "worker_turns": 292,
+      "no_tree_no_recruit_money_turns": 4,
+      "collector_windows": 181,
+      "positive_base_arrivals": 11,
+      "arriving_cargo": 743.4609,
+      "offbase_alternating_no_gain_4": 5
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 3,
+      "cash_turns": 43.2,
+      "tree_turns": 0,
+      "worker_turns": 2,
+      "no_tree_no_recruit_money_turns": 3,
+      "collector_windows": 2
+     },
+     "v10": {
+      "turns": 3,
+      "cash_turns": 2990.05,
+      "tree_turns": 30,
+      "worker_turns": 29,
+      "no_tree_no_recruit_money_turns": 0,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 83.21610000000001,
+      "collector_windows": 23
+     }
+    }
+   }
+  },
+  {
+   "seed": 1853323256,
+   "v11_seat": 0,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1252.9200000000003,
+      "tree_turns": 119,
+      "worker_turns": 239,
+      "no_tree_no_recruit_money_turns": 12,
+      "collector_windows": 128,
+      "positive_base_arrivals": 6,
+      "arriving_cargo": 237.64140000000003
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 2022.2800000000002,
+      "tree_turns": 81,
+      "worker_turns": 247,
+      "no_tree_no_recruit_money_turns": 6,
+      "collector_windows": 139,
+      "positive_base_arrivals": 8,
+      "arriving_cargo": 363.20399999999995
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 45657.86000000001,
+      "tree_turns": 449,
+      "worker_turns": 957,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 610,
+      "positive_base_arrivals": 18,
+      "arriving_cargo": 1587.7785377951998
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 188771.16999999993,
+      "tree_turns": 556,
+      "worker_turns": 976,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 710,
+      "positive_base_arrivals": 19,
+      "arriving_cargo": 3472.462686
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 331205.62,
+      "tree_turns": 758,
+      "worker_turns": 1423,
+      "no_tree_no_recruit_money_turns": 0,
+      "positive_base_arrivals": 30,
+      "arriving_cargo": 2668.5688288048127,
+      "collector_windows": 954,
+      "offbase_still_no_gain_4": 14
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 935691.8299999996,
+      "tree_turns": 629,
+      "worker_turns": 1423,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 983,
+      "positive_base_arrivals": 49,
+      "arriving_cargo": 5624.928393941173,
+      "offbase_alternating_no_gain_4": 1
+     }
+    }
+   }
+  },
+  {
+   "seed": 1493535696,
+   "v11_seat": 0,
+   "turns": 198,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1523.66,
+      "tree_turns": 30,
+      "worker_turns": 237,
+      "no_tree_no_recruit_money_turns": 18,
+      "collector_windows": 94,
+      "positive_base_arrivals": 8,
+      "arriving_cargo": 350.53636499999993
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 3804.2299999999996,
+      "tree_turns": 175,
+      "worker_turns": 324,
+      "no_tree_no_recruit_money_turns": 12,
+      "collector_windows": 174,
+      "positive_base_arrivals": 10,
+      "arriving_cargo": 400.94703
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 3137.4799999999977,
+      "tree_turns": 122,
+      "worker_turns": 530,
+      "no_tree_no_recruit_money_turns": 20,
+      "collector_windows": 243,
+      "positive_base_arrivals": 6,
+      "arriving_cargo": 410.06765587890004,
+      "offbase_alternating_no_gain_4": 6
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 249343.71000000002,
+      "tree_turns": 926,
+      "worker_turns": 974,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 676,
+      "positive_base_arrivals": 28,
+      "arriving_cargo": 3577.951177500001,
+      "offbase_alternating_no_gain_4": 13
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 48,
+      "cash_turns": 1447.7899999999986,
+      "tree_turns": 8,
+      "worker_turns": 103,
+      "no_tree_no_recruit_money_turns": 26,
+      "collector_windows": 76,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 85.19287079659499
+     },
+     "v10": {
+      "turns": 48,
+      "cash_turns": 294947.46,
+      "tree_turns": 470,
+      "worker_turns": 466,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 311,
+      "offbase_alternating_no_gain_4": 1,
+      "positive_base_arrivals": 17,
+      "arriving_cargo": 2601.1373999999996
+     }
+    }
+   }
+  },
+  {
+   "seed": 1540218120,
+   "v11_seat": 0,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1608.2999999999997,
+      "tree_turns": 66,
+      "worker_turns": 152,
+      "no_tree_no_recruit_money_turns": 15,
+      "collector_windows": 69,
+      "positive_base_arrivals": 2,
+      "arriving_cargo": 124.50353999999999,
+      "offbase_still_no_gain_4": 3
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 2576.1499999999996,
+      "tree_turns": 115,
+      "worker_turns": 290,
+      "no_tree_no_recruit_money_turns": 16,
+      "collector_windows": 152,
+      "positive_base_arrivals": 12,
+      "arriving_cargo": 640.2702,
+      "offbase_alternating_no_gain_4": 1
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 5894.770000000008,
+      "tree_turns": 24,
+      "worker_turns": 174,
+      "no_tree_no_recruit_money_turns": 43,
+      "collector_windows": 129,
+      "positive_base_arrivals": 1,
+      "arriving_cargo": 114.6674718,
+      "offbase_still_no_gain_4": 33
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 303990.80000000005,
+      "tree_turns": 1104,
+      "worker_turns": 993,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 705,
+      "positive_base_arrivals": 25,
+      "arriving_cargo": 3997.0659,
+      "offbase_alternating_no_gain_4": 34
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 10997.549999999988,
+      "tree_turns": 0,
+      "worker_turns": 178,
+      "no_tree_no_recruit_money_turns": 64,
+      "collector_windows": 146,
+      "positive_base_arrivals": 4,
+      "arriving_cargo": 398.47306260000005,
+      "offbase_alternating_no_gain_4": 10,
+      "offbase_still_no_gain_4": 9
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 1612349.7599999995,
+      "tree_turns": 1566,
+      "worker_turns": 1473,
+      "no_tree_no_recruit_money_turns": 0,
+      "positive_base_arrivals": 53,
+      "arriving_cargo": 7314.8154,
+      "collector_windows": 994,
+      "offbase_alternating_no_gain_4": 34,
+      "offbase_still_no_gain_4": 1
+     }
+    }
+   }
+  },
+  {
+   "seed": 1493535696,
+   "v11_seat": 1,
+   "turns": 299,
+   "phase": {
+    "first50": {
+     "v11": {
+      "turns": 50,
+      "cash_turns": 1145.0000000000002,
+      "tree_turns": 46,
+      "worker_turns": 119,
+      "no_tree_no_recruit_money_turns": 11,
+      "positive_base_arrivals": 5,
+      "arriving_cargo": 131.664,
+      "collector_windows": 70,
+      "offbase_alternating_no_gain_4": 2
+     },
+     "v10": {
+      "turns": 50,
+      "cash_turns": 5826.69,
+      "tree_turns": 187,
+      "worker_turns": 327,
+      "no_tree_no_recruit_money_turns": 8,
+      "collector_windows": 186,
+      "positive_base_arrivals": 11,
+      "arriving_cargo": 514.992444,
+      "offbase_alternating_no_gain_4": 7
+     }
+    },
+    "51to150": {
+     "v11": {
+      "turns": 100,
+      "cash_turns": 1427.4000000000012,
+      "tree_turns": 0,
+      "worker_turns": 157,
+      "no_tree_no_recruit_money_turns": 92,
+      "collector_windows": 149,
+      "offbase_alternating_no_gain_4": 8,
+      "positive_base_arrivals": 2,
+      "arriving_cargo": 48.86888027069039,
+      "offbase_still_no_gain_4": 7
+     },
+     "v10": {
+      "turns": 100,
+      "cash_turns": 365441.55,
+      "tree_turns": 986,
+      "worker_turns": 991,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 675,
+      "positive_base_arrivals": 33,
+      "arriving_cargo": 4443.466200000001,
+      "offbase_alternating_no_gain_4": 30
+     }
+    },
+    "after150": {
+     "v11": {
+      "turns": 149,
+      "cash_turns": 7222.469999999988,
+      "tree_turns": 20,
+      "worker_turns": 175,
+      "no_tree_no_recruit_money_turns": 48,
+      "collector_windows": 145,
+      "positive_base_arrivals": 3,
+      "arriving_cargo": 211.85096099999998,
+      "offbase_still_no_gain_4": 22
+     },
+     "v10": {
+      "turns": 149,
+      "cash_turns": 1664593.4300000002,
+      "tree_turns": 1560,
+      "worker_turns": 1446,
+      "no_tree_no_recruit_money_turns": 0,
+      "collector_windows": 1073,
+      "offbase_alternating_no_gain_4": 45,
+      "positive_base_arrivals": 58,
+      "arriving_cargo": 7758.685277999999
+     }
+    }
+   }
+  }
+ ]
+}

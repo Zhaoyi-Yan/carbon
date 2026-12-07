@@ -1,0 +1,57 @@
+{
+  "candidate": {
+    "name": "v11",
+    "sha256": "348077f12dd1cbf3c22d26a334fa542f20e7eaf3f96e9fa56cfff90fdf88f3be",
+    "rev": "119fc7acf34115365fc37beab82d97a9be0ada10",
+    "file": "experiments/top-five-imitation/submission.py",
+    "style": "Athena"
+  },
+  "baseline": {
+    "name": "yan-QQ-v10",
+    "sha256": "11bd5b59d440bc41a201a55ca1b803328665440fd1ff3215d36f505ab78560b5",
+    "tag": "carbon-baseline-yan-qq-v10",
+    "file": "experiments/carbon-top5-dec07/yan-v10-field.py",
+    "online_id": "1ca9cf002330623c530efdd600bd4793"
+  },
+  "seeds": [
+    1003654027,
+    3244424724,
+    579791512,
+    2219885988,
+    3535913276,
+    1853323256,
+    1540218120,
+    1493535696
+  ],
+  "canonical_layouts": [
+    "7eb9e96d1aac9667d678d31ecbf20e72658aac9d4d071857fba098f574f04c73",
+    "58c78cc814cbd8010cb4654c4632775d2b11a4da5e5ccd660fe374e9cf56c501",
+    "876ee764bd91ee3436453c00124fcff9f696c904338e52544ca285dd71dda8d1",
+    "aae55532bcee68f17b4ca04b8471af1c283af4a79c13e726a4ef3fda8735ccd5",
+    "734aa3d875bd7c04669b05067c958638495034e35ec1227f50424951f2c965ad",
+    "d42f595f3ebdb4113a505f4bcae49fe38462abb200e3c249b7d27ba9d3e5b6a6",
+    "581086835319b616d66d7cdd38ec32ab543b67e9284cd8610eb307bf56a7c63c",
+    "7ef12235a3a53a38868e2c83e0334af157cb3d4741ab9bf850ea9be9b53fb8d8"
+  ],
+  "expert_replay_layouts_excluded": 289,
+  "seats": [
+    0,
+    1
+  ],
+  "turns": 299,
+  "jobs": 4,
+  "use": "evaluation only",
+  "eligibility": "first game per seed and seat with both players healthy and all 299 turns; retain any invalid attempts",
+  "diagnostic_batch": {
+    "env": "CARBON_DEBUG=1",
+    "purpose": "identify hidden action exceptions",
+    "require_299_for_horizon_comparison": true,
+    "standard_results": false
+  },
+  "standard_batch": {
+    "env": "CARBON_DEBUG unset; original shipped error handling",
+    "maps_and_seats": "same entire eight-map list, both seats, no exclusions or new seeds",
+    "completion": "record normal 299-step results, referee eliminations, and any technical forfeits separately",
+    "no_early_stopping": true
+  }
+}
