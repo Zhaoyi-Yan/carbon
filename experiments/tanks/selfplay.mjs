@@ -4,12 +4,21 @@ import { createInterface } from 'node:readline';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { once } from 'node:events';
+import { parseArgs } from 'node:util';
 
-const [engineFile, seed, countText, candidateSeatText, candidate, baseline, filler] = process.argv.slice(2);
+const { positionals, values } = parseArgs({
+  allowPositionals: true,
+  options: { 'fixed-candidate': { type: 'string' }, 'fixed-baseline': { type: 'string' } },
+});
+const [engineFile, seed, countText, candidateSeatText, candidate, baseline, filler] = positionals;
+const hulls = ['scout', 'assault', 'sniper', 'barrage', 'heavy', 'cruiser'];
+for (const hull of Object.values(values)) {
+  if (!hulls.includes(hull)) throw new Error('Unknown fixed hull: ' + hull);
+}
 const count = Number(countText);
 const candidateSeat = Number(candidateSeatText);
-if (!baseline || ![2, 4, 6].includes(count) || ![0, count / 2].includes(candidateSeat)) {
-  throw new Error('Usage: node selfplay.mjs ENGINE_JS SEED COUNT CANDIDATE_SEAT CANDIDATE_PY BASELINE_PY [FILLER_PY]');
+if (!baseline || positionals.length > 7 || ![2, 4, 6].includes(count) || ![0, count / 2].includes(candidateSeat)) {
+  throw new Error('Usage: node selfplay.mjs ENGINE_JS SEED COUNT CANDIDATE_SEAT CANDIDATE_PY BASELINE_PY [FILLER_PY] [--fixed-candidate HULL] [--fixed-baseline HULL]');
 }
 const { ArenaEngine } = await import(pathToFileURL(resolve(engineFile)).href);
 const python = `
@@ -36,12 +45,18 @@ for line in sys.stdin:
         assert action["tankType"] in {t["id"] for t in config["tankTypes"]}
     print(json.dumps([action, elapsed], allow_nan=False), flush=True)
 `;
+const baselineSeat = (candidateSeat + count / 2) % count;
+// Without a separate filler file, the baseline also fills the remaining seats.
+const fixedHulls = Array.from({ length: count }, (_, seat) => {
+  if (seat === candidateSeat) return values['fixed-candidate'];
+  if (seat === baselineSeat || !filler) return values['fixed-baseline'];
+  return undefined;
+});
 const seats = Array.from({ length: count }, (_, seat) => ({
-  id: String(seat), name: String(seat), tankType: 'barrage',
+  id: String(seat), name: String(seat), tankType: fixedHulls[seat] ?? 'barrage',
 }));
 const arena = new ArenaEngine({ seed, participants: seats, style: 'rooms', size: 'xl',
   centerStyle: 'random', storm: true });
-const baselineSeat = (candidateSeat + count / 2) % count;
 const workers = [];
 let firstWithin120 = null;
 try {
@@ -66,6 +81,9 @@ try {
       const { done, value } = await w.lines.next();
       if (done) throw new Error('Agent at seat ' + p.id + ' exited before match end');
       const [action, ms] = JSON.parse(value);
+      if (fixedHulls[Number(p.id)] && ('tankType' in action || obs.self.tankType !== fixedHulls[Number(p.id)])) {
+        throw new Error('Fixed hull changed or strategy requested a hull at seat ' + p.id);
+      }
       w.maximumMs = Math.max(w.maximumMs, ms);
       w.over100ms += Number(ms > 100);
       return [p.id, action];
@@ -86,7 +104,7 @@ try {
   const duel = count === 2 ? { firstWithin120, firstDamageTick: firstHit?.tick ?? null,
     firstDamagedSeats: firstHit ? [...new Set(arena.events.filter(e => e.type === 'damage' &&
       e.tick === firstHit.tick).map(e => Number(e.playerId)))] : [] } : undefined;
-  console.log(JSON.stringify({ duel, seed, count, centerStyle: arena.maze.centerStyle, candidateSeat,
+  console.log(JSON.stringify({ duel, seed, count, ...(Object.keys(values).length ? { fixedHulls } : {}), centerStyle: arena.maze.centerStyle, candidateSeat,
     baselineSeat, finish: arena.finishReason, tick: arena.tick, rows }));
 } finally {
   for (const { child } of workers) if (child.exitCode === null) child.kill();

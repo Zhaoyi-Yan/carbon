@@ -1,0 +1,12 @@
+--- yan_tank_fixed.py
++++ fire-step.py
+@@ -535,6 +535,3 @@
+-                    aligned = min(abs(angle_diff(a, aim)), abs(angle_diff(heading + applied * 0.25, aim)))
+-                    shot_heading = a
+-                    if duel or field_size == 4:
+-                        # Evaluate heading at the actual physics step of the trigger.
+-                        shot_heading = heading + applied * fire_step * 0.25
+-                        aligned = abs(angle_diff(shot_heading, aim))
++                    # The ready gun fires on a physics step inside this decision.
++                    shot_heading = heading + applied * fire_step * 0.25
++                    aligned = abs(angle_diff(shot_heading, aim))

@@ -1,0 +1,17 @@
+{
+  "candidate_parent": "tanks-v4",
+  "parent_sha256": "7c50714f9fba84bd9afc25d36eb9172e0272f69ab93f4786dd5bfde862ef7b59",
+  "baseline_tag": "tanks-v3",
+  "strategy_sha256": {
+    "candidate": "c451959eb85a972558f27235f20f521dc2fe27a7b861bb5f3583f262be816362",
+    "v3": "5010f3d42e98fd978c34a327d5982307720e91bb1ddafb58a38f54c4b76653df",
+    "v3-fixed": "45e88605fc215aadb40d6c96dff6278a0507e469d88b15160097a948154ea238",
+    "v1": "b7391bea1da727efbf8f6618cf86479673a19709b35ba49391bd44e1507cd4b1",
+    "example": "151a173800495e84dac7852742546a0572d9fb953c6ec8aa49cc1a4149fb3b1b"
+  },
+  "site_v3_id": "29e9e8f738aaab96491c8a04bd61e3e8",
+  "selection": "Mean placement-score difference, equally weighted tracks. All six hulls on 2 development maps per track; top two on 4 extra maps per track; combine both development stages to choose one. Keep this hull for all held-out games.",
+  "normalization": "Candidate always starts and finishes on the selected hull and can never request tankType. Full v3 can use its official preparation policy. Same-hull control locks all v3 seats on the same selected hull. In the mixed field neutral seats use v1 (four) or official tank-library (six).",
+  "seeds": "yantank-fixed-{stage}-{count}-{index:02d}; both opposing seats per seed",
+  "criterion": "Use all normally finished in-budget seat pairs. Require positive equal-track mean against deployed v3 and the fixed-v3 algorithm control; disclose track and mixed-field regressions before any adoption."
+}
