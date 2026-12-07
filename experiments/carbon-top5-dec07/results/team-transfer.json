@@ -1,0 +1,79 @@
+{
+  "teacher": "03d6bbec62009e6a3ad78b36502b42df",
+  "validation_game_ids": [
+    "00017253d1e10b62da18d6ab4a7fd809",
+    "29c45cd11a3bc630bfb499c05dd75459",
+    "60966d2fdc14f5d1a69bdb35b2fad8b5",
+    "914931deee52bf2bbdcfc4766b40b576",
+    "b388bf6bd931093233e0c203b7157b23",
+    "d8f2380dd957c1577cc6a826ca6428b6"
+  ],
+  "frames": {
+    "train": 8970,
+    "valid": 1794,
+    "test": 2990
+  },
+  "before": {
+    "worker_accuracy": 0.5141842660058439,
+    "worker_nll": 1.391847414285574,
+    "base_accuracy": 0.724025974025974,
+    "base_nll": 0.617174996029247
+  },
+  "after": {
+    "worker_accuracy": 0.5845692939305396,
+    "worker_nll": 1.039624352124808,
+    "base_accuracy": 0.7545454545454545,
+    "base_nll": 0.57782020832037
+  },
+  "validation": [
+    {
+      "worker_accuracy": 0.5771196354904254,
+      "worker_nll": 1.0568275220302679,
+      "base_accuracy": 0.7455089820359282,
+      "base_nll": 0.5830987891691011
+    },
+    {
+      "worker_accuracy": 0.5825995936210825,
+      "worker_nll": 1.039594377865676,
+      "base_accuracy": 0.7325349301397206,
+      "base_nll": 0.6018488631902557
+    },
+    {
+      "worker_accuracy": 0.5882026968782711,
+      "worker_nll": 1.0397865805571012,
+      "base_accuracy": 0.7465069860279441,
+      "base_nll": 0.6017817890791115
+    },
+    {
+      "worker_accuracy": 0.5905424542823717,
+      "worker_nll": 1.0245053988505406,
+      "base_accuracy": 0.7534930139720559,
+      "base_nll": 0.579107649039657
+    },
+    {
+      "worker_accuracy": 0.5941136629517887,
+      "worker_nll": 1.016944957127397,
+      "base_accuracy": 0.7544910179640718,
+      "base_nll": 0.6057530429752225
+    },
+    {
+      "worker_accuracy": 0.5938058001354597,
+      "worker_nll": 1.0166251879740758,
+      "base_accuracy": 0.7544910179640718,
+      "base_nll": 0.5695174574209962
+    },
+    {
+      "worker_accuracy": 0.5956529770334339,
+      "worker_nll": 1.0137001487629056,
+      "base_accuracy": 0.7744510978043913,
+      "base_nll": 0.5547415588502219
+    },
+    {
+      "worker_accuracy": 0.5950372514007758,
+      "worker_nll": 1.009641968185888,
+      "base_accuracy": 0.7704590818363274,
+      "base_nll": 0.5832779249256259
+    }
+  ],
+  "device": "mps"
+}
