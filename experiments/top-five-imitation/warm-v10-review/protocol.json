@@ -1,0 +1,26 @@
+{
+  "baseline_tag": "carbon-baseline-yan-qq-v10",
+  "baseline_sha256": "11bd5b59d440bc41a201a55ca1b803328665440fd1ff3215d36f505ab78560b5",
+  "gate": "strict win majority, positive total cash margin, positive combined margin on a majority of maps; confirmation also requires a positive total margin from both seats",
+  "games": "same seed in both seats. Count normally finished games. Keep all technical failures; retry same seeds/seats up to twice with reduced concurrency. Report normal eliminations separately.",
+  "uploads": "maintainer",
+  "candidate_sha256": "97212e5eb4883acb996a9bf462fc7f34c622ca4fd8783058521b325a4e73cc7e",
+  "screen": [
+    4070553007,
+    3820580579,
+    1375832535,
+    293520660
+  ],
+  "confirmation": [
+    2527774710,
+    4119982636,
+    1675154778,
+    3137917510,
+    755056450,
+    2976465761,
+    1764308311,
+    2495198506
+  ],
+  "scope": "one optional low-cargo hunter root proposal on v10; other weights and downstream action selection are frozen",
+  "teacher_data": "../splits.json"
+}
