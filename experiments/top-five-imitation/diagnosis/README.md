@@ -2,6 +2,24 @@
 
 v11 从随机权重学习五名榜前选手的指令，实际使用 Athena 风格。在 8 张与训练、验证及测试均无重合的新图上，双方在每张地图各打两个出生位，v11 对冻结的 v10 两个出生位各为 0 胜 8 负。7 场打满，9 场由裁判提前淘汰。全部对局都正常结束。[逐局比分、种子、出生位和文件哈希](../vs-v10/README.md)
 
+## 旧主力的权重从哪里来
+
+前一节的 0–16 比较的是两个完整策略，初始化、网络规模、训练目标、训练数据、搜索与动作处理均有差异。下面四组实验都从随机权重出发，只能比较这个起点下的模仿质量。它们没有测量继承旧网络的增益，也不能将对局差距归因给风格混训。
+
+上游 Master3s2 的作者在策略文件开头注明，网络经过行为克隆和自博弈强化学习。存档可核对权重和作者说明，未包含该作者完整的训练日志。[原版策略说明](https://github.com/Zhaoyi-Yan/carbon/blob/d16f64342a4f09afa5fe7d616ca51ad8b1f3ae2d/opponents/claude-AlphaCarbon-Master3s2.py#L1)
+
+历史 v8 从冻结的 yan-v7 网络载入参数。其 top6-plus 配方在当时榜单前十的 494 张不同地图中，按地图分为 426 张训练、35 张选轮次和 33 张留出测试。训练抽样给前六名合计 83%，第七和第八各 5%，第九和第十各 3.5%。当时第七和第八是自己的旧版本。优化直接对照教师实际的工人及基地动作，加约束限制偏离原模型，并用旧估值和回放目标共同训练价值网络。采用固定通用风格的完整候选对 v7 在四张开发图换位 6 胜 2 负，在另外四张确认图换位同为 6 胜 2 负。[数据和地图划分](https://github.com/Zhaoyi-Yan/carbon/blob/5bda5e5b033b26ac925c02e229e2ba1b6751ab88/analysis/elite-refit/README.md) · [教师名单](https://github.com/Zhaoyi-Yan/carbon/blob/5bda5e5b033b26ac925c02e229e2ba1b6751ab88/analysis/elite-refit/teachers.json) · [抽样与训练损失](https://github.com/Zhaoyi-Yan/carbon/blob/5bda5e5b033b26ac925c02e229e2ba1b6751ab88/experiments/elite_refit/fit.py) · [完整对战](https://github.com/Zhaoyi-Yan/carbon/blob/v11-yan-v8-elite-refit/analysis/elite-refit/ablation/README.md)
+
+从三个冻结文件逐项取出 Base64，解码后计算 SHA-256。v8（标签 v11-yan-v8-elite-refit 的 yan-v8.py）、v9（carbon-baseline-yan-qq-v9 的 yan-v8-own-prior.py）和 v10（carbon-baseline-yan-qq-v10 的 yan-v10-field.py）在下列三项上逐字节相同。v10 另外加入对手动作预测和拦截逻辑。[v10 构建脚本](https://github.com/Zhaoyi-Yan/carbon/blob/df26dca4ce31a4853ed51161d2c6113ef39a943b/experiments/carbon-top5-dec07/build.py)
+
+| 权重包 | 三份文件共有的 SHA-256 |
+| --- | --- |
+| 主策略网络 `_WEIGHTS` | `f079035d25d944801801fe4574637e990eec4c80ddccf8cf1c23b06b5d4d296b` |
+| 价值网络 `_VALUE` | `22afd79f92718ad6811216c574b104c29bab9ee62aa0bf06f9a76aaeed1ef38d` |
+| 推演网络 `_V6R_BYTES` | `fea41c4a1ad03c421e4e97e430dc82e8618862e373c7161450c3662b2795361a` |
+
+另一个 Carbon-Zero 实验从 ft3 Apollo 起步，在新对局上使用 PPO 更新权重。首轮 20 万环境步的检查点对冻结起点为 0 胜 8 负。历史 v8、v9、v10 的上述三组权重均可追溯到前十回放微调并采用的 v8。[强化学习试验及逐阶段结果](https://github.com/Zhaoyi-Yan/carbon/blob/c73c2837e7a0ead8c29f0ffe0c17f9416db66e72/analysis/carbon-zero/README.md)
+
 ## 相同训练预算下比较教师与地图数
 
 每个设置各从随机种子 617、2411 开始。相同的种子使用相同的初始参数。每次训练抽取 102,400 个回合样本，更新 1,600 步，网络、数据增强和学习率计划相同。每个模型根据相同的 12 张 Athena 验证图上的加权负对数似然选择训练轮次，再在另外 12 张 Athena 测试图上评估。下表是两个随机种子的均值。命中率逐条统计专家下达的指令。完整 v11 使用过更长的训练预算，表中四组均为诊断模型。[逐地图计数、验证历史和随机种子](ablation.json)
