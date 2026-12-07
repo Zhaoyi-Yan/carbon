@@ -1,0 +1,28 @@
+{
+  "baseline_tag": "carbon-baseline-yan-qq-v10",
+  "baseline_sha256": "11bd5b59d440bc41a201a55ca1b803328665440fd1ff3215d36f505ab78560b5",
+  "teacher_manifest": "../sources.json",
+  "split": "../splits.json",
+  "sample": "64 stratified frames per expert seat, no own games",
+  "warm_start": "v10 general style 20, train main CNN trunk and worker/base heads, fixed embeddings and value head, preserve search and small rollout net",
+  "selection": "Lowest teacher-balanced validation worker/base NLL weights 1 and 0.45, starting from unchanged v10, three epochs, 4160 teacher-balanced frames per epoch",
+  "screen": [
+    1575561656,
+    2330910536,
+    3131889898,
+    1380053953
+  ],
+  "confirmation": [
+    3644995224,
+    688577270,
+    585194267,
+    1616068258,
+    2592322828,
+    1922318173,
+    1395624965,
+    160965640
+  ],
+  "gate": "strict win majority, positive total cash margin, positive combined margin on a majority of maps; confirmation also requires a positive total margin from both seats",
+  "games": "same seed in both seats. Count normally finished games. Keep all technical failures; retry same seeds/seats up to twice with reduced concurrency. Report normal eliminations separately.",
+  "uploads": "maintainer"
+}
