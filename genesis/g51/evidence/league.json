@@ -1,0 +1,1039 @@
+{
+  "pool": {
+    "G4": [
+      "genesis/g4/Genesis-G4.py",
+      "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d"
+    ],
+    "G5": [
+      "genesis/g5/Genesis-G5.py",
+      "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0"
+    ],
+    "G2": [
+      "genesis/delivery/Genesis-G2.py",
+      "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9"
+    ],
+    "G3": [
+      "genesis/delivery/Genesis-G3.py",
+      "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08"
+    ],
+    "G3R": [
+      "genesis/delivery/Genesis-G3R.py",
+      "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c"
+    ],
+    "Orbit-V2": [
+      "v2/yan-QQ-Orbit-V2.py",
+      "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5"
+    ],
+    "Orbit": [
+      "yan-QQ-Orbit.py",
+      "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd"
+    ],
+    "v9": [
+      "yan-QQ-v9.py",
+      "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c"
+    ]
+  },
+  "history": [
+    {
+      "rollout": {
+        "bytes": 5328643,
+        "sha256": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229"
+      },
+      "sha256": "1e33155b1e9517297f0dfa4a64650b0613ad2028d4bf178e85f3f934123b2b4c",
+      "transitions": 900,
+      "stats": {
+        "policy_loss": 0.013638751371763647,
+        "value_loss": 0.4884838223457336,
+        "entropy": 0.4398371040821075,
+        "kl": 0.0005134996332344599
+      },
+      "games": [
+        {
+          "seed": 632000000,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            88.41,
+            726.28
+          ]
+        },
+        {
+          "seed": 632000000,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            347.3,
+            21.23
+          ]
+        },
+        {
+          "seed": 632000001,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            18.61,
+            119.06
+          ]
+        },
+        {
+          "seed": 632000001,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            445.22,
+            29.05
+          ]
+        },
+        {
+          "seed": 632000002,
+          "seat": 0,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            15.01,
+            507.99
+          ]
+        },
+        {
+          "seed": 632000002,
+          "seat": 1,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            417.19,
+            22.49
+          ]
+        },
+        {
+          "seed": 632000003,
+          "seat": 0,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            11.28,
+            365.47
+          ]
+        },
+        {
+          "seed": 632000003,
+          "seat": 1,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            498.43,
+            17.16
+          ]
+        },
+        {
+          "seed": 632000004,
+          "seat": 0,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            418.84,
+            710.13
+          ]
+        },
+        {
+          "seed": 632000004,
+          "seat": 1,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            770.35,
+            219.41
+          ]
+        },
+        {
+          "seed": 632000005,
+          "seat": 0,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            434.29,
+            749.41
+          ]
+        },
+        {
+          "seed": 632000005,
+          "seat": 1,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            896.82,
+            157.42
+          ]
+        },
+        {
+          "seed": 632000006,
+          "seat": 0,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            158.69,
+            550.71
+          ]
+        },
+        {
+          "seed": 632000006,
+          "seat": 1,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            333.65,
+            224.28
+          ]
+        },
+        {
+          "seed": 632000007,
+          "seat": 0,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            202.49,
+            299.35
+          ]
+        },
+        {
+          "seed": 632000007,
+          "seat": 1,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            549.0,
+            211.07
+          ]
+        },
+        {
+          "seed": 632000008,
+          "seat": 0,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            278.85,
+            609.53
+          ]
+        },
+        {
+          "seed": 632000008,
+          "seat": 1,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "78fcc22c323cbbca2741ee3a890ab8946d6ea13b9d7e4bd6a91af2dbd1b95229",
+          "cash": [
+            206.78,
+            338.91
+          ]
+        }
+      ]
+    },
+    {
+      "rollout": {
+        "bytes": 5328539,
+        "sha256": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d"
+      },
+      "sha256": "9a7f4773b5783589cabb9c03771085db3d62b86baf02a3c23db09c9c996da582",
+      "transitions": 900,
+      "stats": {
+        "policy_loss": -0.06934095839969814,
+        "value_loss": 0.4678353682160378,
+        "entropy": 0.43382713943719864,
+        "kl": 0.0002797717046462367
+      },
+      "games": [
+        {
+          "seed": 632000009,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            417.88,
+            896.85
+          ]
+        },
+        {
+          "seed": 632000009,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            760.12,
+            170.19
+          ]
+        },
+        {
+          "seed": 632000010,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            10.45,
+            294.38
+          ]
+        },
+        {
+          "seed": 632000010,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            287.29,
+            33.29
+          ]
+        },
+        {
+          "seed": 632000011,
+          "seat": 0,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            0.61,
+            470.87
+          ]
+        },
+        {
+          "seed": 632000011,
+          "seat": 1,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            400.36,
+            28.13
+          ]
+        },
+        {
+          "seed": 632000012,
+          "seat": 0,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            33.07,
+            603.47
+          ]
+        },
+        {
+          "seed": 632000012,
+          "seat": 1,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            323.63,
+            18.09
+          ]
+        },
+        {
+          "seed": 632000013,
+          "seat": 0,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            24.88,
+            442.06
+          ]
+        },
+        {
+          "seed": 632000013,
+          "seat": 1,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            228.86,
+            22.27
+          ]
+        },
+        {
+          "seed": 632000014,
+          "seat": 0,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            158.96,
+            633.4
+          ]
+        },
+        {
+          "seed": 632000014,
+          "seat": 1,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            477.36,
+            13.29
+          ]
+        },
+        {
+          "seed": 632000015,
+          "seat": 0,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            43.96,
+            479.99
+          ]
+        },
+        {
+          "seed": 632000015,
+          "seat": 1,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            540.61,
+            21.19
+          ]
+        },
+        {
+          "seed": 632000016,
+          "seat": 0,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            317.55,
+            974.72
+          ]
+        },
+        {
+          "seed": 632000016,
+          "seat": 1,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            806.37,
+            312.85
+          ]
+        },
+        {
+          "seed": 632000017,
+          "seat": 0,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            327.57,
+            706.2
+          ]
+        },
+        {
+          "seed": 632000017,
+          "seat": 1,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "edfb0275f07ad4e9b080372ce864a9ced6d62d2f22a4bd1b4ed6f73aea2ddc0d",
+          "cash": [
+            562.06,
+            163.24
+          ]
+        }
+      ]
+    },
+    {
+      "rollout": {
+        "bytes": 5328785,
+        "sha256": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad"
+      },
+      "sha256": "83fe99e95a6fc732d105fc45919ce42166de7e89736f528e042d8768bad1d03f",
+      "transitions": 900,
+      "stats": {
+        "policy_loss": -0.07285650516860187,
+        "value_loss": 0.38533004075288774,
+        "entropy": 0.43732620030641556,
+        "kl": 0.0005732587642796716
+      },
+      "games": [
+        {
+          "seed": 632000018,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            34.41,
+            60.99
+          ]
+        },
+        {
+          "seed": 632000018,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            412.19,
+            12.74
+          ]
+        },
+        {
+          "seed": 632000019,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            418.85,
+            656.59
+          ]
+        },
+        {
+          "seed": 632000019,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            686.6,
+            27.64
+          ]
+        },
+        {
+          "seed": 632000020,
+          "seat": 0,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            235.78,
+            322.24
+          ]
+        },
+        {
+          "seed": 632000020,
+          "seat": 1,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            289.57,
+            17.28
+          ]
+        },
+        {
+          "seed": 632000021,
+          "seat": 0,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            8.25,
+            378.22
+          ]
+        },
+        {
+          "seed": 632000021,
+          "seat": 1,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            351.19,
+            63.19
+          ]
+        },
+        {
+          "seed": 632000022,
+          "seat": 0,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            368.69,
+            366.68
+          ]
+        },
+        {
+          "seed": 632000022,
+          "seat": 1,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            527.06,
+            164.33
+          ]
+        },
+        {
+          "seed": 632000023,
+          "seat": 0,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            137.39,
+            516.62
+          ]
+        },
+        {
+          "seed": 632000023,
+          "seat": 1,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            225.79,
+            132.76
+          ]
+        },
+        {
+          "seed": 632000024,
+          "seat": 0,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            109.91,
+            200.06
+          ]
+        },
+        {
+          "seed": 632000024,
+          "seat": 1,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            252.24,
+            760.24
+          ]
+        },
+        {
+          "seed": 632000025,
+          "seat": 0,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            119.94,
+            287.89
+          ]
+        },
+        {
+          "seed": 632000025,
+          "seat": 1,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            390.39,
+            266.03
+          ]
+        },
+        {
+          "seed": 632000026,
+          "seat": 0,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            23.0,
+            235.26
+          ]
+        },
+        {
+          "seed": 632000026,
+          "seat": 1,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "065f2c0c1b87458fb81ceafff0f36a0d3ee0b3b8da154c76e2ebf3246255c4ad",
+          "cash": [
+            360.6,
+            286.18
+          ]
+        }
+      ]
+    },
+    {
+      "rollout": {
+        "bytes": 5328524,
+        "sha256": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d"
+      },
+      "sha256": "470a26b834cf3c2596580aafe3f63c7908aa7b009163467f82fee36c57a245d6",
+      "transitions": 900,
+      "stats": {
+        "policy_loss": -0.12654947203118355,
+        "value_loss": 0.34690897539258003,
+        "entropy": 0.4246913120150566,
+        "kl": 0.0005053156465919528
+      },
+      "games": [
+        {
+          "seed": 632000027,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            68.4,
+            290.06
+          ]
+        },
+        {
+          "seed": 632000027,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            558.31,
+            131.04
+          ]
+        },
+        {
+          "seed": 632000028,
+          "seat": 0,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            91.27,
+            327.05
+          ]
+        },
+        {
+          "seed": 632000028,
+          "seat": 1,
+          "opponent": "G4",
+          "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            33.86,
+            12.04
+          ]
+        },
+        {
+          "seed": 632000029,
+          "seat": 0,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            134.13,
+            334.52
+          ]
+        },
+        {
+          "seed": 632000029,
+          "seat": 1,
+          "opponent": "Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            48.09,
+            122.08
+          ]
+        },
+        {
+          "seed": 632000030,
+          "seat": 0,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            72.4,
+            686.94
+          ]
+        },
+        {
+          "seed": 632000030,
+          "seat": 1,
+          "opponent": "Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            778.05,
+            189.72
+          ]
+        },
+        {
+          "seed": 632000031,
+          "seat": 0,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            116.09,
+            448.48
+          ]
+        },
+        {
+          "seed": 632000031,
+          "seat": 1,
+          "opponent": "v9",
+          "sha256": "83bc00ca52ba42ece876830649c9bc488105e763179b62018558f555bb94fa9c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            628.06,
+            169.64
+          ]
+        },
+        {
+          "seed": 632000032,
+          "seat": 0,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            171.81,
+            433.41
+          ]
+        },
+        {
+          "seed": 632000032,
+          "seat": 1,
+          "opponent": "G5",
+          "sha256": "201c5d49d0048ca9bd6fc0d403a58149c00873371b35add039a8bd4bfa3712b0",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            735.63,
+            310.31
+          ]
+        },
+        {
+          "seed": 632000033,
+          "seat": 0,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            77.03,
+            426.68
+          ]
+        },
+        {
+          "seed": 632000033,
+          "seat": 1,
+          "opponent": "G3R",
+          "sha256": "592b58d5276d7199feb49aac123117e84de14a845bc46f2e4bf427d9d120938c",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            441.81,
+            14.82
+          ]
+        },
+        {
+          "seed": 632000034,
+          "seat": 0,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            140.61,
+            543.01
+          ]
+        },
+        {
+          "seed": 632000034,
+          "seat": 1,
+          "opponent": "G3",
+          "sha256": "3b0afbca773c250ada93eb7b8cb180d19e9a3ec18ea82c060043038210648c08",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            528.14,
+            30.89
+          ]
+        },
+        {
+          "seed": 632000035,
+          "seat": 0,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            50.35,
+            302.26
+          ]
+        },
+        {
+          "seed": 632000035,
+          "seat": 1,
+          "opponent": "G2",
+          "sha256": "cea97b57d02b844703c55038a5a2db53892c8a59cb42b6c2a417062525e940f9",
+          "turns": 50,
+          "terminal": false,
+          "learner": "074de3c4bd4173278589d4df56c6a363b496f50567b2ee6c4bc10f81a91e935d",
+          "cash": [
+            433.62,
+            170.75
+          ]
+        }
+      ]
+    }
+  ],
+  "sha256": "470a26b834cf3c2596580aafe3f63c7908aa7b009163467f82fee36c57a245d6"
+}
