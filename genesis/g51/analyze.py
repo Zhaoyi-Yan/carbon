@@ -21,9 +21,10 @@ def layout(ob):
 
 
 def audit(item):
-    game,candidate=item
+    game,candidate,*opponent=item
+    baseline=opponent[0] if opponent else G4
     assert game['engine_sha256']==engine_fingerprint(carbon)
-    assert {p['sha256'] for p in game['players']}=={G4,candidate}
+    assert {p['sha256'] for p in game['players']}=={baseline,candidate}
     seat=int(game['players'][1]['sha256']==candidate)
     st,env=benchmark.new_game(game['seed'],300)
     assert layout(st[0].observation)==game['layout_sha256']
@@ -79,13 +80,13 @@ def audit(item):
                 checkpoints=snapshots,totals=[dict(totals[i]) for i in (seat,1-seat)],players=game['players'])
 
 
-def load_stage(folder,seeds):
+def load_stage(folder,seeds,baseline=G4,tag=TAG,revision=REV):
     games=[json.loads(b) for b in gzip.open(folder/'actions.jsonl.gz')]
     spec=json.loads((folder/'schedule.json').read_bytes())
-    assert spec['seeds']==seeds and spec['tag']==TAG and spec['revision']==REV and spec['baseline']==G4
+    assert spec['seeds']==seeds and spec['tag']==tag and spec['revision']==revision and spec['baseline']==baseline
     assert len(games)==2*len(seeds)
     with ProcessPoolExecutor(4) as pool:
-        rows=list(pool.map(audit,[(game,spec['candidate']['sha256']) for game in games]))
+        rows=list(pool.map(audit,[(game,spec['candidate']['sha256'],baseline) for game in games]))
     rows.sort(key=lambda r:(r['seed'],r['seat']))
     assert [(r['seed'],r['seat']) for r in rows]==sorted((s,i) for s in seeds for i in range(2))
     assert len({r['layout'] for r in rows})==len(seeds)
