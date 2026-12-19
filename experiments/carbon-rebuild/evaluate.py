@@ -87,6 +87,8 @@ def report(data, candidate, opponent, seeds):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--interrupted', action='store_true',
+                   help='archive unpaired records separately if a batch was interrupted')
     p.add_argument('source', type=Path)
     p.add_argument('candidate', type=Path)
     p.add_argument('opponent', choices=('v9', 'public'))
@@ -95,8 +97,20 @@ if __name__ == '__main__':
     data = args.source.read_bytes()
     if args.source.suffix == '.gz':
         data = gzip.decompress(data)
-    result = report(data, sha256(args.candidate.read_bytes()).hexdigest(),
-                    V9 if args.opponent == 'v9' else PUBLIC, args.seeds)
+    seeds, paired, unpaired = args.seeds, data, []
+    if args.interrupted:
+        lines = data.splitlines(keepends=True)
+        games = [json.loads(line) for line in lines]
+        counts = {s: sum(g['seed'] == s for g in games) for s in seeds}
+        assert all(g['seed'] in seeds for g in games) and max(counts.values()) <= 2
+        seeds = [s for s in seeds if counts[s] == 2]
+        paired = b''.join(line for g, line in zip(games, lines) if g['seed'] in seeds)
+        unpaired = [{k:v for k,v in g.items() if k != 'actions_and_post_cash'}
+                    for g in games if g['seed'] not in seeds]
+    result = report(paired, sha256(args.candidate.read_bytes()).hexdigest(),
+                    V9 if args.opponent == 'v9' else PUBLIC, seeds)
+    if args.interrupted:
+        result['unpaired_excluded'] = unpaired
     out = Path(__file__).parent / args.source.name.split('.')[0]
     out.with_suffix('.json').write_text(json.dumps(result, indent=2) + '\n')
     if args.source.suffix != '.gz':
