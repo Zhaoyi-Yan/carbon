@@ -37,7 +37,7 @@ def maps():
     return panels
 
 
-def run(work):
+def run(work, resume=False):
     panels=json.loads((HERE/'schedule.json').read_text())
     assert panels==maps()
     info=json.loads((HERE/'artifacts.json').read_text())
@@ -48,6 +48,23 @@ def run(work):
     for label,name in BATCHES.items():
         group=panels['final' if label=='final' else 'split']
         path=work/(label+'.jsonl')
+        if path.exists() and resume:
+            # Resume only at batch boundaries. Inspect identities, never progress scores.
+            by_seed={r['seed']:r['layout'] for r in group}
+            keys=set()
+            for line in path.read_bytes().splitlines():
+                rec=json.loads(line)
+                seat=tuple(p['sha256'] for p in rec['players'])
+                assert set(seat)=={V2_SHA,info[name]['sha256']}
+                assert by_seed[rec['seed']]==rec['layout_sha256']
+                identity=(rec['seed'],seat.index(info[name]['sha256']))
+                assert identity not in keys
+                keys.add(identity)
+            if len(keys)==2*len(group):
+                status[label]=0
+                continue
+            if not keys:
+                path.rename(work/(label+'.interrupted-empty'))
         if path.exists():
             raise FileExistsError(path)
         cmd=[sys.executable,str(ROOT/'scripts'/'selfplay.py'),'--candidate',str(work/(name+'.py')),
@@ -64,8 +81,9 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('work',type=Path)
     p.add_argument('--freeze',action='store_true')
+    p.add_argument('--resume',action='store_true',help='skip complete panels following an interruption')
     a=p.parse_args()
     if a.freeze:
         save('schedule.json',maps())
     else:
-        sys.exit(run(a.work.resolve()))
+        sys.exit(run(a.work.resolve(),a.resume))
