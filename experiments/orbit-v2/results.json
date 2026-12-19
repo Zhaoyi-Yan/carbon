@@ -1,0 +1,2269 @@
+{
+  "candidate": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+  "opponent": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+  "summary": {
+    "games": 40,
+    "excluded": 0,
+    "wins": 32,
+    "draws": 0,
+    "mean_margin": 784.18,
+    "positive_pairs": 17,
+    "mean_dead_cargo_us_them": [
+      236.3,
+      830.1
+    ],
+    "bootstrap_95": {
+      "margin": [
+        489.5192,
+        1071.873
+      ],
+      "win_rate": [
+        0.675,
+        0.925
+      ]
+    },
+    "median": 769.0,
+    "double_win": 13,
+    "double_loss": 1,
+    "by_seat": [
+      {
+        "wins": 15,
+        "draws": 0,
+        "losses": 5,
+        "margin": 445.22
+      },
+      {
+        "wins": 17,
+        "draws": 0,
+        "losses": 3,
+        "margin": 1123.14
+      }
+    ],
+    "mean_by_turn": {
+      "50": -47.03,
+      "100": 74.19,
+      "150": 392.01,
+      "190": 554.46,
+      "250": 671.4,
+      "299": 784.18
+    }
+  },
+  "rows": [
+    {
+      "seed": 45704191,
+      "layout_sha256": "c967731a7fc40b2cf1cca0906203b22ab4fa7117a6013cb93b51bfdc9d292c93",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.9755548749963054,
+          "total_act_seconds": 81.90684141205566,
+          "max_act_seconds": 0.9330151659960393,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 293,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.5723289169982309,
+          "total_act_seconds": 81.20433570975729,
+          "max_act_seconds": 0.8146769170125481,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 293,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7597.04,
+        7741.55
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": -144.51,
+      "cash_margins": {
+        "50": -434.47,
+        "100": -1031.15,
+        "150": -813.63,
+        "190": -293.4,
+        "250": -687.8,
+        "299": -144.51
+      },
+      "dead_cargo": [
+        16.48,
+        625.77
+      ],
+      "lost_existing_collectors": [
+        30,
+        32
+      ]
+    },
+    {
+      "seed": 45704191,
+      "layout_sha256": "c967731a7fc40b2cf1cca0906203b22ab4fa7117a6013cb93b51bfdc9d292c93",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.9337709169922164,
+          "total_act_seconds": 81.5756652768905,
+          "max_act_seconds": 1.0190769170003477,
+          "slow_steps": 1,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 292,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.596749042000738,
+          "total_act_seconds": 81.97394268517382,
+          "max_act_seconds": 0.7609948339959374,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 292,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7264.88,
+        6725.81
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": -539.07,
+      "cash_margins": {
+        "50": -366.45,
+        "100": -222.12,
+        "150": -1016.54,
+        "190": -965.63,
+        "250": -741.23,
+        "299": -539.07
+      },
+      "dead_cargo": [
+        130.54,
+        206.52
+      ],
+      "lost_existing_collectors": [
+        42,
+        42
+      ]
+    },
+    {
+      "seed": 121277431,
+      "layout_sha256": "2661fa5b9dd2f13d73732ff55be9cbc037650069e40f52085de9356dde7d4fb9",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.0427469999995083,
+          "total_act_seconds": 100.67322108788358,
+          "max_act_seconds": 0.48612925001361873,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8863985000061803,
+          "total_act_seconds": 99.16818957481883,
+          "max_act_seconds": 0.4693636250012787,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6579.49,
+        6659.23
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": -79.74,
+      "cash_margins": {
+        "50": -165.98,
+        "100": 328.36,
+        "150": 278.27,
+        "190": 264.28,
+        "250": -253.83,
+        "299": -79.74
+      },
+      "dead_cargo": [
+        125.63,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        43,
+        42
+      ]
+    },
+    {
+      "seed": 121277431,
+      "layout_sha256": "2661fa5b9dd2f13d73732ff55be9cbc037650069e40f52085de9356dde7d4fb9",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8077632909989916,
+          "total_act_seconds": 99.24685945188685,
+          "max_act_seconds": 0.4713725420006085,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.963731458003167,
+          "total_act_seconds": 100.49290629202733,
+          "max_act_seconds": 0.4632799169921782,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6560.42,
+        6792.59
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 232.17,
+      "cash_margins": {
+        "50": -65.59,
+        "100": 0.56,
+        "150": 202.88,
+        "190": 489.08,
+        "250": -6.6,
+        "299": 232.17
+      },
+      "dead_cargo": [
+        0.0,
+        326.23
+      ],
+      "lost_existing_collectors": [
+        29,
+        30
+      ]
+    },
+    {
+      "seed": 156343441,
+      "layout_sha256": "ac81b5c19dfbefe722601e05837694b3e8b6fcc6009266ba308e795aa743b16a",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.79810324999562,
+          "total_act_seconds": 101.4610556629923,
+          "max_act_seconds": 0.5394649999943795,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7746092499874067,
+          "total_act_seconds": 99.32633604001603,
+          "max_act_seconds": 0.4764498329896014,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6361.59,
+        6537.0
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": -175.41,
+      "cash_margins": {
+        "50": 67.78,
+        "100": 79.99,
+        "150": 631.26,
+        "190": -131.19,
+        "250": -167.92,
+        "299": -175.41
+      },
+      "dead_cargo": [
+        601.19,
+        1112.79
+      ],
+      "lost_existing_collectors": [
+        35,
+        36
+      ]
+    },
+    {
+      "seed": 156343441,
+      "layout_sha256": "ac81b5c19dfbefe722601e05837694b3e8b6fcc6009266ba308e795aa743b16a",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.812507166992873,
+          "total_act_seconds": 98.52077908081992,
+          "max_act_seconds": 0.4950400840025395,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8538400840043323,
+          "total_act_seconds": 100.184571294958,
+          "max_act_seconds": 0.5376431670010788,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5371.23,
+        7031.91
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1660.68,
+      "cash_margins": {
+        "50": -376.53,
+        "100": -291.98,
+        "150": 218.1,
+        "190": 796.01,
+        "250": 905.68,
+        "299": 1660.68
+      },
+      "dead_cargo": [
+        1192.13,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        38,
+        31
+      ]
+    },
+    {
+      "seed": 160038547,
+      "layout_sha256": "287dd9454576872a55b75685ce6ff0422d5988fb68f3396133e135b9549bf291",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.5337875409895787,
+          "total_act_seconds": 110.81339541514171,
+          "max_act_seconds": 0.5576481669995701,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.3807239169982495,
+          "total_act_seconds": 109.1377394979936,
+          "max_act_seconds": 0.6250380830024369,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7179.54,
+        6869.94
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 309.6,
+      "cash_margins": {
+        "50": -477.82,
+        "100": -471.22,
+        "150": -315.05,
+        "190": -242.85,
+        "250": 472.76,
+        "299": 309.6
+      },
+      "dead_cargo": [
+        260.41,
+        257.49
+      ],
+      "lost_existing_collectors": [
+        46,
+        46
+      ]
+    },
+    {
+      "seed": 160038547,
+      "layout_sha256": "287dd9454576872a55b75685ce6ff0422d5988fb68f3396133e135b9549bf291",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.4970654170028865,
+          "total_act_seconds": 108.96532567689428,
+          "max_act_seconds": 0.5283829999971204,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.246620499994606,
+          "total_act_seconds": 110.75043924813508,
+          "max_act_seconds": 0.596716333006043,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5355.76,
+        7975.2
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 2619.44,
+      "cash_margins": {
+        "50": -139.23,
+        "100": -113.77,
+        "150": 71.83,
+        "190": 1231.93,
+        "250": 2168.51,
+        "299": 2619.44
+      },
+      "dead_cargo": [
+        2526.33,
+        278.8
+      ],
+      "lost_existing_collectors": [
+        38,
+        33
+      ]
+    },
+    {
+      "seed": 282844319,
+      "layout_sha256": "c69f19acf8d1e8a432383e0e0a763e4711fb23b25cf0cf7e9461b15e3dd1838d",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.946671833997243,
+          "total_act_seconds": 96.66747965202376,
+          "max_act_seconds": 0.40915575000690296,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8448308329971042,
+          "total_act_seconds": 95.44847320886038,
+          "max_act_seconds": 0.40930841700173914,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7659.34,
+        6677.37
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 981.97,
+      "cash_margins": {
+        "50": 45.72,
+        "100": 50.67,
+        "150": 197.1,
+        "190": 1101.22,
+        "250": 1199.97,
+        "299": 981.97
+      },
+      "dead_cargo": [
+        246.03,
+        1614.83
+      ],
+      "lost_existing_collectors": [
+        36,
+        40
+      ]
+    },
+    {
+      "seed": 282844319,
+      "layout_sha256": "c69f19acf8d1e8a432383e0e0a763e4711fb23b25cf0cf7e9461b15e3dd1838d",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8662570000014966,
+          "total_act_seconds": 95.0561988731206,
+          "max_act_seconds": 0.3993064160022186,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.847100250000949,
+          "total_act_seconds": 96.70904745798907,
+          "max_act_seconds": 0.40195420901000034,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6099.27,
+        7135.85
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1036.58,
+      "cash_margins": {
+        "50": 108.45,
+        "100": -77.07,
+        "150": 797.11,
+        "190": 332.67,
+        "250": 2.53,
+        "299": 1036.58
+      },
+      "dead_cargo": [
+        113.58,
+        1176.82
+      ],
+      "lost_existing_collectors": [
+        35,
+        38
+      ]
+    },
+    {
+      "seed": 390562958,
+      "layout_sha256": "8895515e5c98ac68b21e8f3277a535b0b5b4cbe1044e3e8e38eb94a592c7ef55",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.4839783329953207,
+          "total_act_seconds": 110.96630942291813,
+          "max_act_seconds": 0.6646802089962875,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.350551625000662,
+          "total_act_seconds": 109.03310458912165,
+          "max_act_seconds": 0.5606531249941327,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        10048.26,
+        8809.17
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 1239.09,
+      "cash_margins": {
+        "50": 399.01,
+        "100": 413.51,
+        "150": 335.23,
+        "190": 294.95,
+        "250": 1241.42,
+        "299": 1239.09
+      },
+      "dead_cargo": [
+        0.0,
+        538.33
+      ],
+      "lost_existing_collectors": [
+        28,
+        31
+      ]
+    },
+    {
+      "seed": 390562958,
+      "layout_sha256": "8895515e5c98ac68b21e8f3277a535b0b5b4cbe1044e3e8e38eb94a592c7ef55",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.4973315420065774,
+          "total_act_seconds": 109.16040663291642,
+          "max_act_seconds": 0.5700805420055985,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.3893467919988325,
+          "total_act_seconds": 111.11654305184493,
+          "max_act_seconds": 0.5969335840054555,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        8414.19,
+        9509.55
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1095.36,
+      "cash_margins": {
+        "50": 130.67,
+        "100": -337.33,
+        "150": 635.54,
+        "190": 542.34,
+        "250": 1022.97,
+        "299": 1095.36
+      },
+      "dead_cargo": [
+        145.55,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        44,
+        42
+      ]
+    },
+    {
+      "seed": 553156092,
+      "layout_sha256": "b0b2a0c50d8f6ab9df341b3db91274831977f256e1656bba5bad831aa3c38c07",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.823656166990986,
+          "total_act_seconds": 96.776422379844,
+          "max_act_seconds": 0.40272012499917764,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.940041542009567,
+          "total_act_seconds": 94.7076427451102,
+          "max_act_seconds": 0.3871627080079634,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7891.06,
+        7607.46
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 283.6,
+      "cash_margins": {
+        "50": -36.57,
+        "100": -447.7,
+        "150": 230.67,
+        "190": 428.21,
+        "250": 389.56,
+        "299": 283.6
+      },
+      "dead_cargo": [
+        263.89,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        23,
+        21
+      ]
+    },
+    {
+      "seed": 553156092,
+      "layout_sha256": "b0b2a0c50d8f6ab9df341b3db91274831977f256e1656bba5bad831aa3c38c07",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8387644579925109,
+          "total_act_seconds": 94.5604718329414,
+          "max_act_seconds": 0.3895274170063203,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.9679247500025667,
+          "total_act_seconds": 96.87762575309898,
+          "max_act_seconds": 0.40652829100145027,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6827.6,
+        8205.11
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1377.51,
+      "cash_margins": {
+        "50": -30.84,
+        "100": 343.54,
+        "150": 928.66,
+        "190": 964.32,
+        "250": 1369.36,
+        "299": 1377.51
+      },
+      "dead_cargo": [
+        1335.31,
+        109.27
+      ],
+      "lost_existing_collectors": [
+        29,
+        27
+      ]
+    },
+    {
+      "seed": 716998382,
+      "layout_sha256": "357300859b0da169cae7737d8860c2452db992b0531d1dbde07c9b8ccef81132",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.894034292010474,
+          "total_act_seconds": 101.19391223104321,
+          "max_act_seconds": 0.4643024170072749,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8794413750001695,
+          "total_act_seconds": 98.18654554802924,
+          "max_act_seconds": 0.44554454200260807,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7731.44,
+        7553.9
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 177.54,
+      "cash_margins": {
+        "50": -98.31,
+        "100": 261.19,
+        "150": 285.09,
+        "190": 284.87,
+        "250": 637.07,
+        "299": 177.54
+      },
+      "dead_cargo": [
+        218.22,
+        161.68
+      ],
+      "lost_existing_collectors": [
+        28,
+        27
+      ]
+    },
+    {
+      "seed": 716998382,
+      "layout_sha256": "357300859b0da169cae7737d8860c2452db992b0531d1dbde07c9b8ccef81132",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8098709159967257,
+          "total_act_seconds": 99.8165646118432,
+          "max_act_seconds": 0.4875632089970168,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.893362040995271,
+          "total_act_seconds": 100.84157528093783,
+          "max_act_seconds": 0.46999829199921805,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6784.97,
+        7781.54
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 996.57,
+      "cash_margins": {
+        "50": 132.43,
+        "100": 479.19,
+        "150": 458.71,
+        "190": 667.59,
+        "250": 954.07,
+        "299": 996.57
+      },
+      "dead_cargo": [
+        0.0,
+        61.78
+      ],
+      "lost_existing_collectors": [
+        32,
+        33
+      ]
+    },
+    {
+      "seed": 759616151,
+      "layout_sha256": "f154f8d43c987277a19d3d39efddc9fcf6979a23f53e89a3d56a75c2dbe57753",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.757650667001144,
+          "total_act_seconds": 82.08791463002854,
+          "max_act_seconds": 0.9710829579998972,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 294,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.470873041995219,
+          "total_act_seconds": 81.23348416706722,
+          "max_act_seconds": 0.759504375004326,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 291,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6096.8,
+        4968.34
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 1128.46,
+      "cash_margins": {
+        "50": -39.22,
+        "100": -68.1,
+        "150": 574.07,
+        "190": 938.94,
+        "250": 804.36,
+        "299": 1128.46
+      },
+      "dead_cargo": [
+        332.87,
+        709.57
+      ],
+      "lost_existing_collectors": [
+        37,
+        41
+      ]
+    },
+    {
+      "seed": 759616151,
+      "layout_sha256": "f154f8d43c987277a19d3d39efddc9fcf6979a23f53e89a3d56a75c2dbe57753",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7671263340016594,
+          "total_act_seconds": 80.90952167012438,
+          "max_act_seconds": 0.9444194999960018,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 294,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.519562292000046,
+          "total_act_seconds": 81.9969719159999,
+          "max_act_seconds": 0.8259920840064296,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 292,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5057.9,
+        5507.74
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 449.84,
+      "cash_margins": {
+        "50": 16.11,
+        "100": -229.96,
+        "150": -154.7,
+        "190": 137.76,
+        "250": 519.26,
+        "299": 449.84
+      },
+      "dead_cargo": [
+        612.24,
+        308.92
+      ],
+      "lost_existing_collectors": [
+        49,
+        47
+      ]
+    },
+    {
+      "seed": 769942419,
+      "layout_sha256": "b63d0529a12d1fc3a0faf192627f6e2a2775e27e63ca70bede5a2396087bb593",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8223708330042427,
+          "total_act_seconds": 96.505383790005,
+          "max_act_seconds": 0.41289741700165905,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.9203531659877626,
+          "total_act_seconds": 95.03072529101337,
+          "max_act_seconds": 0.4134082090022275,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        8173.45,
+        8359.55
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": -186.1,
+      "cash_margins": {
+        "50": -256.14,
+        "100": -424.81,
+        "150": -485.93,
+        "190": -586.79,
+        "250": -188.08,
+        "299": -186.1
+      },
+      "dead_cargo": [
+        51.0,
+        203.25
+      ],
+      "lost_existing_collectors": [
+        32,
+        32
+      ]
+    },
+    {
+      "seed": 769942419,
+      "layout_sha256": "b63d0529a12d1fc3a0faf192627f6e2a2775e27e63ca70bede5a2396087bb593",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7968192089902004,
+          "total_act_seconds": 95.71494975787937,
+          "max_act_seconds": 0.4029033750121016,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.9722874580038479,
+          "total_act_seconds": 96.34165712690447,
+          "max_act_seconds": 0.4017588330025319,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5482.7,
+        8084.1
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 2601.4,
+      "cash_margins": {
+        "50": -57.07,
+        "100": 63.14,
+        "150": 927.58,
+        "190": 1242.41,
+        "250": 2231.81,
+        "299": 2601.4
+      },
+      "dead_cargo": [
+        1251.22,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        23,
+        18
+      ]
+    },
+    {
+      "seed": 801240233,
+      "layout_sha256": "3ed50dee3a9e3dbcf84b3fab52082a01eb881fb250679e958b31797b74652711",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.871860833998653,
+          "total_act_seconds": 100.61545991289313,
+          "max_act_seconds": 0.4995701660081977,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8706455000065034,
+          "total_act_seconds": 99.1431988311233,
+          "max_act_seconds": 0.45885158400051296,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7312.46,
+        7101.93
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 210.53,
+      "cash_margins": {
+        "50": -19.13,
+        "100": 241.44,
+        "150": -620.87,
+        "190": -258.16,
+        "250": -229.37,
+        "299": 210.53
+      },
+      "dead_cargo": [
+        356.07,
+        1963.12
+      ],
+      "lost_existing_collectors": [
+        23,
+        29
+      ]
+    },
+    {
+      "seed": 801240233,
+      "layout_sha256": "3ed50dee3a9e3dbcf84b3fab52082a01eb881fb250679e958b31797b74652711",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8446591250103666,
+          "total_act_seconds": 98.78307721302554,
+          "max_act_seconds": 0.49474220800038893,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8994019169913372,
+          "total_act_seconds": 100.56606996610935,
+          "max_act_seconds": 0.5281983330060029,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6527.84,
+        7363.18
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 835.34,
+      "cash_margins": {
+        "50": 43.22,
+        "100": 658.86,
+        "150": 997.78,
+        "190": 1130.46,
+        "250": 802.77,
+        "299": 835.34
+      },
+      "dead_cargo": [
+        1058.46,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        44,
+        40
+      ]
+    },
+    {
+      "seed": 833867330,
+      "layout_sha256": "09448fe7211834b098825840eab1fd5c11f1ce66b7a3bdab9c79f23340dcfa69",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.7272965839947574,
+          "total_act_seconds": 98.05836888897466,
+          "max_act_seconds": 0.4256364169996232,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8906370409968076,
+          "total_act_seconds": 96.32010670298769,
+          "max_act_seconds": 0.42003420800028834,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5073.22,
+        6080.04
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": -1006.82,
+      "cash_margins": {
+        "50": 61.0,
+        "100": 879.7,
+        "150": 1012.3,
+        "190": -83.67,
+        "250": -771.82,
+        "299": -1006.82
+      },
+      "dead_cargo": [
+        102.39,
+        607.23
+      ],
+      "lost_existing_collectors": [
+        38,
+        40
+      ]
+    },
+    {
+      "seed": 833867330,
+      "layout_sha256": "09448fe7211834b098825840eab1fd5c11f1ce66b7a3bdab9c79f23340dcfa69",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7912720409949543,
+          "total_act_seconds": 96.06584879886941,
+          "max_act_seconds": 0.39373799999884795,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8845811250066618,
+          "total_act_seconds": 97.35594520391896,
+          "max_act_seconds": 0.4049356670002453,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6585.13,
+        6689.82
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 104.69,
+      "cash_margins": {
+        "50": 12.74,
+        "100": -135.11,
+        "150": 67.53,
+        "190": 231.23,
+        "250": -275.15,
+        "299": 104.69
+      },
+      "dead_cargo": [
+        236.87,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        45,
+        44
+      ]
+    },
+    {
+      "seed": 872994309,
+      "layout_sha256": "3f19f0c1b6899c658cd4424319443fc42a24ed536fe38e31de232ff01c98caae",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.94835883298947,
+          "total_act_seconds": 97.45159952998802,
+          "max_act_seconds": 0.42511133299558423,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.791247041997849,
+          "total_act_seconds": 95.84387770398462,
+          "max_act_seconds": 0.3980635829939274,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7524.8,
+        7003.51
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 521.29,
+      "cash_margins": {
+        "50": -223.72,
+        "100": 97.72,
+        "150": 1334.9,
+        "190": 1671.35,
+        "250": 96.67,
+        "299": 521.29
+      },
+      "dead_cargo": [
+        0.0,
+        1668.44
+      ],
+      "lost_existing_collectors": [
+        22,
+        30
+      ]
+    },
+    {
+      "seed": 872994309,
+      "layout_sha256": "3f19f0c1b6899c658cd4424319443fc42a24ed536fe38e31de232ff01c98caae",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8343815420084866,
+          "total_act_seconds": 95.68844755111786,
+          "max_act_seconds": 0.3948457079968648,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.7531967079994502,
+          "total_act_seconds": 97.65169345207687,
+          "max_act_seconds": 0.4351862500043353,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6784.9,
+        6400.74
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": -384.16,
+      "cash_margins": {
+        "50": 27.04,
+        "100": 297.74,
+        "150": -90.4,
+        "190": 40.69,
+        "250": -382.33,
+        "299": -384.16
+      },
+      "dead_cargo": [
+        0.0,
+        443.9
+      ],
+      "lost_existing_collectors": [
+        35,
+        37
+      ]
+    },
+    {
+      "seed": 888820204,
+      "layout_sha256": "2571327c718ed9ff95fdebad4dfca433c5e2c5541dfb5dea5346a4413c975fcc",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.7465142080036458,
+          "total_act_seconds": 96.48375420299999,
+          "max_act_seconds": 0.40990149999561254,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7852274999895599,
+          "total_act_seconds": 95.43879571501748,
+          "max_act_seconds": 0.40681416699953843,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7856.09,
+        7189.24
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 666.85,
+      "cash_margins": {
+        "50": -62.31,
+        "100": 230.62,
+        "150": 809.51,
+        "190": 1123.83,
+        "250": 1420.23,
+        "299": 666.85
+      },
+      "dead_cargo": [
+        344.3,
+        1023.78
+      ],
+      "lost_existing_collectors": [
+        38,
+        40
+      ]
+    },
+    {
+      "seed": 888820204,
+      "layout_sha256": "2571327c718ed9ff95fdebad4dfca433c5e2c5541dfb5dea5346a4413c975fcc",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7098711250000633,
+          "total_act_seconds": 94.86917008900491,
+          "max_act_seconds": 0.3981333749979967,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.9074218749883585,
+          "total_act_seconds": 97.06904374812439,
+          "max_act_seconds": 0.43750904200715013,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5868.93,
+        7726.82
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1857.89,
+      "cash_margins": {
+        "50": 14.83,
+        "100": 784.82,
+        "150": 739.9,
+        "190": 1123.45,
+        "250": 1831.6,
+        "299": 1857.89
+      },
+      "dead_cargo": [
+        250.28,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        45,
+        44
+      ]
+    },
+    {
+      "seed": 898600639,
+      "layout_sha256": "a9ff3be44988b0213b63fe04c9a798cd85047ced0fcc950b520f633dc1caf0f4",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8255050419975305,
+          "total_act_seconds": 97.87007241413812,
+          "max_act_seconds": 0.41372562501055654,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7116641250031535,
+          "total_act_seconds": 95.72681720909895,
+          "max_act_seconds": 0.4388562499952968,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5793.53,
+        5547.83
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 245.7,
+      "cash_margins": {
+        "50": -66.29,
+        "100": 291.48,
+        "150": 486.37,
+        "190": 863.1,
+        "250": 1583.1,
+        "299": 245.7
+      },
+      "dead_cargo": [
+        349.51,
+        828.25
+      ],
+      "lost_existing_collectors": [
+        43,
+        44
+      ]
+    },
+    {
+      "seed": 898600639,
+      "layout_sha256": "a9ff3be44988b0213b63fe04c9a798cd85047ced0fcc950b520f633dc1caf0f4",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8480949999939185,
+          "total_act_seconds": 95.71872942526534,
+          "max_act_seconds": 0.40584924998984206,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.7573101250018226,
+          "total_act_seconds": 97.81161320171668,
+          "max_act_seconds": 0.43187358300201595,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        4574.67,
+        5277.34
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 702.67,
+      "cash_margins": {
+        "50": 33.7,
+        "100": -11.86,
+        "150": -81.19,
+        "190": -184.7,
+        "250": 185.78,
+        "299": 702.67
+      },
+      "dead_cargo": [
+        162.43,
+        980.06
+      ],
+      "lost_existing_collectors": [
+        53,
+        57
+      ]
+    },
+    {
+      "seed": 988974767,
+      "layout_sha256": "5576c33b5efc3877dc0a1251f4dac402199c75c94874b7bc1db1773d21579ecb",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.1155332080088556,
+          "total_act_seconds": 97.40728187777859,
+          "max_act_seconds": 0.3976950409996789,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7355092920042807,
+          "total_act_seconds": 95.47012033492501,
+          "max_act_seconds": 0.41733724999357946,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6971.66,
+        5707.21
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 1264.45,
+      "cash_margins": {
+        "50": -251.38,
+        "100": 231.42,
+        "150": 1036.27,
+        "190": 1241.54,
+        "250": 1194.14,
+        "299": 1264.45
+      },
+      "dead_cargo": [
+        0.0,
+        969.61
+      ],
+      "lost_existing_collectors": [
+        42,
+        48
+      ]
+    },
+    {
+      "seed": 988974767,
+      "layout_sha256": "5576c33b5efc3877dc0a1251f4dac402199c75c94874b7bc1db1773d21579ecb",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7762105419969885,
+          "total_act_seconds": 95.26198973912688,
+          "max_act_seconds": 0.40707045800809283,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.7535715419944609,
+          "total_act_seconds": 96.94320330279879,
+          "max_act_seconds": 0.41120558300463017,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6075.4,
+        8209.87
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 2134.47,
+      "cash_margins": {
+        "50": 205.91,
+        "100": 127.75,
+        "150": 581.61,
+        "190": 715.29,
+        "250": 1612.59,
+        "299": 2134.47
+      },
+      "dead_cargo": [
+        1177.8,
+        204.07
+      ],
+      "lost_existing_collectors": [
+        42,
+        38
+      ]
+    },
+    {
+      "seed": 1252160824,
+      "layout_sha256": "b825cecc43147b4f9de13532bfda8a01c8de9a43996508e3fb545c69f4195b82",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.7870308330020634,
+          "total_act_seconds": 96.97157186488039,
+          "max_act_seconds": 0.41168987499258947,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.0256161659926875,
+          "total_act_seconds": 94.90123171023151,
+          "max_act_seconds": 0.4062756249913946,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5293.72,
+        5131.04
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 162.68,
+      "cash_margins": {
+        "50": 68.87,
+        "100": -775.44,
+        "150": -471.43,
+        "190": -278.01,
+        "250": -319.73,
+        "299": 162.68
+      },
+      "dead_cargo": [
+        89.87,
+        2024.51
+      ],
+      "lost_existing_collectors": [
+        39,
+        45
+      ]
+    },
+    {
+      "seed": 1252160824,
+      "layout_sha256": "b825cecc43147b4f9de13532bfda8a01c8de9a43996508e3fb545c69f4195b82",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.7789178749953862,
+          "total_act_seconds": 95.14022974501131,
+          "max_act_seconds": 0.40373891599301714,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.051868208000087,
+          "total_act_seconds": 96.49152038685861,
+          "max_act_seconds": 0.3985746249963995,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7160.36,
+        6868.46
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": -291.9,
+      "cash_margins": {
+        "50": -223.21,
+        "100": -960.43,
+        "150": 45.08,
+        "190": 214.26,
+        "250": -52.63,
+        "299": -291.9
+      },
+      "dead_cargo": [
+        558.13,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        29,
+        26
+      ]
+    },
+    {
+      "seed": 1488569098,
+      "layout_sha256": "ae8a256e5837291f88cf6874d342f9b2d748c719ccba6ce778c4a7416c8bb7f6",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.9127914999990026,
+          "total_act_seconds": 100.76068429503357,
+          "max_act_seconds": 0.5249372920079622,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8378031669999473,
+          "total_act_seconds": 99.8795802948298,
+          "max_act_seconds": 0.49308391600789037,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6834.21,
+        5931.9
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 902.31,
+      "cash_margins": {
+        "50": -159.73,
+        "100": -791.5,
+        "150": -617.17,
+        "190": -115.94,
+        "250": 375.85,
+        "299": 902.31
+      },
+      "dead_cargo": [
+        253.72,
+        557.7
+      ],
+      "lost_existing_collectors": [
+        57,
+        58
+      ]
+    },
+    {
+      "seed": 1488569098,
+      "layout_sha256": "ae8a256e5837291f88cf6874d342f9b2d748c719ccba6ce778c4a7416c8bb7f6",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8077153750055004,
+          "total_act_seconds": 99.30394499495742,
+          "max_act_seconds": 0.5127679159922991,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8001758750033332,
+          "total_act_seconds": 100.82403953991889,
+          "max_act_seconds": 0.44970291601202916,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        4182.06,
+        7102.18
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 2920.12,
+      "cash_margins": {
+        "50": -42.0,
+        "100": 1422.94,
+        "150": 1996.26,
+        "190": 2099.95,
+        "250": 2623.0,
+        "299": 2920.12
+      },
+      "dead_cargo": [
+        2723.4,
+        0.0
+      ],
+      "lost_existing_collectors": [
+        34,
+        23
+      ]
+    },
+    {
+      "seed": 1653885562,
+      "layout_sha256": "5ed77ce6fde14e4cc2ee1c8c96ae6b4757380176d8c24d744aaa398f9cf38528",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.8463197500095703,
+          "total_act_seconds": 100.66509000309452,
+          "max_act_seconds": 0.46668970900645945,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.9110540830006357,
+          "total_act_seconds": 99.06180235387001,
+          "max_act_seconds": 0.4922165829921141,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        7291.05,
+        6437.73
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 853.32,
+      "cash_margins": {
+        "50": -113.79,
+        "100": 26.73,
+        "150": 243.07,
+        "190": 1045.97,
+        "250": 1175.63,
+        "299": 853.32
+      },
+      "dead_cargo": [
+        230.15,
+        127.93
+      ],
+      "lost_existing_collectors": [
+        39,
+        39
+      ]
+    },
+    {
+      "seed": 1653885562,
+      "layout_sha256": "5ed77ce6fde14e4cc2ee1c8c96ae6b4757380176d8c24d744aaa398f9cf38528",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 1.8518129169970052,
+          "total_act_seconds": 99.40297378605464,
+          "max_act_seconds": 0.4316057920077583,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 1.9506566659983946,
+          "total_act_seconds": 101.45095082801708,
+          "max_act_seconds": 0.4770145840011537,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        6187.33,
+        7392.45
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1205.12,
+      "cash_margins": {
+        "50": 153.29,
+        "100": 699.35,
+        "150": 654.74,
+        "190": 829.57,
+        "250": 1118.97,
+        "299": 1205.12
+      },
+      "dead_cargo": [
+        219.6,
+        173.21
+      ],
+      "lost_existing_collectors": [
+        44,
+        43
+      ]
+    },
+    {
+      "seed": 1871884769,
+      "layout_sha256": "f1758c752bb001bacfb4059d0284f72b3c9690fc81b00cbf4c0bf8b1bf6355b4",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.4668664170021657,
+          "total_act_seconds": 110.32631745099206,
+          "max_act_seconds": 0.6107062499941094,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.3231359159981366,
+          "total_act_seconds": 108.29144603903114,
+          "max_act_seconds": 0.5548649170086719,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        8615.14,
+        7065.46
+      ],
+      "turns": 299,
+      "seat": 0,
+      "counted": true,
+      "margin": 1549.68,
+      "cash_margins": {
+        "50": 318.02,
+        "100": 1205.74,
+        "150": 2987.96,
+        "190": 3318.73,
+        "250": 1799.19,
+        "299": 1549.68
+      },
+      "dead_cargo": [
+        1009.46,
+        1403.06
+      ],
+      "lost_existing_collectors": [
+        16,
+        18
+      ]
+    },
+    {
+      "seed": 1871884769,
+      "layout_sha256": "f1758c752bb001bacfb4059d0284f72b3c9690fc81b00cbf4c0bf8b1bf6355b4",
+      "players": [
+        {
+          "name": "yan-QQ-Orbit",
+          "sha256": "16c89c5bae22499b0acd4464c0f96c32eb7426cdbb505a3c850c33ebf3b0bdfd",
+          "init_seconds": 2.504473124994547,
+          "total_act_seconds": 108.72975209003198,
+          "max_act_seconds": 0.6124195830052486,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        },
+        {
+          "name": "yan-QQ-Orbit-V2",
+          "sha256": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+          "init_seconds": 2.3851838749978924,
+          "total_act_seconds": 110.32022034499096,
+          "max_act_seconds": 0.5726933749974705,
+          "slow_steps": 0,
+          "calls": 299,
+          "search_enabled": null,
+          "searches": 299,
+          "failure": null
+        }
+      ],
+      "status": "completed",
+      "scores": [
+        5867.91,
+        7715.91
+      ],
+      "turns": 299,
+      "seat": 1,
+      "counted": true,
+      "margin": 1848.0,
+      "cash_margins": {
+        "50": -14.19,
+        "100": 140.52,
+        "150": 582.12,
+        "190": -47.11,
+        "250": 1193.74,
+        "299": 1848.0
+      },
+      "dead_cargo": [
+        3111.18,
+        329.58
+      ],
+      "lost_existing_collectors": [
+        38,
+        25
+      ]
+    }
+  ],
+  "engine_sha256": "0fef48294793290f1abf2a4d8f7c464e988c12b7c40f242a2079dc1dc38a3c9c",
+  "timings": {
+    "V2": {
+      "mean_step": 0.3302,
+      "max_step": 0.9711,
+      "slow_steps": 0,
+      "faults": 0
+    },
+    "Orbit": {
+      "mean_step": 0.3248,
+      "max_step": 1.0191,
+      "slow_steps": 1,
+      "faults": 0
+    }
+  },
+  "log_sha256": "8e06d7c18072c9381595b78a670abb55cd02274a1204fe2b5918cb9a6e786e34"
+}

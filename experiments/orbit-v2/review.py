@@ -4,7 +4,6 @@ import hashlib
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
-from statistics import mean
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -18,18 +17,21 @@ def dump(filename, data):
     (HERE / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
 
 
+def summarize_game(job,g):
+    m = g['metadata']
+    assert m['id'] == job['id'] and m['game'] == job['game']
+    idx = next(i for i, s in enumerate(m['order']) if m['strategies'][s]['id'] == ORBIT)
+    assert len(g['events']) == g['total_events']
+    row = metrics(g, ORBIT, idx)
+    row['timing'] = m['action_timing'][m['order'][idx]]
+    row['trajectory'] = {s[0]:[round(a-b, 2) for a,b in zip(s[idx+1],s[2-idx])]
+                         for s in g['samples'] if s[0] in (50,100,150,190,250,299)}
+    return row
+
+
 def own_summary(work):
-    rows = []
-    for info in json.loads((work / 'matches.json').read_text())['matches']:
-        g = json.loads((work / (info['id']+'.json')).read_text())
-        m = g['metadata']
-        idx = next(i for i, s in enumerate(m['order']) if m['strategies'][s]['id'] == ORBIT)
-        assert len(g['events']) == g['total_events']
-        row = metrics(g, ORBIT, idx)
-        row['timing'] = m['action_timing'][m['order'][idx]]
-        row['trajectory'] = {s[0]:[round(a-b, 2) for a,b in zip(s[idx+1],s[2-idx])]
-                             for s in g['samples'] if s[0] in (50,100,150,190,250,299)}
-        rows.append(row)
+    games = json.loads((work / 'matches.json').read_text())['matches']
+    rows = [summarize_game(g, json.loads((work / (g['id']+'.json')).read_text())) for g in games]
     dump('orbit-online.json', rows)
 
 
