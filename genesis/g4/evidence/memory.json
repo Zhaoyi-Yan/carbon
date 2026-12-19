@@ -1,0 +1,37 @@
+{
+  "platform": "darwin",
+  "strategy": "Genesis-G4.py",
+  "before": {
+    "rss_mib": 24.203125,
+    "peak_mib": 24.53125
+  },
+  "fixture": "replays/a3198163a072bf0de07df2183d23fc83-1.json.gz",
+  "load_s": 1.1675660419859923,
+  "loaded": {
+    "rss_mib": 315.890625,
+    "peak_mib": 315.890625
+  },
+  "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+  "warm": {
+    "rss_mib": 328.984375,
+    "peak_mib": 328.984375
+  },
+  "steps": 299,
+  "end": {
+    "rss_mib": 234.671875,
+    "peak_mib": 330.046875
+  },
+  "mean_ms": 508.19998090957483,
+  "p95_ms": 612.4669169948902,
+  "max_ms": 618.8317909982288,
+  "slow": 0,
+  "search": {
+    "turns": 299,
+    "probed": 290,
+    "refined": 299,
+    "changed": 105,
+    "nodes": 29943,
+    "depth": 2561,
+    "deadline": 81
+  }
+}

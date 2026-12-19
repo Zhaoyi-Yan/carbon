@@ -1,0 +1,183 @@
+{
+  "stages_passed": [
+    true,
+    true
+  ],
+  "wins": 32,
+  "games": 40,
+  "mean": 601.55,
+  "median": 906.67,
+  "by_seat": [
+    15,
+    17
+  ],
+  "margin_by_seat": [
+    664.7,
+    538.4
+  ],
+  "positive_maps": 17,
+  "double_wins": 13,
+  "double_losses": 1,
+  "ci95_by_map": {
+    "margin": [
+      -61.4837,
+      1117.588
+    ],
+    "win_rate": [
+      0.675,
+      0.925
+    ]
+  },
+  "cash_flows": {
+    "50": {
+      "bank": 24.6,
+      "absorb": 58.93,
+      "plant": -50.95,
+      "seize": 8.5,
+      "hires": 0,
+      "tree_collision": 0,
+      "rounding": -0.0,
+      "trees_net": 16.48,
+      "cash": 41.08
+    },
+    "100": {
+      "bank": 94.11,
+      "absorb": 156.25,
+      "plant": -49.8,
+      "seize": 1.5,
+      "hires": 7.5,
+      "tree_collision": 0,
+      "rounding": -0.0,
+      "trees_net": 107.95,
+      "cash": 209.57
+    },
+    "150": {
+      "bank": 167.04,
+      "absorb": 150.9,
+      "plant": -61.14,
+      "seize": 11.5,
+      "hires": 18.75,
+      "tree_collision": 0,
+      "rounding": -0.01,
+      "trees_net": 101.26,
+      "cash": 287.03
+    },
+    "190": {
+      "bank": 292.35,
+      "absorb": 178.72,
+      "plant": -57.52,
+      "seize": 26,
+      "hires": 27.75,
+      "tree_collision": 0,
+      "rounding": 0.0,
+      "trees_net": 147.21,
+      "cash": 467.31
+    },
+    "250": {
+      "bank": 408.94,
+      "absorb": 168.81,
+      "plant": -65.33,
+      "seize": 39.5,
+      "hires": 38.25,
+      "tree_collision": 0,
+      "rounding": 0.01,
+      "trees_net": 142.98,
+      "cash": 590.18
+    },
+    "299": {
+      "bank": 401.59,
+      "absorb": 152.66,
+      "plant": -29.95,
+      "seize": 33,
+      "hires": 44.25,
+      "tree_collision": 0,
+      "rounding": 0.0,
+      "trees_net": 155.71,
+      "cash": 601.55
+    }
+  },
+  "time_ms": [
+    {
+      "mean": 557.08,
+      "maximum": 689.63,
+      "slow": 0
+    },
+    {
+      "mean": 155.74,
+      "maximum": 383.06,
+      "slow": 0
+    }
+  ],
+  "worst": {
+    "seed": 1721496507,
+    "seat": 1,
+    "checkpoints": {
+      "50": {
+        "bank": -66.92,
+        "absorb": -304.85,
+        "plant": -14.003,
+        "seize": 80,
+        "hires": 150,
+        "tree_collision": 0,
+        "rounding": -0.016,
+        "trees_net": -238.853,
+        "cash": -155.79
+      },
+      "100": {
+        "bank": -306.385,
+        "absorb": -1624.954,
+        "plant": 568.723,
+        "seize": 100,
+        "hires": 180,
+        "tree_collision": 0,
+        "rounding": -0.005,
+        "trees_net": -956.231,
+        "cash": -1082.62
+      },
+      "150": {
+        "bank": -727.286,
+        "absorb": -4175.01,
+        "plant": 1619.254,
+        "seize": 100,
+        "hires": 180,
+        "tree_collision": 0,
+        "rounding": -0.008,
+        "trees_net": -2455.756,
+        "cash": -3003.05
+      },
+      "190": {
+        "bank": -948.518,
+        "absorb": -5886.609,
+        "plant": 2395.604,
+        "seize": 100,
+        "hires": 180,
+        "tree_collision": 0,
+        "rounding": 0.003,
+        "trees_net": -3391.005,
+        "cash": -4159.52
+      },
+      "250": {
+        "bank": -1125.219,
+        "absorb": -8144.971,
+        "plant": 3468.945,
+        "seize": 100,
+        "hires": 180,
+        "tree_collision": 0,
+        "rounding": 0.005,
+        "trees_net": -4576.026,
+        "cash": -5521.24
+      },
+      "299": {
+        "bank": -3326.867,
+        "absorb": -10215.989,
+        "plant": 4086.34,
+        "seize": 100,
+        "hires": 180,
+        "tree_collision": 0,
+        "rounding": -0.034,
+        "trees_net": -6029.649,
+        "cash": -9176.55
+      }
+    }
+  }
+}

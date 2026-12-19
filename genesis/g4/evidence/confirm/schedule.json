@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "bytes": 9969371,
+    "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d"
+  },
+  "baseline_tag": "carbon-baseline-yan-qq-orbit-v2",
+  "baseline": "9a73969d7a9abe8f7484a7c923c5decd510f5d5b3acffe30a1ac784ed64c96b5",
+  "revision": "27901046df3c987846ecb6cc15c3af14a2b59dce",
+  "seeds": [
+    549218762,
+    1022613231,
+    865906394,
+    887097771,
+    1660650271,
+    1136094053,
+    1605837116,
+    620734801,
+    489897149,
+    1638823501,
+    2100914673,
+    18895841
+  ],
+  "holdout": [
+    549218762,
+    1022613231,
+    865906394,
+    887097771,
+    1660650271,
+    1136094053,
+    1605837116,
+    620734801,
+    489897149,
+    1638823501,
+    2100914673,
+    18895841
+  ],
+  "protocol": "paired-v1",
+  "threshold": "all paired, >= 2/3 wins, > 50% on each seat, >= 75% positive map pairs, positive mean, no candidate slow turns"
+}
