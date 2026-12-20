@@ -1,0 +1,55 @@
+{
+  "platform": "darwin",
+  "strategy": "Genesis-G13.py",
+  "before": {
+    "rss_mib": 24.234375,
+    "peak_mib": 24.5625
+  },
+  "fixture": "replays/a3198163a072bf0de07df2183d23fc83-1.json.gz",
+  "load_s": 1.0872988749761134,
+  "loaded": {
+    "rss_mib": 318.078125,
+    "peak_mib": 318.078125
+  },
+  "sha256": "6c549c24a3172ce9242cea6729ba421f458e60ed3aa29a895ec4687666eb006d",
+  "warm": {
+    "rss_mib": 331.015625,
+    "peak_mib": 331.015625
+  },
+  "steps": 299,
+  "end": {
+    "rss_mib": 214.578125,
+    "peak_mib": 333.84375
+  },
+  "mean_ms": 502.0034290867877,
+  "p95_ms": 605.4648330027703,
+  "max_ms": 635.1092080003582,
+  "slow": 0,
+  "search": {
+    "turns": 299,
+    "probed": 290,
+    "refined": 299,
+    "changed": 112,
+    "nodes": 31028,
+    "depth": 2584,
+    "deadline": 27,
+    "route_roots": 107,
+    "route_plans": 207,
+    "pursuit": 79,
+    "double_gate": 36,
+    "route_chosen": 34,
+    "carried": 6,
+    "cancelled": 28,
+    "direct": 20,
+    "detour": 13,
+    "clear": 1,
+    "stress": 0,
+    "reserve": 0,
+    "release": 0,
+    "light": 0,
+    "escape": 0,
+    "attack": 34,
+    "checked": 34,
+    "vetoed": 26
+  }
+}

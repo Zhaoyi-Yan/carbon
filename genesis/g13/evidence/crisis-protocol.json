@@ -1,0 +1,93 @@
+{
+  "source": "772460a30971b201a4b94fd6bab44fc1094dad2ddc52e67a352957dae3c1d8aa",
+  "baselines": {
+    "G4": [
+      "carbon-baseline-genesis-g4",
+      "c7f76304c55af528f0f4fc9d846d19ad00cca354"
+    ],
+    "G6": [
+      "carbon-baseline-genesis-g6",
+      "e1dbc248df4a0df47fa309ace02890e00df1cfc2"
+    ]
+  },
+  "sha": [
+    "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+    "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+    "bfc3ecb690dd8114b794211471e35a09c4d481c7cb76d252cca009cd771704b8"
+  ],
+  "candidate": {
+    "sha256": "01775f5064ab7e95d727af431499b9409046b50b5774acea47ad21e1ba8a4fb2",
+    "bytes": 9989120,
+    "arm": "defense",
+    "base": "bfc3ecb690dd8114b794211471e35a09c4d481c7cb76d252cca009cd771704b8"
+  },
+  "roots": [
+    [
+      [
+        856971161,
+        0,
+        "G4"
+      ],
+      47
+    ],
+    [
+      [
+        856971161,
+        0,
+        "G4"
+      ],
+      58
+    ],
+    [
+      [
+        856971161,
+        0,
+        "G4"
+      ],
+      63
+    ],
+    [
+      [
+        856971161,
+        0,
+        "G4"
+      ],
+      66
+    ],
+    [
+      [
+        856971161,
+        0,
+        "G4"
+      ],
+      80
+    ],
+    [
+      [
+        856971161,
+        0,
+        "G4"
+      ],
+      100
+    ]
+  ],
+  "flags": {
+    "original": 0,
+    "reserve": 1,
+    "light": 2,
+    "escape": 4,
+    "defense": 7
+  },
+  "arms": [
+    "original",
+    "reserve",
+    "light",
+    "escape",
+    "defense"
+  ],
+  "horizon": 40,
+  "depth": [
+    3,
+    5
+  ]
+}
