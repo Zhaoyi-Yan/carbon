@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    1973100083,
+    1831406985,
+    1625937835,
+    2089986821,
+    350939784,
+    953461696,
+    670209118,
+    1366430265,
+    146017470,
+    160059463,
+    1095889527,
+    2040601413
+  ],
+  "layouts": [
+    "5e90b362dbef9f12f8a2284153a37d415ec30217c0ed70d1212195d78f35c4ef",
+    "5e8e60f63fb7c9599abbadb1c6f1bed65700da15076466d3dc1f62f9c93d0a34",
+    "205cd7c08e41eda5c4b3eb82e1c783321391bb12af104c7e045a7a80f6410045",
+    "440cc23acbb0054df7609b29ae19dc7cd756536fe3317ff7703155d00c5476ce",
+    "268ca96df193bf099d6ce1b13729bb51b962fecced8eee2a72bf0f47be27d406",
+    "ec49a87ab3959392248b0727f4fc471ffc7db9226d3c1a6956516b63a95db98b",
+    "d50b24c1b6efeffcfa9d40c495e8df394582df2c07c41f6c7ef70ae3c2fc1cb2",
+    "833763ffde91f09bb78d779187b596cbad6e8d975bac14226968fd354cc2f0d5",
+    "8bc4587aa8049d4102cfdc32e02423396adab4282e43d8511842f4d42eae0e6c",
+    "34fa0c785dcac861e6bd9fbaf395ca2cbcdd06b530bc9d8f153b2d1af9f8eaff",
+    "bf25989caf32424819a94a57f8a66e6be205719e5c201cbf8480cbab5c78c489",
+    "b376f710139b143f6ec9d914e93b603e26823e60059e74e0f97f38908e74af6e"
+  ],
+  "candidate": {
+    "bytes": 9971025,
+    "sha256": "7905f32843f3372068d9377de353d9c2f66e6695674964ff152bb987f555d47f",
+    "opening": true,
+    "transport": false
+  },
+  "baseline": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+  "criterion": "Mean cash margin improvement >=35 at turn 100, >=8/12 positive pairs, both seat means positive, nonnegative worker-turn delta.",
+  "steps": 100,
+  "depth": [
+    3,
+    5
+  ]
+}

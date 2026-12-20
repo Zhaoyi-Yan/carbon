@@ -1,0 +1,47 @@
+{
+  "platform": "darwin",
+  "strategy": "Genesis-G12.py",
+  "before": {
+    "rss_mib": 24.234375,
+    "peak_mib": 24.5625
+  },
+  "fixture": "replays/a3198163a072bf0de07df2183d23fc83-1.json.gz",
+  "load_s": 1.0952203750202898,
+  "loaded": {
+    "rss_mib": 316.84375,
+    "peak_mib": 316.84375
+  },
+  "sha256": "bfc3ecb690dd8114b794211471e35a09c4d481c7cb76d252cca009cd771704b8",
+  "warm": {
+    "rss_mib": 333.109375,
+    "peak_mib": 333.109375
+  },
+  "steps": 299,
+  "end": {
+    "rss_mib": 219.25,
+    "peak_mib": 334.421875
+  },
+  "mean_ms": 510.83510757545025,
+  "p95_ms": 614.6289999887813,
+  "max_ms": 619.3623339931946,
+  "slow": 0,
+  "search": {
+    "turns": 299,
+    "probed": 290,
+    "refined": 299,
+    "changed": 119,
+    "nodes": 30873,
+    "depth": 2574,
+    "deadline": 65,
+    "route_roots": 107,
+    "route_plans": 207,
+    "pursuit": 79,
+    "double_gate": 36,
+    "route_chosen": 34,
+    "carried": 8,
+    "cancelled": 26,
+    "direct": 22,
+    "detour": 11,
+    "clear": 1
+  }
+}

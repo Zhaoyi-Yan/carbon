@@ -1,0 +1,81 @@
+{
+  "candidate": {
+    "bytes": 9982476,
+    "sha256": "bfc3ecb690dd8114b794211471e35a09c4d481c7cb76d252cca009cd771704b8",
+    "opening": true,
+    "transport": true
+  },
+  "baselines": {
+    "G4": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+    "G6": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075"
+  },
+  "tags": {
+    "G4": [
+      "carbon-baseline-genesis-g4",
+      "c7f76304c55af528f0f4fc9d846d19ad00cca354"
+    ],
+    "G6": [
+      "carbon-baseline-genesis-g6",
+      "e1dbc248df4a0df47fa309ace02890e00df1cfc2"
+    ]
+  },
+  "seeds": [
+    108296858,
+    609771419,
+    572563528,
+    345107546,
+    287408754,
+    244968177,
+    1977009026,
+    1195451501,
+    740823543,
+    1698656094,
+    856971161,
+    1472543967,
+    1984677815,
+    686180128,
+    1244563892,
+    571799496,
+    401717163,
+    828849284,
+    1044794594,
+    137764361
+  ],
+  "layouts": [
+    "db85dd76f532b9651d785da3fc7f4f46c467d552a883df8b6087fc8628b97136",
+    "0662a35e7e83a061615779a5180c8cea19b71eb9fe6af52ac1f32471b324abb1",
+    "c47ac56503966f6a581c8a5c020298d4d52cb69ee32527d7a98c33af1897bd08",
+    "98df8e8192f2aea81be77844b5855dac9cf22fea097071a92e89fdc004476b0c",
+    "11b7f8aaba45a3326100b8f75c856ce45ff327b1302e7a10d10ece4dc8dd73bc",
+    "117b8b4db649249aa90242d9d5ba100d9f1dbef8d299c6d7c815595ea93d514a",
+    "227a24a0afe8b362a37b977d5147aadd0b0960e1062283c2bbe800dfdfbfba31",
+    "3492c7e209040dd07cf993435b4f0f39bd8aa15744752dfb5de3c5a56eef3ba6",
+    "8239f0de3018fdf3d91c7a81a7851fc430e16b1b9c5d143861994253774a7ab2",
+    "e59fcad5811aaa9da6b4678c80a3e619ea5c4f96f98c90028635dd15670b3cd1",
+    "41e6dc05d2b5eee4fe2033d4a4820526752eb342844aae755bf80552fa2af0ea",
+    "6d47275a0b3eecafbea9535ececd7706d867f3da61c9bc73065cd2626c9a2c5e",
+    "231a3f6f6b221847f0f2ce4a62ae637c26e9d496f550eb88feb8638cb7f33376",
+    "a1389eacc8b7be8f934fc26be6661e718be85b71bfacbc624d40ea9eae70ac02",
+    "1443ed8ca7bc3d2e9bb6a842c6659026a1b5c1f722c90832713be9ec4eaf20b4",
+    "3549750e878b836be4331ceda9b1f9cf2d8b5fb326f2719e74c995e0cad85dba",
+    "07687c02c4dca1b754a07fe9f411a2fa690c17be8e1741de16a30c0dd4e109f5",
+    "4c221d52b79acd99575867b7b2ea86f6afc7db910e62712b695179866410b796",
+    "cddb67ad938216ad18c9af5e3dd00c9438da712ec3a0048b80e26403cdc20826",
+    "b5d228048e6c7d6d68922719fca3e33406ad2fb172466ca63cdcf72ab5bf517d"
+  ],
+  "opponents": [
+    "G6",
+    "G4"
+  ],
+  "jobs": 8,
+  "randomization": 181251,
+  "criterion": "For EACH baseline: 40 completed 299-step games, >=27 wins, >10 wins per seat, >=15 positive pairs, positive mean margin, no G12 steps above 1s.",
+  "tests": {
+    "protocol.json": "31e751b2eb034188f58540858e73d49aa1b32208a506ce3d4777d73ebaa3aafe",
+    "forks.jsonl.gz": "26a6cf56246d74db9279f9565f50dcb331d65bb472609a9e5668b9f30af4db7d",
+    "forks.json": "3a17c797dbfb6e88db17630321cd3d64670833ff2b453289bfcfe674951fdb39",
+    "open-schedule.json": "3e10ae666402a77d04c2b07b71b07ae1232e8b1ceed6e04d5b7f12a8b4cad458",
+    "opening.jsonl.gz": "165b34b8b072dcde5dbf0dd9f33e4074aceb34fe103302fe40beeaaa93f477ee",
+    "opening.json": "a56be215e7fa8ae44f55d2c907139c9312e1907b06a716324573e7eb5ba29e2d"
+  }
+}
