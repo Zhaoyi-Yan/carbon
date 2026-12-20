@@ -1,0 +1,1069 @@
+{
+  "source": "13f94dd8f755114ff0702dad5ed9b4851c65d5eff2f3c1a0579fac5d4901e86b",
+  "match": "b0e32145e1bdb7c66208c04425b260ba",
+  "seed": 179829875,
+  "seat": 1,
+  "worker": "player-1-worker-27",
+  "verified_steps": 299,
+  "baseline": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+  "branches": [
+    {
+      "status": "home",
+      "amount": 112.065,
+      "arrive": 255,
+      "history": [
+        [
+          251,
+          "RIGHT",
+          150,
+          151,
+          138.352
+        ],
+        [
+          252,
+          "RIGHT",
+          151,
+          152,
+          138.352
+        ],
+        [
+          253,
+          "RIGHT",
+          152,
+          153,
+          124.517
+        ],
+        [
+          254,
+          "RIGHT",
+          153,
+          154,
+          112.065
+        ]
+      ],
+      "margin_change": 85.78,
+      "start": 251,
+      "observed": "WAIT",
+      "distance": 4,
+      "cargo": 138.35,
+      "root": {
+        "closer_mass": 0.00068,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.001,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          252,
+          "RIGHT",
+          150,
+          151,
+          154.384
+        ],
+        [
+          253,
+          "RIGHT",
+          151,
+          152,
+          154.384
+        ]
+      ],
+      "start": 252,
+      "observed": "WAIT",
+      "distance": 4,
+      "cargo": 154.38,
+      "root": {
+        "closer_mass": 0.01044,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.01113,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          253,
+          "RIGHT",
+          150,
+          151,
+          165.606
+        ],
+        [
+          254,
+          "RIGHT",
+          151,
+          152,
+          165.606
+        ]
+      ],
+      "start": 253,
+      "observed": "WAIT",
+      "distance": 4,
+      "cargo": 165.61,
+      "root": {
+        "closer_mass": 0.0629,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 11,
+          "LEFT": 3
+        }
+      },
+      "blend": {
+        "closer_mass": 0.06994,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 11,
+          "LEFT": 3
+        }
+      }
+    },
+    {
+      "status": "home",
+      "amount": 140.504,
+      "arrive": 258,
+      "history": [
+        [
+          254,
+          "RIGHT",
+          150,
+          151,
+          173.461
+        ],
+        [
+          255,
+          "RIGHT",
+          151,
+          152,
+          173.461
+        ],
+        [
+          256,
+          "RIGHT",
+          152,
+          153,
+          156.115
+        ],
+        [
+          257,
+          "RIGHT",
+          153,
+          154,
+          140.504
+        ]
+      ],
+      "margin_change": 107.53,
+      "start": 254,
+      "observed": "LEFT",
+      "distance": 4,
+      "cargo": 173.46,
+      "root": {
+        "closer_mass": 0.34648,
+        "plans": 14,
+        "closer_plans": 6,
+        "commands": {
+          "LEFT": 8,
+          "RIGHT": 6
+        }
+      },
+      "blend": {
+        "closer_mass": 0.36239,
+        "plans": 14,
+        "closer_plans": 6,
+        "commands": {
+          "LEFT": 8,
+          "RIGHT": 6
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          255,
+          "RIGHT",
+          164,
+          150,
+          173.461
+        ],
+        [
+          256,
+          "RIGHT",
+          150,
+          151,
+          173.461
+        ],
+        [
+          257,
+          "RIGHT",
+          151,
+          152,
+          173.461
+        ],
+        [
+          258,
+          "RIGHT",
+          152,
+          153,
+          173.461
+        ]
+      ],
+      "start": 255,
+      "observed": "WAIT",
+      "distance": 5,
+      "cargo": 173.46,
+      "root": {
+        "closer_mass": 0.00157,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.00186,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "home",
+      "amount": 190.201,
+      "arrive": 261,
+      "history": [
+        [
+          256,
+          "RIGHT",
+          164,
+          150,
+          190.201
+        ],
+        [
+          257,
+          "RIGHT",
+          150,
+          151,
+          190.201
+        ],
+        [
+          258,
+          "RIGHT",
+          151,
+          152,
+          190.201
+        ],
+        [
+          259,
+          "RIGHT",
+          152,
+          153,
+          190.201
+        ],
+        [
+          260,
+          "RIGHT",
+          153,
+          154,
+          190.201
+        ]
+      ],
+      "margin_change": 190.2,
+      "start": 256,
+      "observed": "WAIT",
+      "distance": 5,
+      "cargo": 190.2,
+      "root": {
+        "closer_mass": 0.02313,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 13,
+          "DOWN": 1
+        }
+      },
+      "blend": {
+        "closer_mass": 0.03058,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 13,
+          "DOWN": 1
+        }
+      }
+    },
+    {
+      "status": "home",
+      "amount": 201.919,
+      "arrive": 262,
+      "history": [
+        [
+          257,
+          "RIGHT",
+          164,
+          150,
+          201.919
+        ],
+        [
+          258,
+          "RIGHT",
+          150,
+          151,
+          201.919
+        ],
+        [
+          259,
+          "RIGHT",
+          151,
+          152,
+          201.919
+        ],
+        [
+          260,
+          "RIGHT",
+          152,
+          153,
+          201.919
+        ],
+        [
+          261,
+          "RIGHT",
+          153,
+          154,
+          201.919
+        ]
+      ],
+      "margin_change": 201.92,
+      "start": 257,
+      "observed": "DOWN",
+      "distance": 5,
+      "cargo": 201.92,
+      "root": {
+        "closer_mass": 0.05001,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "DOWN": 8,
+          "WAIT": 6
+        }
+      },
+      "blend": {
+        "closer_mass": 0.07391,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "DOWN": 9,
+          "WAIT": 5
+        }
+      }
+    },
+    {
+      "status": "home",
+      "amount": 201.919,
+      "arrive": 264,
+      "history": [
+        [
+          258,
+          "UP",
+          179,
+          164,
+          201.919
+        ],
+        [
+          259,
+          "RIGHT",
+          164,
+          150,
+          201.919
+        ],
+        [
+          260,
+          "RIGHT",
+          150,
+          151,
+          201.919
+        ],
+        [
+          261,
+          "RIGHT",
+          151,
+          152,
+          201.919
+        ],
+        [
+          262,
+          "RIGHT",
+          152,
+          153,
+          201.919
+        ],
+        [
+          263,
+          "RIGHT",
+          153,
+          154,
+          201.919
+        ]
+      ],
+      "margin_change": 201.92,
+      "start": 258,
+      "observed": "DOWN",
+      "distance": 6,
+      "cargo": 201.92,
+      "root": {
+        "closer_mass": 0.0266,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "DOWN": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.02355,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "DOWN": 14
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          259,
+          "UP",
+          194,
+          179,
+          201.919
+        ],
+        [
+          260,
+          "RIGHT",
+          179,
+          165,
+          201.919
+        ],
+        [
+          261,
+          "RIGHT",
+          165,
+          166,
+          201.919
+        ],
+        [
+          262,
+          "UP",
+          166,
+          151,
+          201.919
+        ],
+        [
+          263,
+          "RIGHT",
+          151,
+          152,
+          201.919
+        ],
+        [
+          264,
+          "RIGHT",
+          152,
+          153,
+          201.919
+        ]
+      ],
+      "start": 259,
+      "observed": "WAIT",
+      "distance": 7,
+      "cargo": 201.92,
+      "root": {
+        "closer_mass": 0.00288,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.00307,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          260,
+          "UP",
+          194,
+          179,
+          220.911
+        ],
+        [
+          261,
+          "RIGHT",
+          179,
+          165,
+          220.911
+        ],
+        [
+          262,
+          "UP",
+          165,
+          150,
+          220.911
+        ],
+        [
+          263,
+          "RIGHT",
+          150,
+          151,
+          220.911
+        ]
+      ],
+      "start": 260,
+      "observed": "DOWN",
+      "distance": 7,
+      "cargo": 220.91,
+      "root": {
+        "closer_mass": 0.00985,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "DOWN": 9,
+          "WAIT": 5
+        }
+      },
+      "blend": {
+        "closer_mass": 0.01248,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "DOWN": 10,
+          "WAIT": 4
+        }
+      }
+    },
+    {
+      "status": "home",
+      "amount": 220.911,
+      "arrive": 269,
+      "history": [
+        [
+          261,
+          "UP",
+          209,
+          194,
+          220.911
+        ],
+        [
+          262,
+          "RIGHT",
+          194,
+          180,
+          220.911
+        ],
+        [
+          263,
+          "UP",
+          180,
+          165,
+          220.911
+        ],
+        [
+          264,
+          "UP",
+          165,
+          150,
+          220.911
+        ],
+        [
+          265,
+          "RIGHT",
+          150,
+          151,
+          220.911
+        ],
+        [
+          266,
+          "RIGHT",
+          151,
+          152,
+          220.911
+        ],
+        [
+          267,
+          "RIGHT",
+          152,
+          153,
+          220.911
+        ],
+        [
+          268,
+          "RIGHT",
+          153,
+          154,
+          220.911
+        ]
+      ],
+      "margin_change": 220.91,
+      "start": 261,
+      "observed": "WAIT",
+      "distance": 8,
+      "cargo": 220.91,
+      "root": {
+        "closer_mass": 0.00114,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.00121,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "home",
+      "amount": 250.911,
+      "arrive": 270,
+      "history": [
+        [
+          262,
+          "RIGHT",
+          209,
+          195,
+          250.911
+        ],
+        [
+          263,
+          "RIGHT",
+          195,
+          196,
+          250.911
+        ],
+        [
+          264,
+          "RIGHT",
+          196,
+          197,
+          250.911
+        ],
+        [
+          265,
+          "RIGHT",
+          197,
+          198,
+          250.911
+        ],
+        [
+          266,
+          "UP",
+          198,
+          183,
+          250.911
+        ],
+        [
+          267,
+          "UP",
+          183,
+          168,
+          250.911
+        ],
+        [
+          268,
+          "UP",
+          168,
+          153,
+          250.911
+        ],
+        [
+          269,
+          "RIGHT",
+          153,
+          154,
+          250.911
+        ]
+      ],
+      "margin_change": 250.91,
+      "start": 262,
+      "observed": "WAIT",
+      "distance": 8,
+      "cargo": 250.91,
+      "root": {
+        "closer_mass": 0.00219,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.00324,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          263,
+          "RIGHT",
+          209,
+          195,
+          271.911
+        ],
+        [
+          264,
+          "RIGHT",
+          195,
+          196,
+          271.911
+        ]
+      ],
+      "start": 263,
+      "observed": "RIGHT",
+      "distance": 8,
+      "cargo": 271.91,
+      "root": {
+        "closer_mass": 0.73457,
+        "plans": 14,
+        "closer_plans": 8,
+        "commands": {
+          "RIGHT": 8,
+          "LEFT": 6
+        }
+      },
+      "blend": {
+        "closer_mass": 0.72093,
+        "plans": 14,
+        "closer_plans": 8,
+        "commands": {
+          "RIGHT": 8,
+          "LEFT": 6
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          264,
+          "RIGHT",
+          195,
+          196,
+          271.911
+        ]
+      ],
+      "start": 264,
+      "observed": "LEFT",
+      "distance": 7,
+      "cargo": 271.91,
+      "root": {
+        "closer_mass": 0.84252,
+        "plans": 14,
+        "closer_plans": 12,
+        "commands": {
+          "RIGHT": 12,
+          "LEFT": 2
+        }
+      },
+      "blend": {
+        "closer_mass": 0.81386,
+        "plans": 14,
+        "closer_plans": 12,
+        "commands": {
+          "RIGHT": 12,
+          "LEFT": 2
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          265,
+          "UP",
+          209,
+          194,
+          271.911
+        ],
+        [
+          266,
+          "UP",
+          194,
+          179,
+          271.911
+        ],
+        [
+          267,
+          "UP",
+          179,
+          164,
+          271.911
+        ]
+      ],
+      "start": 265,
+      "observed": "UP",
+      "distance": 8,
+      "cargo": 271.91,
+      "root": {
+        "closer_mass": 0.87652,
+        "plans": 14,
+        "closer_plans": 8,
+        "commands": {
+          "UP": 8,
+          "LEFT": 6
+        }
+      },
+      "blend": {
+        "closer_mass": 0.85381,
+        "plans": 14,
+        "closer_plans": 8,
+        "commands": {
+          "UP": 8,
+          "LEFT": 6
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          266,
+          "UP",
+          194,
+          179,
+          271.911
+        ],
+        [
+          267,
+          "UP",
+          179,
+          164,
+          271.911
+        ]
+      ],
+      "start": 266,
+      "observed": "WAIT",
+      "distance": 7,
+      "cargo": 271.91,
+      "root": {
+        "closer_mass": 0.01125,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.02005,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      }
+    },
+    {
+      "status": "orders_diverged",
+      "history": [
+        [
+          267,
+          "UP",
+          194,
+          179,
+          287.785
+        ],
+        [
+          268,
+          "UP",
+          179,
+          164,
+          287.785
+        ],
+        [
+          269,
+          "RIGHT",
+          164,
+          150,
+          287.785
+        ],
+        [
+          270,
+          "RIGHT",
+          150,
+          151,
+          287.785
+        ],
+        [
+          271,
+          "RIGHT",
+          151,
+          152,
+          287.785
+        ]
+      ],
+      "start": 267,
+      "observed": "LEFT",
+      "distance": 7,
+      "cargo": 287.79,
+      "root": {
+        "closer_mass": 0.01243,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 10,
+          "LEFT": 4
+        }
+      },
+      "blend": {
+        "closer_mass": 0.01773,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 9,
+          "LEFT": 5
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          268,
+          "UP",
+          193,
+          178,
+          287.785
+        ]
+      ],
+      "start": 268,
+      "observed": "LEFT",
+      "distance": 8,
+      "cargo": 287.79,
+      "root": {
+        "closer_mass": 0.00286,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "LEFT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.00346,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "LEFT": 14
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [
+        [
+          269,
+          "LEFT",
+          192,
+          191,
+          287.785
+        ]
+      ],
+      "start": 269,
+      "observed": "WAIT",
+      "distance": 9,
+      "cargo": 287.79,
+      "root": {
+        "closer_mass": 0.0161,
+        "plans": 14,
+        "closer_plans": 0,
+        "commands": {
+          "WAIT": 14
+        }
+      },
+      "blend": {
+        "closer_mass": 0.02604,
+        "plans": 14,
+        "closer_plans": 1,
+        "commands": {
+          "WAIT": 13,
+          "LEFT": 1
+        }
+      }
+    },
+    {
+      "status": "no_safe_progress",
+      "history": [],
+      "start": 270,
+      "observed": "WAIT",
+      "distance": 9,
+      "cargo": 308.48,
+      "root": {
+        "closer_mass": 0.52596,
+        "plans": 14,
+        "closer_plans": 8,
+        "commands": {
+          "WAIT": 6,
+          "UP": 3,
+          "DOWN": 2,
+          "LEFT": 2,
+          "RIGHT": 1
+        }
+      },
+      "blend": {
+        "closer_mass": 0.48074,
+        "plans": 14,
+        "closer_plans": 8,
+        "commands": {
+          "WAIT": 6,
+          "UP": 3,
+          "DOWN": 2,
+          "LEFT": 2,
+          "RIGHT": 1
+        }
+      }
+    }
+  ]
+}

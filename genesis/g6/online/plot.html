@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G6 × 豆神 v2.5 pro · 第 271 步的拦截</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f3;color:#182b35;font:15px/1.6 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:auto;padding:30px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:clamp(22px,3vw,32px);letter-spacing:-.6px}h2{font-size:17px;margin-bottom:10px}.hint,footer{color:#526876;font-size:13px}.tag{font-weight:700;font-size:13px;letter-spacing:1.8px;color:#37616a}
+section{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:18px;margin:20px 0}
+article{background:white;border:1px solid #dce4e2;border-radius:16px;padding:20px;min-width:0}
+.a{color:#006fab}.b{color:#b84226}.c{color:#78628f}strong{font-weight:700}button{font:inherit;background:#f3f6f6;color:#324651;border:1px solid #dbe3e4;border-radius:7px;padding:5px 6px;cursor:pointer}
+button:hover,button.on{color:white;background:#194961}.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:13px 0;font-size:13px}
+svg{width:100%;display:block}#line{cursor:crosshair}#time{accent-color:#076da4;display:block;width:100%;margin:12px 0}.strip{display:flex;align-items:center;justify-content:space-between}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}th,td{padding:7px;text-align:right;border-bottom:1px solid #e6eeee}th:first-child,td:first-child{text-align:left}
+#why{background:#eef5f7;padding:12px 14px;border-radius:8px;min-height:72px;margin-top:14px}
+#hover{min-height:26px;font-size:14px;color:#385261}#board{max-width:420px;margin:auto}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px}
+footer{margin-top:12px} @media(max-width:850px){section{grid-template-columns:1fr}main{padding:14px}article{padding:13px}td,th{padding:5px}}
+</style><main>
+<header><div><div class="tag">CARBON　/　2026.12.20　·　入场定位</div><h1>第 271 步，308 碳易手</h1></div>
+<div><strong class="a">G6　4,751.15</strong>　对　<strong class="b">豆神 v2.5 pro　5,521.74</strong><div class="hint">G6 在 1 号位　·　地图种子 179829875</div></div></header>
+<section><article>
+<h2>领先多少取决于怎么数</h2>
+<div class="legend"><strong class="a">━ 现金差</strong><strong class="c">┄ 现金与在途碳合计差</strong><span>正值为 G6 领先</span></div>
+<svg id="line" viewBox="0 0 640 264" aria-label="两条分差曲线"></svg>
+<div class="hint">在途碳体现接下来的入库潜力。合计差不计运输风险或树木未来收入，终局只算现金。</div>
+<div id="steps" class="steps"></div>
+<div class="strip"><button id="prev" aria-label="上一步">←</button><strong id="clock"></strong><button id="next" aria-label="下一步">→</button></div>
+<input type="range" min="0" max="299" value="270" aria-label="回放步数" id="time">
+<table><thead><tr><th>本步结束</th><th class="a">G6</th><th class="b">豆神</th><th>差额</th></tr></thead><tbody id="numbers"></tbody></table>
+<div id="why"></div>
+</article><article>
+<h2>棋盘与运输路线</h2>
+<div class="legend"><strong class="a">● G6</strong><strong class="b">● 豆神</strong><span>方框 基地　◇ 树　▲ 种树员</span></div>
+<svg id="board" viewBox="0 0 450 450" aria-label="当步棋盘"></svg>
+<div id="hover"></div>
+<div class="hint">圆内数字为载碳量，四舍五入。黑圈标出 G6 的 27 号与豆神的 50 号。棋盘上下、左右相连。点击工人查看详情。</div>
+</article></section>
+<article><h2>验证提前回库的机会</h2>
+<p>第 257 步，27 号带 201.92 碳，距离自家基地 5 格。原局向下走。固定其他人的实战命令，改成连续向右五步，可以在第 262 步入库。若下一步起让双方都用 G6 重新决策，原走法也能送回，说明对方是否持续追击会改变决策价值。</p>
+</article>
+<footer>数据取自公开回放 b0e32145e1bdb7c66208c04425b260ba 第 1 局，双方按回放顺序核验。拖动滑块、点击折线或使用方向键浏览。所有数据均内嵌，可离线查看。</footer>
+</main>
+<script>
+const M=__MATCH__, $=k=>document.getElementById(k), colors=['#0073ac','#c64828'];
+const pts={100:'G6 现金领先约 233，豆神手上的在途碳比我们多约 123。',190:'G6 现金领先 312，豆神在途碳接近 889。',204:'现金差达到全局最高的 +1,016.18，合计差只有约 +202。',225:'G6 现金多 860.42，但豆神有 985.2 在途碳，G6 约 172.9，合计只多约 48。',250:'从第 225 步至今，豆神入库 1,221.49，G6 只入库 238.35。',257:'27 号在地图右边界。向右跨边界就能走上通往自家基地的五步路线。',262:'27 号已经携带 250.91 碳，距离基地 8 格。原局下一步继续采集。',269:'27 号所在格暂时安全。原局留在原地多采约 20 碳，随后被围。',270:'27 号携带 308.48 碳，距离基地 9 格。五个可选位置都能被对方较轻的采集员一步触及。',271:'豆神 50 号向上移动，碰到原地停留的 27 号，获得 308.48 碳。此时尚未计入豆神现金。',275:'50 号已经把 308.48 碳送进豆神基地。豆神本步还有另一笔约 130 碳入库。',295:'G6 的 58 号携带 159.72 碳，被豆神 49 号截住。',298:'豆神的 42 号和 69 号同时进入 64 号基地，78.84 与 188.33 两笔载碳都入库。69 号被移除。',299:'终局现金差 −770.59。第 225 步后 G6 的入库比对手少约 1,431，树净收益少约 230，招募支出少 30。'};
+const X=t=>56+t*570/299,Y=v=>125-v*.097,F=x=>Number(x).toFixed(2),S=x=>(x>0?'+':'')+F(x);
+let axes='';
+for(let a=-1000;a<=1000;a+=500) axes+='<path stroke="'+(a?'#e5ebeb':'#899fa8')+'" d="M56 '+Y(a)+' H626"/><text fill="#526876" font-size="13" x="48" text-anchor="end" y="'+(Y(a)+4)+'">'+a+'</text>';
+for(let a of [0,50,100,150,200,250,299])axes+='<text x="'+X(a)+'" y="250" font-size="13" text-anchor="middle" fill="#526876">'+a+'</text>';
+for(let i of [1,0])axes+='<polyline stroke="'+(i?'#806394':colors[0])+'" stroke-width="2.4" '+(i?'stroke-dasharray="5,3"':'')+' fill="none" points="'+M.map(([a,b],t)=>X(t)+','+Y(a.c-b.c+i*(a.b-b.b))).join(' ')+'"/>';
+$('steps').innerHTML=Object.keys(pts).map(t=>'<button data-t="'+t+'">'+t+'</button>').join('');
+const col=q=>15+30*(q%15),row=q=>15+30*Math.floor(q/15);
+function render(t){
+t=Math.min(299,Math.max(0,Number(t)));$('time').value=t;
+let z=M[t],m=z[0].c-z[1].c;
+$('clock').textContent='第 '+t+' / 299 步　现金差 '+S(m);
+$('line').innerHTML=axes+'<path stroke="#244457" stroke-dasharray="3,2" d="M'+X(t)+' 12 V230"/><circle cx="'+X(t)+'" cy="'+Y(m)+'" r="5" fill="#0073ac"/>';
+$('numbers').innerHTML=[['现金','c'],['在途碳','b'],['本步入库','bank'],['本步树净收益','net']].map(([name,k])=>'<tr><td>'+name+'</td><td>'+F(z[0][k])+'</td><td>'+F(z[1][k])+'</td><td>'+S(z[0][k]-z[1][k])+'</td></tr>').join('');
+let graphic='<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#f7f9f9" stroke="#dde6e5"/></pattern></defs><rect width="450" height="450" fill="url(#grid)"/>';
+z.forEach((p,s)=>{for(let q of p.h) graphic+='<rect x="'+(col(q)-13)+'" y="'+(row(q)-13)+'" width="26" height="26" fill="none" rx="3" stroke-width="3" stroke="'+colors[s]+'"/>';
+for(let q of p.t)graphic+='<path transform="translate('+col(q)+' '+row(q)+')" d="M0 -11L10 0L0 11L-10 0Z" stroke="'+colors[s]+'" stroke-width="2" fill="'+colors[s]+'" fill-opacity=".16"/>'});
+let highlight=[];
+z.forEach((p,s)=>p.w.forEach(([id,q,b,k])=>{let mark=id===(s?50:27),label=(s?'豆神':'G6')+' #'+id+' · '+(k?'种树员':b.toFixed(2)+' 碳');if(mark)highlight.push(label);
+graphic+='<g transform="translate('+col(q)+' '+row(q)+')" style="cursor:pointer" data-label="'+label+'"><title>'+label+'</title>'+(mark?'<circle r="14" fill="none" stroke="#152a35" stroke-width="2"/>':'')+
+(k?'<path d="M0 -10 L10 9 L-10 9Z" fill="'+colors[s]+'"/>':'<circle r="11.4" fill="'+colors[s]+'"/><text fill="white" font-size="10" font-weight="bold" text-anchor="middle" y="3.6">'+Math.round(b)+'</text>')+'</g>'}));
+$('board').innerHTML=graphic;$('hover').textContent=highlight.join('　');
+$('why').textContent=pts[t]||'当前现金与在途碳合计差 '+S(m+z[0].b-z[1].b)+'。可点击上方关键步数查看事件。';
+document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',Number(b.dataset.t)===t));
+}
+$('board').onclick=e=>{let g=e.target.closest('[data-label]');if(g)$('hover').textContent=g.dataset.label};
+$('steps').onclick=e=>{if(e.target.dataset.t)render(e.target.dataset.t)};
+$('time').oninput=e=>render(e.target.value);$('prev').onclick=()=>render(+$('time').value-1);$('next').onclick=()=>render(+$('time').value+1);
+$('line').onclick=e=>{let rect=$('line').getBoundingClientRect();render(Math.round(((e.clientX-rect.left)/rect.width*640-56)*299/570))};
+document.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();render(+$('time').value+(e.key==='ArrowLeft'?-1:1))}};
+render(270);
+</script></html>
