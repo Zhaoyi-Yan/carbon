@@ -1,0 +1,47 @@
+{
+  "platform": "darwin",
+  "strategy": "Genesis-G9.py",
+  "before": {
+    "rss_mib": 24.3125,
+    "peak_mib": 24.640625
+  },
+  "fixture": "replays/a3198163a072bf0de07df2183d23fc83-1.json.gz",
+  "load_s": 1.495674500009045,
+  "loaded": {
+    "rss_mib": 317.640625,
+    "peak_mib": 317.640625
+  },
+  "sha256": "b0486c472e732c114bff490266f41c35d1c5b4e2f74580a7a5e6d38cbaaf6136",
+  "warm": {
+    "rss_mib": 332.09375,
+    "peak_mib": 332.09375
+  },
+  "steps": 299,
+  "end": {
+    "rss_mib": 277.671875,
+    "peak_mib": 332.765625
+  },
+  "mean_ms": 512.9188626180567,
+  "p95_ms": 614.2872920027003,
+  "max_ms": 619.7462910204194,
+  "slow": 0,
+  "search": {
+    "turns": 299,
+    "probed": 290,
+    "refined": 299,
+    "changed": 116,
+    "nodes": 29869,
+    "depth": 2556,
+    "deadline": 76,
+    "proposals": 1212,
+    "returns": 408,
+    "mining": 188,
+    "exits": 154,
+    "paths": 270,
+    "ambushes": 192,
+    "pressure": 52,
+    "escort": 27,
+    "shared": 56,
+    "settled": 1
+  }
+}

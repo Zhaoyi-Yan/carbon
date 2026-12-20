@@ -1,0 +1,107 @@
+{
+  "tag": "carbon-baseline-genesis-g6",
+  "revision": "e1dbc248df4a0df47fa309ace02890e00df1cfc2",
+  "baseline": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+  "seeds": [
+    1022755086,
+    685859772,
+    1731004420,
+    1129035145,
+    1928944519,
+    378039610,
+    606367992,
+    169097145,
+    286023183,
+    534559564,
+    620186688,
+    1862467727,
+    1738041972,
+    408622900,
+    1442078284,
+    691018026,
+    2023805423,
+    1492543571,
+    708542310,
+    1227533971
+  ],
+  "layouts": [
+    "8b6c35160a9a45cbf65cc03ac6318965868877a4edc8fc1d5ee1f653b07ce4f5",
+    "ac11538f0420295d269eff78cf03f441af592c85b68678e640144971b245ac94",
+    "1da7dd47fa9503c33625ce723980451deb45aaaa169f02aa81674a7dd2ab1a0d",
+    "4352460af5d5bdf9765d53634813a7c20c09cfc734e15a8aa28b3be8b76bfdf3",
+    "503cdaa40fecc91e877508d15f4bab4d3229dcfb42a0579fb2454936643ac9fe",
+    "4f49852b7bb17f4b6b2b3b379b08565f9ae7143efc8b9cb9781863270a93b031",
+    "46b935f23dd04675c3cfdfba8e42531e30f9a135bbf642e2b5b155ca47871eb0",
+    "592cb53a04a8c1ec49833f52c3db308b6c514b1302092e9b44b8ebe18d8a4947",
+    "23c2739d2a23163ce30dd1164bd9d33bf8acc713e9448ae36bbde44ced56a2cb",
+    "ae68523252f5c78c478bcc6700febcac637f5dfbf3fc570e2adf7f92017919a1",
+    "3fbb66f2c3b9d6232f4bc858cf38400b770192a53acd135442255f24bfbb9c53",
+    "919226ee77e14ce9de9ff335c7ea1e88b3c89c7c91c9ec155094885595ece847",
+    "5b43ba5ee95db11089fccceaf8a6d864127c539e4726d9d4e386a0c38bb86d73",
+    "884651b838e191c688f4d7fff28ed8a8845f05ef2a72575cf3f9cf08a082a784",
+    "dcddfac6ec71d374e9db974fa14d428b887723a1458e310e761d110d21c700a7",
+    "0c971c281ade0bfc6882af5c684be5287420224812642d7a73a758b68458f934",
+    "5d8cd420f7b25c6e10c0f50dd52086ba7c361b0818a8107fc9012b3c51056241",
+    "5b2ac59b74fdfcca19fd9e81cc5a2d2dc4a5f0f7cfed236fb990b5d430d9598f",
+    "10fefb540e6efc793dcfdfa64a42c1ea7fe1bca3b80b325b5067d7478784a55c",
+    "4583680f26619313d24123172b751b1dda29b0fd282d872aa211b39e56c43f3b"
+  ],
+  "criterion": "full pairs only, >=27/40 wins, >10/20 each seat, >=15/20 positive pairs, positive mean, no G9 slow steps",
+  "candidate": {
+    "bytes": 9983189,
+    "sha256": "b0486c472e732c114bff490266f41c35d1c5b4e2f74580a7a5e6d38cbaaf6136"
+  },
+  "jobs": 8,
+  "variants": {
+    "candidates": {
+      "bytes": 9983192,
+      "sha256": "094b99d70216c8a1adeb3bdab0d571e72473990784b19fcbf07febdf2a9e9680"
+    },
+    "transport": {
+      "bytes": 9983192,
+      "sha256": "fa1642dc60f94fa99ca490ad0c6d9664222d14a4dc21747213168c24230b15ea"
+    },
+    "docking": {
+      "bytes": 9983192,
+      "sha256": "5c7a2e543a4df41317f07ace611527460df21fd5fef0a31d6fcab27c18faa6f6"
+    },
+    "value": {
+      "bytes": 9983192,
+      "sha256": "0d6881d49bbc8c131155f43bbb84010751cc5a30ca8b2a6dabc691494875919c"
+    },
+    "combined": {
+      "bytes": 9983189,
+      "sha256": "b0486c472e732c114bff490266f41c35d1c5b4e2f74580a7a5e6d38cbaaf6136"
+    }
+  },
+  "parent": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+  "root_comparison": [
+    "G6",
+    "candidates",
+    "transport",
+    "docking",
+    "value",
+    "combined"
+  ],
+  "root_intervals": [
+    [
+      60,
+      140
+    ],
+    [
+      140,
+      220
+    ],
+    [
+      220,
+      280
+    ]
+  ],
+  "terminal": [
+    289,
+    297,
+    298
+  ],
+  "fork_source": "6bcdd84dc3c884f7633a56341471e967d16a61ab7e6880e26a788e5377baf4b6",
+  "continuation": 20
+}
