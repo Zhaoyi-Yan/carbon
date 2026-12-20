@@ -1,0 +1,96 @@
+{
+  "tag": "carbon-baseline-genesis-g6",
+  "revision": "e1dbc248df4a0df47fa309ace02890e00df1cfc2",
+  "baseline": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+  "seeds": [
+    1852129595,
+    1788110270,
+    1426835566,
+    135691816,
+    565153894,
+    2019422656,
+    591915137,
+    1162376308,
+    757257034,
+    1436016901,
+    594585431,
+    1847421055,
+    1526344838,
+    2066894381,
+    849401530,
+    751770520,
+    1068638288,
+    1319229621,
+    1440185644,
+    1420382326
+  ],
+  "layouts": [
+    "7804d2431c5fcb3d45db289367cebfa7ec78c0590100d97d15bfd9ab13f48283",
+    "b0e1d6f122ad5ca26e10c0768b5c4190c26c65c6f105ec5ba5650afdcdc81741",
+    "2836b35cc88328cdf9c7be4b994e35b2560c25279357bb70d846676d47ac972c",
+    "c42175887456ec409d0c95174bed204f8ca94f42c388d48142c7474aaf3b2c61",
+    "208ba4cd0c8779299fc6365808f02f2f20cfb886491e8dc26beca010423758ba",
+    "899bf3dae1158e586459db1084488219b6531b78232d20d1096612981e441fd4",
+    "a2fef4eb6d27410ec485cdffc214918f0d61e8c9e3ad26afa5a3d46e60acec01",
+    "6b42e34a275285acf3c7514274cf53cc958c91bf2236ee311a6ee13cb9369be2",
+    "97d1e6980a297c5377247a4e40e89d7a25d3cfe89bca8a8f52a1e2f59eea65c8",
+    "197f00c2a18509523bc3921511f673bc1d2cf90d59765a8fc59470ad4aea4f12",
+    "b40b085d40f5d1cff616bb23291548dfc282965e45ec59c7d73a06df50ecef1f",
+    "2e92ec5dc70613854f247bb2d935ebd7cd407e795f6664818a558f251924354b",
+    "0d085a89e4c02f93d0fae1f1eaadd2f5be0dec729f0b01669066386b1d0e8767",
+    "804825157bcc780763effd1badcdd909c1fa037636968458b470e2acda364e5f",
+    "b3c40a5274e8e1f5783a907ee7bf338b1019a03a87ea031ff453122a70ee4c0d",
+    "520824402e3d256f4916d47d4e26c929da0e6fa9ea3e36a64a67571b49b07cbc",
+    "78d7b5fca6b156e8bd137302b071c68a0dfc263a1840973d43f7acfa490091ec",
+    "cb6cc0676128ba1601240cf11bc326b4c1d43262892de716c94383d48ed7ef03",
+    "761d06fe60901d71eae63da68535a5bdbe1f61779a051b210a3927412a6a9212",
+    "5a6ce538cc0359ecd5802348c6e925fd697216dc0827047b40dc94bafb27ff63"
+  ],
+  "criterion": "full pairs only, >=27/40 wins, >10/20 each seat, >=15/20 positive pairs, positive mean, no G8 slow steps",
+  "candidate": {
+    "bytes": 9996471,
+    "sha256": "0743a5d3ef8a4f2a5b3dcbabeaed652d34f172a257dd673f168835624f8040fb"
+  },
+  "jobs": 8,
+  "variants": {
+    "risk": {
+      "sha256": "40d7f7cc943927f095e1f180d160c10cc93d309f11ac22f481675dc23d4fe3a0",
+      "bytes": 9996472
+    },
+    "routes": {
+      "sha256": "9422c81537e73029a859a60a982a53930f8fd9a22f0040db1046f111e1e5fe39",
+      "bytes": 9996472
+    },
+    "both": {
+      "sha256": "0743a5d3ef8a4f2a5b3dcbabeaed652d34f172a257dd673f168835624f8040fb",
+      "bytes": 9996471
+    }
+  },
+  "parent": "725094d4b6ed4079ce7c95d516ae263045f99ebef6604d5f556ad7eacc665b7b",
+  "root_comparison": [
+    "parent",
+    "risk",
+    "routes",
+    "both"
+  ],
+  "root_intervals": [
+    [
+      30,
+      95
+    ],
+    [
+      95,
+      155
+    ],
+    [
+      155,
+      215
+    ],
+    [
+      215,
+      280
+    ]
+  ],
+  "fork_source": "e87d4b4fdffeecd88c5a4688a806b901638687dc84d12e204e30b4bf1063b684",
+  "continuation": 20
+}

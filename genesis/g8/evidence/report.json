@@ -1,0 +1,1094 @@
+{
+  "checks": {
+    "positions": 160,
+    "unique_branches": 162,
+    "layouts": 20,
+    "seats": [
+      80,
+      80
+    ]
+  },
+  "roots": {
+    "parent": {
+      "counts": {
+        "stress": 0,
+        "cutoff": 0,
+        "tail": 0,
+        "risk_cells": 0,
+        "escape": 0,
+        "nodes": 16600,
+        "depth": 1440,
+        "changed": 0,
+        "carrier_changed": 0
+      },
+      "1": {
+        "margin": 0.0,
+        "bank": 0.0,
+        "lost": 0.0,
+        "enemy_lost": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "10": {
+        "margin": 0.0,
+        "bank": 0.0,
+        "lost": 0.0,
+        "enemy_lost": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "20": {
+        "margin": 0.0,
+        "bank": 0.0,
+        "lost": 0.0,
+        "enemy_lost": 0.0,
+        "better": 0,
+        "worse": 0
+      }
+    },
+    "risk": {
+      "counts": {
+        "stress": 0,
+        "cutoff": 0,
+        "tail": 0,
+        "risk_cells": 579,
+        "escape": 0,
+        "nodes": 16597,
+        "depth": 1440,
+        "changed": 1,
+        "carrier_changed": 1
+      },
+      "1": {
+        "margin": 0.0018,
+        "bank": 0.0,
+        "lost": -2.419,
+        "enemy_lost": -0.0176,
+        "better": 1,
+        "worse": 0
+      },
+      "10": {
+        "margin": -0.661,
+        "bank": 0.0,
+        "lost": -0.5755,
+        "enemy_lost": -2.5775,
+        "better": 0,
+        "worse": 1
+      },
+      "20": {
+        "margin": -0.6261,
+        "bank": 0.3804,
+        "lost": -0.5755,
+        "enemy_lost": -2.5775,
+        "better": 0,
+        "worse": 1
+      }
+    },
+    "routes": {
+      "counts": {
+        "stress": 0,
+        "cutoff": 13,
+        "tail": 12,
+        "risk_cells": 0,
+        "escape": 0,
+        "nodes": 17099,
+        "depth": 1440,
+        "changed": 1,
+        "carrier_changed": 0
+      },
+      "1": {
+        "margin": 0.0,
+        "bank": 0.0,
+        "lost": 0.0,
+        "enemy_lost": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "10": {
+        "margin": -0.4987,
+        "bank": -0.408,
+        "lost": 0.0,
+        "enemy_lost": 0.0,
+        "better": 0,
+        "worse": 1
+      },
+      "20": {
+        "margin": -0.2066,
+        "bank": -0.319,
+        "lost": 0.0,
+        "enemy_lost": 0.0,
+        "better": 0,
+        "worse": 1
+      }
+    },
+    "both": {
+      "counts": {
+        "stress": 0,
+        "cutoff": 14,
+        "tail": 13,
+        "risk_cells": 579,
+        "escape": 0,
+        "nodes": 17127,
+        "depth": 1440,
+        "changed": 2,
+        "carrier_changed": 1
+      },
+      "1": {
+        "margin": 0.0018,
+        "bank": 0.0,
+        "lost": -2.419,
+        "enemy_lost": -0.0176,
+        "better": 1,
+        "worse": 0
+      },
+      "10": {
+        "margin": -1.1597,
+        "bank": -0.408,
+        "lost": -0.5755,
+        "enemy_lost": -2.5775,
+        "better": 0,
+        "worse": 2
+      },
+      "20": {
+        "margin": -0.8327,
+        "bank": 0.0614,
+        "lost": -0.5755,
+        "enemy_lost": -2.5775,
+        "better": 0,
+        "worse": 2
+      }
+    }
+  },
+  "arena": {
+    "all": {
+      "candidate": {
+        "heavy_turns": 22570,
+        "cargo_turns": 3507642.2897355366,
+        "contact": 9847,
+        "home": 240046.186674795,
+        "dead": 63,
+        "lost_load": 14858.259804712432,
+        "big": 31,
+        "contact_dead": 63,
+        "dead_per_1000": 2.7913,
+        "lost_per_game": 371.456,
+        "banked_per_game": 6001.155
+      },
+      "baseline": {
+        "heavy_turns": 22821,
+        "cargo_turns": 3712967.4462124077,
+        "contact": 9709,
+        "home": 246174.4755209052,
+        "dead": 56,
+        "lost_load": 12942.219267878623,
+        "big": 28,
+        "contact_dead": 56,
+        "dead_per_1000": 2.4539,
+        "lost_per_game": 323.555,
+        "banked_per_game": 6154.362
+      }
+    },
+    "seats": [
+      {
+        "candidate": {
+          "heavy_turns": 11329,
+          "cargo_turns": 1926262.3482396551,
+          "contact": 4806,
+          "home": 115808.51848992964,
+          "dead": 33,
+          "lost_load": 9154.700022620682,
+          "big": 19,
+          "contact_dead": 33,
+          "dead_per_1000": 2.9129,
+          "lost_per_game": 457.735,
+          "banked_per_game": 5790.426
+        },
+        "baseline": {
+          "heavy_turns": 11827,
+          "cargo_turns": 2093592.341766419,
+          "contact": 5097,
+          "home": 121182.28374447147,
+          "dead": 32,
+          "lost_load": 7880.76472897906,
+          "contact_dead": 32,
+          "big": 15,
+          "dead_per_1000": 2.7057,
+          "lost_per_game": 394.038,
+          "banked_per_game": 6059.114
+        }
+      },
+      {
+        "candidate": {
+          "heavy_turns": 11241,
+          "cargo_turns": 1581379.9414958814,
+          "contact": 5041,
+          "home": 124237.66818486543,
+          "dead": 30,
+          "lost_load": 5703.5597820917465,
+          "big": 12,
+          "contact_dead": 30,
+          "dead_per_1000": 2.6688,
+          "lost_per_game": 285.178,
+          "banked_per_game": 6211.883
+        },
+        "baseline": {
+          "heavy_turns": 10994,
+          "cargo_turns": 1619375.1044459892,
+          "contact": 4612,
+          "home": 124992.19177643373,
+          "dead": 24,
+          "lost_load": 5061.454538899562,
+          "big": 13,
+          "contact_dead": 24,
+          "dead_per_1000": 2.183,
+          "lost_per_game": 253.073,
+          "banked_per_game": 6249.61
+        }
+      }
+    ],
+    "rows": [
+      {
+        "seed": 135691816,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 520,
+          "cargo_turns": 67712.14895023491,
+          "contact": 162,
+          "home": 6232.269404882999
+        },
+        "baseline": {
+          "heavy_turns": 651,
+          "cargo_turns": 99930.22460120791,
+          "contact": 358,
+          "home": 6498.625010943827
+        }
+      },
+      {
+        "seed": 135691816,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 573,
+          "cargo_turns": 83786.16904021555,
+          "contact": 219,
+          "home": 6413.816042028438,
+          "dead": 2,
+          "lost_load": 546.81882,
+          "big": 2,
+          "contact_dead": 2
+        },
+        "baseline": {
+          "heavy_turns": 563,
+          "cargo_turns": 95699.58837033459,
+          "contact": 217,
+          "home": 6848.753105780771,
+          "dead": 1,
+          "lost_load": 431.68710000000004,
+          "big": 1,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 565153894,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 596,
+          "cargo_turns": 87307.76243717378,
+          "contact": 293,
+          "home": 5430.53532693,
+          "dead": 4,
+          "lost_load": 1095.0313949759998,
+          "big": 4,
+          "contact_dead": 4
+        },
+        "baseline": {
+          "heavy_turns": 422,
+          "cargo_turns": 61778.91852701509,
+          "contact": 156,
+          "home": 6114.153892279201,
+          "dead": 1,
+          "lost_load": 196.6290819,
+          "big": 0,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 565153894,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 575,
+          "cargo_turns": 83904.09813737702,
+          "contact": 272,
+          "home": 5911.426561052998,
+          "dead": 5,
+          "lost_load": 701.03808,
+          "big": 1,
+          "contact_dead": 5
+        },
+        "baseline": {
+          "heavy_turns": 641,
+          "cargo_turns": 102856.91130386668,
+          "contact": 281,
+          "home": 7047.437108733335
+        }
+      },
+      {
+        "seed": 591915137,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 499,
+          "cargo_turns": 66732.34925840754,
+          "contact": 202,
+          "home": 5513.790613964398
+        },
+        "baseline": {
+          "heavy_turns": 472,
+          "cargo_turns": 65047.727875905264,
+          "contact": 193,
+          "home": 5367.472015464899,
+          "dead": 1,
+          "lost_load": 196.2255519,
+          "big": 0,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 591915137,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 523,
+          "cargo_turns": 76392.35663145882,
+          "contact": 253,
+          "home": 5861.324018637
+        },
+        "baseline": {
+          "heavy_turns": 480,
+          "cargo_turns": 57404.55378093726,
+          "contact": 213,
+          "home": 5455.2311531781,
+          "dead": 1,
+          "lost_load": 140.86278,
+          "big": 0,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 594585431,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 646,
+          "cargo_turns": 109920.2422871999,
+          "contact": 334,
+          "home": 5052.105094199999,
+          "dead": 3,
+          "lost_load": 613.853106,
+          "big": 2,
+          "contact_dead": 3
+        },
+        "baseline": {
+          "heavy_turns": 627,
+          "cargo_turns": 90048.72721514208,
+          "contact": 376,
+          "home": 5588.757235070716,
+          "dead": 2,
+          "lost_load": 370.3944,
+          "big": 1,
+          "contact_dead": 2
+        }
+      },
+      {
+        "seed": 594585431,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 508,
+          "cargo_turns": 62993.55665640005,
+          "contact": 206,
+          "home": 6754.040924399999,
+          "dead": 1,
+          "lost_load": 170.54520000000002,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 443,
+          "cargo_turns": 63146.89750167574,
+          "contact": 164,
+          "home": 5293.891072899401,
+          "dead": 3,
+          "lost_load": 389.87093999999996,
+          "big": 1,
+          "contact_dead": 3
+        }
+      },
+      {
+        "seed": 751770520,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 483,
+          "cargo_turns": 60497.31870012009,
+          "contact": 201,
+          "home": 5275.785480023999,
+          "dead": 3,
+          "lost_load": 584.3421000000001,
+          "big": 1,
+          "contact_dead": 3
+        },
+        "baseline": {
+          "heavy_turns": 479,
+          "cargo_turns": 61723.63702745993,
+          "contact": 198,
+          "home": 6112.854096419998,
+          "dead": 1,
+          "lost_load": 145.7691,
+          "big": 0,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 751770520,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 466,
+          "cargo_turns": 62401.05884393103,
+          "contact": 176,
+          "home": 5766.5198004389995
+        },
+        "baseline": {
+          "heavy_turns": 486,
+          "cargo_turns": 59058.944023621254,
+          "contact": 217,
+          "home": 5921.5789161891225
+        }
+      },
+      {
+        "seed": 757257034,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 560,
+          "cargo_turns": 83981.970237948,
+          "contact": 172,
+          "home": 6910.8202332948,
+          "dead": 1,
+          "lost_load": 159.0654,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 609,
+          "cargo_turns": 92737.92811378662,
+          "contact": 210,
+          "home": 7810.125211188897
+        }
+      },
+      {
+        "seed": 757257034,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 759,
+          "cargo_turns": 146822.9436106637,
+          "contact": 392,
+          "home": 5737.8215373821995,
+          "dead": 6,
+          "lost_load": 1818.928895352186,
+          "big": 5,
+          "contact_dead": 6
+        },
+        "baseline": {
+          "heavy_turns": 528,
+          "cargo_turns": 101475.66325656623,
+          "contact": 191,
+          "home": 6798.490943630404,
+          "dead": 1,
+          "lost_load": 394.7366999999999,
+          "big": 1,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 849401530,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 983,
+          "cargo_turns": 467468.5745691283,
+          "contact": 651,
+          "dead": 6,
+          "lost_load": 3495.8850347579405,
+          "big": 5,
+          "contact_dead": 6
+        },
+        "baseline": {
+          "heavy_turns": 314,
+          "cargo_turns": 58838.948374591026,
+          "contact": 6,
+          "home": 6178.666336806443
+        }
+      },
+      {
+        "seed": 849401530,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 546,
+          "cargo_turns": 82539.95810957988,
+          "contact": 273,
+          "home": 6456.610142129999
+        },
+        "baseline": {
+          "heavy_turns": 594,
+          "cargo_turns": 86556.47586135936,
+          "contact": 231,
+          "home": 6156.345221217318,
+          "dead": 3,
+          "lost_load": 552.7878,
+          "big": 1,
+          "contact_dead": 3
+        }
+      },
+      {
+        "seed": 1068638288,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 558,
+          "cargo_turns": 79832.66131193312,
+          "contact": 176,
+          "home": 6337.244130784344,
+          "dead": 1,
+          "lost_load": 116.46,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 521,
+          "cargo_turns": 65856.71954205133,
+          "contact": 230,
+          "home": 6610.140224126885
+        }
+      },
+      {
+        "seed": 1068638288,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 516,
+          "cargo_turns": 67754.19881912094,
+          "contact": 213,
+          "home": 5597.16171735803,
+          "dead": 3,
+          "lost_load": 363.174759,
+          "big": 0,
+          "contact_dead": 3
+        },
+        "baseline": {
+          "heavy_turns": 469,
+          "cargo_turns": 55534.10552996134,
+          "contact": 179,
+          "home": 6426.791779188185
+        }
+      },
+      {
+        "seed": 1162376308,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 617,
+          "cargo_turns": 90780.8900355336,
+          "contact": 252,
+          "home": 6492.93665756627,
+          "dead": 2,
+          "lost_load": 514.9682460867426,
+          "big": 2,
+          "contact_dead": 2
+        },
+        "baseline": {
+          "heavy_turns": 634,
+          "cargo_turns": 84832.7881697442,
+          "contact": 248,
+          "home": 6289.153812388033,
+          "dead": 4,
+          "lost_load": 742.2774000000001,
+          "big": 1,
+          "contact_dead": 4
+        }
+      },
+      {
+        "seed": 1162376308,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 485,
+          "cargo_turns": 59464.30295152872,
+          "contact": 204,
+          "home": 5863.200341842019,
+          "dead": 1,
+          "lost_load": 165.62340000000003,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 528,
+          "cargo_turns": 72707.85971769594,
+          "contact": 204,
+          "home": 5876.691943211998,
+          "dead": 1,
+          "lost_load": 293.9196,
+          "big": 1,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 1319229621,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 573,
+          "cargo_turns": 78823.1836557369,
+          "contact": 258,
+          "home": 6950.3756336959195,
+          "dead": 3,
+          "lost_load": 569.694,
+          "big": 1,
+          "contact_dead": 3
+        },
+        "baseline": {
+          "heavy_turns": 536,
+          "cargo_turns": 71231.13662794951,
+          "contact": 188,
+          "home": 7152.42408380304
+        }
+      },
+      {
+        "seed": 1319229621,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 506,
+          "cargo_turns": 71083.61214674995,
+          "contact": 192,
+          "home": 5788.61925777
+        },
+        "baseline": {
+          "heavy_turns": 513,
+          "cargo_turns": 73785.1435602747,
+          "contact": 145,
+          "home": 6215.112851915938
+        }
+      },
+      {
+        "seed": 1420382326,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 511,
+          "cargo_turns": 73491.22812890689,
+          "contact": 182,
+          "home": 7306.533457378861
+        },
+        "baseline": {
+          "heavy_turns": 798,
+          "cargo_turns": 135957.88637340016,
+          "contact": 336,
+          "home": 7583.595915450001,
+          "dead": 4,
+          "lost_load": 872.6142,
+          "big": 2,
+          "contact_dead": 4
+        }
+      },
+      {
+        "seed": 1420382326,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 650,
+          "cargo_turns": 99179.23660642382,
+          "contact": 282,
+          "home": 7131.758224971684,
+          "dead": 1,
+          "lost_load": 127.8576,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 761,
+          "cargo_turns": 142134.87115415794,
+          "contact": 331,
+          "home": 8120.609919975719
+        }
+      },
+      {
+        "seed": 1426835566,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 445,
+          "cargo_turns": 58739.33209993738,
+          "contact": 166,
+          "home": 5764.853272388313,
+          "dead": 1,
+          "lost_load": 80.5872,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 496,
+          "cargo_turns": 73826.54875730377,
+          "contact": 220,
+          "home": 5583.056481513809,
+          "dead": 1,
+          "lost_load": 356.94059999999996,
+          "big": 1,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 1426835566,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 523,
+          "cargo_turns": 67511.68098434406,
+          "contact": 223,
+          "home": 6925.2019557720005,
+          "dead": 1,
+          "lost_load": 191.8263,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 473,
+          "cargo_turns": 63555.99769466396,
+          "contact": 156,
+          "home": 6859.377473808001
+        }
+      },
+      {
+        "seed": 1436016901,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 738,
+          "cargo_turns": 116080.38314038495,
+          "contact": 390,
+          "home": 7467.201494847001
+        },
+        "baseline": {
+          "heavy_turns": 555,
+          "cargo_turns": 72460.68500534659,
+          "contact": 208,
+          "home": 6474.2596895578135,
+          "dead": 2,
+          "lost_load": 306.41790000000003,
+          "big": 0,
+          "contact_dead": 2
+        }
+      },
+      {
+        "seed": 1436016901,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 589,
+          "cargo_turns": 78357.42456457106,
+          "contact": 278,
+          "home": 5830.057620761101,
+          "dead": 2,
+          "lost_load": 430.0002986999999,
+          "big": 2,
+          "contact_dead": 2
+        },
+        "baseline": {
+          "heavy_turns": 477,
+          "cargo_turns": 58125.20950490991,
+          "contact": 181,
+          "home": 6421.86068823
+        }
+      },
+      {
+        "seed": 1440185644,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 504,
+          "cargo_turns": 57462.27009791094,
+          "contact": 228,
+          "home": 6776.675808078001
+        },
+        "baseline": {
+          "heavy_turns": 658,
+          "cargo_turns": 92456.33281675223,
+          "contact": 294,
+          "home": 6076.060697423854,
+          "dead": 1,
+          "lost_load": 249.561,
+          "big": 1,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 1440185644,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 607,
+          "cargo_turns": 71001.92253672003,
+          "contact": 324,
+          "home": 6706.071873179999,
+          "dead": 1,
+          "lost_load": 76.512,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 516,
+          "cargo_turns": 56722.885270859944,
+          "contact": 249,
+          "home": 6387.872274090002
+        }
+      },
+      {
+        "seed": 1526344838,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 509,
+          "cargo_turns": 76648.04522550813,
+          "contact": 175,
+          "home": 5756.03386531524,
+          "dead": 2,
+          "lost_load": 684.94482,
+          "big": 2,
+          "contact_dead": 2
+        },
+        "baseline": {
+          "heavy_turns": 742,
+          "cargo_turns": 147880.05870448909,
+          "contact": 340,
+          "home": 5554.550971167291,
+          "dead": 5,
+          "lost_load": 1315.5906579,
+          "big": 4,
+          "contact_dead": 5
+        }
+      },
+      {
+        "seed": 1526344838,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 578,
+          "cargo_turns": 84805.35363519,
+          "contact": 221,
+          "home": 7056.57596409,
+          "dead": 3,
+          "lost_load": 577.672017,
+          "big": 2,
+          "contact_dead": 3
+        },
+        "baseline": {
+          "heavy_turns": 626,
+          "cargo_turns": 86855.42518240189,
+          "contact": 279,
+          "home": 6876.3403017030005,
+          "dead": 3,
+          "lost_load": 558.1341,
+          "big": 0,
+          "contact_dead": 3
+        }
+      },
+      {
+        "seed": 1788110270,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 342,
+          "cargo_turns": 53089.38615378632,
+          "contact": 4,
+          "home": 3844.1907450000003
+        },
+        "baseline": {
+          "heavy_turns": 1151,
+          "cargo_turns": 521912.04672345665,
+          "contact": 742,
+          "home": 856.95663970776,
+          "dead": 5,
+          "lost_load": 2161.0470372790605,
+          "big": 4,
+          "contact_dead": 5
+        }
+      },
+      {
+        "seed": 1788110270,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 628,
+          "cargo_turns": 99512.95486800965,
+          "contact": 350,
+          "home": 5349.494105560981,
+          "dead": 2,
+          "lost_load": 289.8465,
+          "big": 0,
+          "contact_dead": 2
+        },
+        "baseline": {
+          "heavy_turns": 653,
+          "cargo_turns": 125880.55262705346,
+          "contact": 306,
+          "home": 5177.5128004790995,
+          "dead": 2,
+          "lost_load": 479.94998999999996,
+          "big": 2,
+          "contact_dead": 2
+        }
+      },
+      {
+        "seed": 1847421055,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 572,
+          "cargo_turns": 83687.11134377771,
+          "contact": 248,
+          "home": 5174.841026511979,
+          "dead": 3,
+          "lost_load": 613.3253208,
+          "big": 1,
+          "contact_dead": 3
+        },
+        "baseline": {
+          "heavy_turns": 449,
+          "cargo_turns": 58094.03423543823,
+          "contact": 116,
+          "home": 5940.883106375714
+        }
+      },
+      {
+        "seed": 1847421055,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 590,
+          "cargo_turns": 89539.04374014414,
+          "contact": 264,
+          "home": 6396.7335971916855,
+          "dead": 1,
+          "lost_load": 168.00581203956142,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 673,
+          "cargo_turns": 104713.14371144865,
+          "contact": 316,
+          "home": 4547.468660503393,
+          "dead": 8,
+          "lost_load": 1743.7954288995616,
+          "big": 6,
+          "contact_dead": 8
+        }
+      },
+      {
+        "seed": 1852129595,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 602,
+          "cargo_turns": 81481.42673995663,
+          "contact": 285,
+          "home": 6203.141606613817,
+          "dead": 2,
+          "lost_load": 406.51199999999994,
+          "big": 1,
+          "contact_dead": 2
+        },
+        "baseline": {
+          "heavy_turns": 456,
+          "cargo_turns": 58167.87290010004,
+          "contact": 159,
+          "home": 6679.4000301000015
+        }
+      },
+      {
+        "seed": 1852129595,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 596,
+          "cargo_turns": 69141.04259284808,
+          "contact": 312,
+          "home": 5537.825511378001
+        },
+        "baseline": {
+          "heavy_turns": 463,
+          "cargo_turns": 59490.16183413342,
+          "contact": 227,
+          "home": 5409.996542708649
+        }
+      },
+      {
+        "seed": 2019422656,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 575,
+          "cargo_turns": 75763.94566909038,
+          "contact": 236,
+          "home": 7135.555974001192,
+          "dead": 1,
+          "lost_load": 112.04400000000001,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 798,
+          "cargo_turns": 123953.52879344334,
+          "contact": 332,
+          "home": 7128.6079913247,
+          "dead": 4,
+          "lost_load": 837.2988,
+          "big": 1,
+          "contact_dead": 4
+        }
+      },
+      {
+        "seed": 2019422656,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 511,
+          "cargo_turns": 61016.498014576886,
+          "contact": 210,
+          "home": 5771.988689430574,
+          "dead": 1,
+          "lost_load": 75.7101,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 562,
+          "cargo_turns": 80784.37467006657,
+          "contact": 261,
+          "home": 6290.674144491301,
+          "dead": 1,
+          "lost_load": 75.7101,
+          "big": 0,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 2066894381,
+        "seat": 0,
+        "candidate": {
+          "heavy_turns": 496,
+          "cargo_turns": 56762.11819697991,
+          "contact": 191,
+          "home": 6183.628664452499,
+          "dead": 1,
+          "lost_load": 107.9874,
+          "big": 0,
+          "contact_dead": 1
+        },
+        "baseline": {
+          "heavy_turns": 459,
+          "cargo_turns": 56856.59138183575,
+          "contact": 187,
+          "home": 5582.540303358599,
+          "dead": 1,
+          "lost_load": 129.999,
+          "big": 0,
+          "contact_dead": 1
+        }
+      },
+      {
+        "seed": 2066894381,
+        "seat": 1,
+        "candidate": {
+          "heavy_turns": 512,
+          "cargo_turns": 64172.52900602762,
+          "contact": 177,
+          "home": 7381.420299489709
+        },
+        "baseline": {
+          "heavy_turns": 545,
+          "cargo_turns": 72886.33989000006,
+          "contact": 264,
+          "home": 6860.154874499997
+        }
+      }
+    ]
+  }
+}
