@@ -1,0 +1,77 @@
+{
+  "device": "mps:0",
+  "round": 2,
+  "steps": 5424,
+  "samples": 2816,
+  "adv_std": 1.4722497712039178,
+  "max_logprob_error": 4.432098300810594e-06,
+  "epochs": [
+    {
+      "kl": 0.0022178544253846607,
+      "surrogate": 0.0008819841933542995
+    },
+    {
+      "kl": 0.003771526997454462,
+      "surrogate": 0.0006596369773709708
+    },
+    {
+      "kl": 0.0026201271369946716,
+      "surrogate": 0.0019780124528192607
+    },
+    {
+      "kl": 0.0030924994762760918,
+      "surrogate": 0.0029566870685802456
+    }
+  ],
+  "offline_before": 2.395514726638794,
+  "offline_after": 2.3961336612701416,
+  "groups": {
+    "G4": {
+      "episodes": 4,
+      "turns": 160,
+      "full": 0,
+      "policy_samples": 80
+    },
+    "G6": {
+      "episodes": 4,
+      "turns": 160,
+      "full": 0,
+      "policy_samples": 80
+    },
+    "G8": {
+      "episodes": 4,
+      "turns": 160,
+      "full": 0,
+      "policy_samples": 80
+    },
+    "harvest": {
+      "episodes": 4,
+      "turns": 1196,
+      "full": 4,
+      "policy_samples": 624
+    },
+    "kailang": {
+      "episodes": 4,
+      "turns": 160,
+      "full": 0,
+      "policy_samples": 80
+    },
+    "pursuit": {
+      "episodes": 4,
+      "turns": 1196,
+      "full": 4,
+      "policy_samples": 624
+    },
+    "self": {
+      "episodes": 8,
+      "turns": 2392,
+      "full": 8,
+      "policy_samples": 1248
+    }
+  },
+  "delta_norm": 0.4272398315438224,
+  "behavior": "bbc18b3a642b5adfb6b248aa1edab8ed8d85877b0f841c564da9ca7af3dcd86f",
+  "source": "548f4ccc06348329498495db24863990eae287296e90b63b3752bc0ccd52f2d5",
+  "rollouts": "04e42124816aa01e0b810cd628655b7d13584bb9aa70024e775eb56a5a29e5c8",
+  "weights": "78dd28f2e77942bd7e3c7e13841e2d0cfd2fc7c62bf97a8ddbaa0459fe6bc363"
+}
