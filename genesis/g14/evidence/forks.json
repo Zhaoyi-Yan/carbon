@@ -1,0 +1,4999 @@
+{
+  "pick": "unified",
+  "summary": {
+    "all": {
+      "G13": {
+        "n": 32,
+        "maps": 15,
+        "better": 7,
+        "worse": 11,
+        "positive_maps": 6,
+        "negative_maps": 6,
+        "median": 0.0,
+        "margin10": 4.764,
+        "margin20": -11.613,
+        "margin40": -78.068,
+        "net20": -3.429,
+        "net40": -66.977,
+        "own": -104.101,
+        "enemy": -37.124
+      },
+      "G12": {
+        "n": 32,
+        "maps": 15,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      },
+      "fixed_score": {
+        "n": 32,
+        "maps": 15,
+        "better": 10,
+        "worse": 8,
+        "positive_maps": 9,
+        "negative_maps": 3,
+        "median": 0.0,
+        "margin10": -1.894,
+        "margin20": -14.098,
+        "margin40": 95.871,
+        "net20": -20.596,
+        "net40": 89.29,
+        "own": 38.715,
+        "enemy": -50.575
+      },
+      "free_pruning": {
+        "n": 32,
+        "maps": 15,
+        "better": 12,
+        "worse": 12,
+        "positive_maps": 8,
+        "negative_maps": 6,
+        "median": 0.0,
+        "margin10": 2.597,
+        "margin20": 18.593,
+        "margin40": 11.513,
+        "net20": 12.105,
+        "net40": 7.843,
+        "own": 14.805,
+        "enemy": 6.962
+      },
+      "core": {
+        "n": 32,
+        "maps": 15,
+        "better": 11,
+        "worse": 15,
+        "positive_maps": 6,
+        "negative_maps": 8,
+        "median": 0.0,
+        "margin10": 1.366,
+        "margin20": 5.502,
+        "margin40": 5.309,
+        "net20": -18.131,
+        "net40": -36.564,
+        "own": -22.395,
+        "enemy": 14.169
+      },
+      "unified": {
+        "n": 32,
+        "maps": 15,
+        "better": 14,
+        "worse": 13,
+        "positive_maps": 8,
+        "negative_maps": 6,
+        "median": 0.0,
+        "margin10": 5.006,
+        "margin20": 13.897,
+        "margin40": 36.46,
+        "net20": -10.063,
+        "net40": -18.492,
+        "own": -3.695,
+        "enemy": 14.797
+      },
+      "pruning_delta": {
+        "n": 32,
+        "maps": 15,
+        "better": 8,
+        "worse": 14,
+        "positive_maps": 5,
+        "negative_maps": 8,
+        "median": 0.0,
+        "margin10": 4.491,
+        "margin20": 32.691,
+        "margin40": -84.358,
+        "net20": 32.702,
+        "net40": -81.446,
+        "own": -23.91,
+        "enemy": 57.537
+      },
+      "simplify_delta": {
+        "n": 32,
+        "maps": 15,
+        "better": 14,
+        "worse": 13,
+        "positive_maps": 7,
+        "negative_maps": 6,
+        "median": 0.0,
+        "margin10": -1.231,
+        "margin20": -13.091,
+        "margin40": -6.204,
+        "net20": -30.236,
+        "net40": -44.408,
+        "own": -37.2,
+        "enemy": 7.207
+      },
+      "extra_delta": {
+        "n": 32,
+        "maps": 15,
+        "better": 4,
+        "worse": 3,
+        "positive_maps": 4,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 3.639,
+        "margin20": 8.395,
+        "margin40": 31.152,
+        "net20": 8.068,
+        "net40": 18.072,
+        "own": 18.7,
+        "enemy": 0.628
+      }
+    },
+    "liquidity": {
+      "G13": {
+        "n": 8,
+        "maps": 7,
+        "better": 0,
+        "worse": 2,
+        "positive_maps": 0,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": -94.555,
+        "net20": 0.0,
+        "net40": -37.256,
+        "own": 0.857,
+        "enemy": 38.112
+      },
+      "G12": {
+        "n": 8,
+        "maps": 7,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      },
+      "fixed_score": {
+        "n": 8,
+        "maps": 7,
+        "better": 1,
+        "worse": 2,
+        "positive_maps": 1,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": -14.275,
+        "margin40": -23.7,
+        "net20": 0.0,
+        "net40": 1.943,
+        "own": 5.941,
+        "enemy": 3.998
+      },
+      "free_pruning": {
+        "n": 8,
+        "maps": 7,
+        "better": 3,
+        "worse": 2,
+        "positive_maps": 3,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 7.174,
+        "margin20": -79.489,
+        "margin40": 33.785,
+        "net20": -54.295,
+        "net40": 48.88,
+        "own": 63.841,
+        "enemy": 14.961
+      },
+      "core": {
+        "n": 8,
+        "maps": 7,
+        "better": 3,
+        "worse": 4,
+        "positive_maps": 2,
+        "negative_maps": 4,
+        "median": -55.05,
+        "margin10": -6.292,
+        "margin20": 24.124,
+        "margin40": -72.221,
+        "net20": 0.777,
+        "net40": -64.189,
+        "own": -23.495,
+        "enemy": 40.694
+      },
+      "unified": {
+        "n": 8,
+        "maps": 7,
+        "better": 3,
+        "worse": 4,
+        "positive_maps": 2,
+        "negative_maps": 4,
+        "median": -55.05,
+        "margin10": -6.292,
+        "margin20": 24.124,
+        "margin40": -72.221,
+        "net20": 0.777,
+        "net40": -64.189,
+        "own": -23.495,
+        "enemy": 40.694
+      },
+      "pruning_delta": {
+        "n": 8,
+        "maps": 7,
+        "better": 3,
+        "worse": 2,
+        "positive_maps": 3,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 7.174,
+        "margin20": -65.214,
+        "margin40": 57.485,
+        "net20": -54.295,
+        "net40": 46.937,
+        "own": 57.9,
+        "enemy": 10.963
+      },
+      "simplify_delta": {
+        "n": 8,
+        "maps": 7,
+        "better": 2,
+        "worse": 5,
+        "positive_maps": 1,
+        "negative_maps": 5,
+        "median": -81.8,
+        "margin10": -13.466,
+        "margin20": 103.612,
+        "margin40": -106.006,
+        "net20": 55.072,
+        "net40": -113.069,
+        "own": -87.336,
+        "enemy": 25.733
+      },
+      "extra_delta": {
+        "n": 8,
+        "maps": 7,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      }
+    },
+    "transport": {
+      "G13": {
+        "n": 8,
+        "maps": 7,
+        "better": 1,
+        "worse": 4,
+        "positive_maps": 1,
+        "negative_maps": 3,
+        "median": -2.38,
+        "margin10": -0.331,
+        "margin20": -216.329,
+        "margin40": -55.561,
+        "net20": -166.073,
+        "net40": 0.735,
+        "own": -71.333,
+        "enemy": -72.068
+      },
+      "G12": {
+        "n": 8,
+        "maps": 7,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      },
+      "fixed_score": {
+        "n": 8,
+        "maps": 7,
+        "better": 4,
+        "worse": 2,
+        "positive_maps": 4,
+        "negative_maps": 2,
+        "median": 65.43,
+        "margin10": -46.297,
+        "margin20": -66.551,
+        "margin40": 309.612,
+        "net20": -95.065,
+        "net40": 273.467,
+        "own": 58.457,
+        "enemy": -215.01
+      },
+      "free_pruning": {
+        "n": 8,
+        "maps": 7,
+        "better": 5,
+        "worse": 3,
+        "positive_maps": 4,
+        "negative_maps": 3,
+        "median": 183.64,
+        "margin10": -12.996,
+        "margin20": 110.314,
+        "margin40": 156.216,
+        "net20": 77.594,
+        "net40": 148.995,
+        "own": -7.052,
+        "enemy": -156.047
+      },
+      "core": {
+        "n": 8,
+        "maps": 7,
+        "better": 3,
+        "worse": 5,
+        "positive_maps": 2,
+        "negative_maps": 5,
+        "median": -118.325,
+        "margin10": -7.975,
+        "margin20": -19.309,
+        "margin40": 145.214,
+        "net20": -35.352,
+        "net40": 77.656,
+        "own": -41.86,
+        "enemy": -119.515
+      },
+      "unified": {
+        "n": 8,
+        "maps": 7,
+        "better": 6,
+        "worse": 2,
+        "positive_maps": 6,
+        "negative_maps": 1,
+        "median": 261.805,
+        "margin10": -18.633,
+        "margin20": 63.882,
+        "margin40": 316.834,
+        "net20": 31.185,
+        "net40": 211.339,
+        "own": 36.039,
+        "enemy": -175.299
+      },
+      "pruning_delta": {
+        "n": 8,
+        "maps": 7,
+        "better": 2,
+        "worse": 5,
+        "positive_maps": 2,
+        "negative_maps": 4,
+        "median": -198.82,
+        "margin10": 33.301,
+        "margin20": 176.865,
+        "margin40": -153.396,
+        "net20": 172.659,
+        "net40": -124.472,
+        "own": -65.509,
+        "enemy": 58.963
+      },
+      "simplify_delta": {
+        "n": 8,
+        "maps": 7,
+        "better": 4,
+        "worse": 4,
+        "positive_maps": 4,
+        "negative_maps": 3,
+        "median": 3.165,
+        "margin10": 5.021,
+        "margin20": -129.623,
+        "margin40": -11.003,
+        "net20": -112.946,
+        "net40": -71.339,
+        "own": -34.808,
+        "enemy": 36.532
+      },
+      "extra_delta": {
+        "n": 8,
+        "maps": 7,
+        "better": 4,
+        "worse": 2,
+        "positive_maps": 4,
+        "negative_maps": 1,
+        "median": 176.11,
+        "margin10": -10.658,
+        "margin20": 83.191,
+        "margin40": 171.62,
+        "net20": 66.537,
+        "net40": 133.683,
+        "own": 77.899,
+        "enemy": -55.784
+      }
+    },
+    "pressure": {
+      "G13": {
+        "n": 8,
+        "maps": 8,
+        "better": 3,
+        "worse": 3,
+        "positive_maps": 3,
+        "negative_maps": 3,
+        "median": 0.0,
+        "margin10": 8.422,
+        "margin20": 115.38,
+        "margin40": -96.946,
+        "net20": 95.45,
+        "net40": -164.87,
+        "own": -325.552,
+        "enemy": -160.682
+      },
+      "G12": {
+        "n": 8,
+        "maps": 8,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      },
+      "fixed_score": {
+        "n": 8,
+        "maps": 8,
+        "better": 4,
+        "worse": 0,
+        "positive_maps": 4,
+        "negative_maps": 0,
+        "median": 92.45,
+        "margin10": 0.0,
+        "margin20": -36.735,
+        "margin40": 159.093,
+        "net20": -45.456,
+        "net40": 106.186,
+        "own": 110.721,
+        "enemy": 4.534
+      },
+      "free_pruning": {
+        "n": 8,
+        "maps": 8,
+        "better": 3,
+        "worse": 2,
+        "positive_maps": 3,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": -39.688,
+        "margin40": 21.725,
+        "net20": -48.392,
+        "net40": -59.147,
+        "own": 88.058,
+        "enemy": 147.205
+      },
+      "core": {
+        "n": 8,
+        "maps": 8,
+        "better": 4,
+        "worse": 2,
+        "positive_maps": 4,
+        "negative_maps": 2,
+        "median": 0.555,
+        "margin10": 3.032,
+        "margin20": -68.612,
+        "margin40": 68.83,
+        "net20": -97.395,
+        "net40": -10.103,
+        "own": 59.578,
+        "enemy": 69.681
+      },
+      "unified": {
+        "n": 8,
+        "maps": 8,
+        "better": 4,
+        "worse": 2,
+        "positive_maps": 4,
+        "negative_maps": 2,
+        "median": 0.555,
+        "margin10": 3.032,
+        "margin20": -68.612,
+        "margin40": 68.83,
+        "net20": -97.395,
+        "net40": -10.103,
+        "own": 59.578,
+        "enemy": 69.681
+      },
+      "pruning_delta": {
+        "n": 8,
+        "maps": 8,
+        "better": 1,
+        "worse": 3,
+        "positive_maps": 1,
+        "negative_maps": 3,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": -2.953,
+        "margin40": -137.368,
+        "net20": -2.936,
+        "net40": -165.334,
+        "own": -22.663,
+        "enemy": 142.671
+      },
+      "simplify_delta": {
+        "n": 8,
+        "maps": 8,
+        "better": 3,
+        "worse": 2,
+        "positive_maps": 3,
+        "negative_maps": 2,
+        "median": 0.0,
+        "margin10": 3.032,
+        "margin20": -28.925,
+        "margin40": 47.105,
+        "net20": -49.003,
+        "net40": 49.044,
+        "own": -28.48,
+        "enemy": -77.525
+      },
+      "extra_delta": {
+        "n": 8,
+        "maps": 8,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      }
+    },
+    "ordinary": {
+      "G13": {
+        "n": 8,
+        "maps": 4,
+        "better": 3,
+        "worse": 2,
+        "positive_maps": 3,
+        "negative_maps": 1,
+        "median": 0.0,
+        "margin10": 10.966,
+        "margin20": 54.498,
+        "margin40": -65.21,
+        "net20": 56.905,
+        "net40": -66.515,
+        "own": -20.376,
+        "enemy": 46.14
+      },
+      "G12": {
+        "n": 8,
+        "maps": 4,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      },
+      "fixed_score": {
+        "n": 8,
+        "maps": 4,
+        "better": 1,
+        "worse": 4,
+        "positive_maps": 1,
+        "negative_maps": 2,
+        "median": -63.96,
+        "margin10": 38.723,
+        "margin20": 61.169,
+        "margin40": -61.521,
+        "net20": 58.135,
+        "net40": -24.437,
+        "own": -20.26,
+        "enemy": 4.177
+      },
+      "free_pruning": {
+        "n": 8,
+        "maps": 4,
+        "better": 1,
+        "worse": 5,
+        "positive_maps": 0,
+        "negative_maps": 3,
+        "median": -138.895,
+        "margin10": 16.212,
+        "margin20": 83.234,
+        "margin40": -165.674,
+        "net20": 73.515,
+        "net40": -107.354,
+        "own": -85.627,
+        "enemy": 21.727
+      },
+      "core": {
+        "n": 8,
+        "maps": 4,
+        "better": 1,
+        "worse": 4,
+        "positive_maps": 1,
+        "negative_maps": 2,
+        "median": -25.04,
+        "margin10": 16.7,
+        "margin20": 85.805,
+        "margin40": -120.587,
+        "net20": 59.447,
+        "net40": -149.621,
+        "own": -83.803,
+        "enemy": 65.817
+      },
+      "unified": {
+        "n": 8,
+        "maps": 4,
+        "better": 1,
+        "worse": 5,
+        "positive_maps": 1,
+        "negative_maps": 2,
+        "median": -125.625,
+        "margin10": 41.915,
+        "margin20": 36.194,
+        "margin40": -167.601,
+        "net20": 25.181,
+        "net40": -211.016,
+        "own": -86.901,
+        "enemy": 124.115
+      },
+      "pruning_delta": {
+        "n": 8,
+        "maps": 4,
+        "better": 2,
+        "worse": 4,
+        "positive_maps": 1,
+        "negative_maps": 2,
+        "median": -58.995,
+        "margin10": -22.51,
+        "margin20": 22.065,
+        "margin40": -104.152,
+        "net20": 15.38,
+        "net40": -82.918,
+        "own": -65.367,
+        "enemy": 17.55
+      },
+      "simplify_delta": {
+        "n": 8,
+        "maps": 4,
+        "better": 5,
+        "worse": 2,
+        "positive_maps": 2,
+        "negative_maps": 1,
+        "median": 60.62,
+        "margin10": 0.487,
+        "margin20": 2.571,
+        "margin40": 45.086,
+        "net20": -14.068,
+        "net40": -42.267,
+        "own": 1.824,
+        "enemy": 44.09
+      },
+      "extra_delta": {
+        "n": 8,
+        "maps": 4,
+        "better": 0,
+        "worse": 1,
+        "positive_maps": 0,
+        "negative_maps": 1,
+        "median": 0.0,
+        "margin10": 25.215,
+        "margin20": -49.611,
+        "margin40": -47.014,
+        "net20": -34.266,
+        "net40": -61.395,
+        "own": -3.098,
+        "enemy": 58.298
+      }
+    },
+    "crisis": {
+      "G13": {
+        "n": 4,
+        "maps": 1,
+        "better": 3,
+        "worse": 1,
+        "positive_maps": 1,
+        "negative_maps": 0,
+        "median": 505.23,
+        "margin10": -99.33,
+        "margin20": -52.898,
+        "margin40": 492.02,
+        "net20": 225.803,
+        "net40": 926.846,
+        "own": 757.953,
+        "enemy": -168.893
+      },
+      "G12": {
+        "n": 4,
+        "maps": 1,
+        "better": 0,
+        "worse": 0,
+        "positive_maps": 0,
+        "negative_maps": 0,
+        "median": 0.0,
+        "margin10": 0.0,
+        "margin20": 0.0,
+        "margin40": 0.0,
+        "net20": 0.0,
+        "net40": 0.0,
+        "own": 0.0,
+        "enemy": 0.0
+      },
+      "fixed_score": {
+        "n": 4,
+        "maps": 1,
+        "better": 2,
+        "worse": 2,
+        "positive_maps": 1,
+        "negative_maps": 0,
+        "median": 209.625,
+        "margin10": -45.193,
+        "margin20": 55.458,
+        "margin40": 342.26,
+        "net20": 32.701,
+        "net40": 420.034,
+        "own": 239.557,
+        "enemy": -180.477
+      },
+      "free_pruning": {
+        "n": 4,
+        "maps": 1,
+        "better": 2,
+        "worse": 2,
+        "positive_maps": 1,
+        "negative_maps": 0,
+        "median": 14.01,
+        "margin10": -20.027,
+        "margin20": -89.912,
+        "margin40": 190.76,
+        "net20": -77.934,
+        "net40": 353.126,
+        "own": 70.549,
+        "enemy": -282.577
+      },
+      "core": {
+        "n": 4,
+        "maps": 1,
+        "better": 2,
+        "worse": 2,
+        "positive_maps": 1,
+        "negative_maps": 0,
+        "median": -5.135,
+        "margin10": -57.64,
+        "margin20": -143.617,
+        "margin40": 25.415,
+        "net20": -36.008,
+        "net40": 361.005,
+        "own": 205.587,
+        "enemy": -155.418
+      },
+      "unified": {
+        "n": 4,
+        "maps": 1,
+        "better": 3,
+        "worse": 1,
+        "positive_maps": 1,
+        "negative_maps": 0,
+        "median": 67.955,
+        "margin10": -71.345,
+        "margin20": -140.32,
+        "margin40": 118.32,
+        "net20": -62.869,
+        "net40": 304.947,
+        "own": 10.747,
+        "enemy": -294.2
+      },
+      "pruning_delta": {
+        "n": 4,
+        "maps": 1,
+        "better": 2,
+        "worse": 2,
+        "positive_maps": 0,
+        "negative_maps": 1,
+        "median": -261.645,
+        "margin10": 25.165,
+        "margin20": -145.37,
+        "margin40": -151.5,
+        "net20": -110.635,
+        "net40": -66.908,
+        "own": -169.008,
+        "enemy": -102.1
+      },
+      "simplify_delta": {
+        "n": 4,
+        "maps": 1,
+        "better": 2,
+        "worse": 2,
+        "positive_maps": 0,
+        "negative_maps": 1,
+        "median": -240.9,
+        "margin10": -37.613,
+        "margin20": -53.705,
+        "margin40": -165.345,
+        "net20": 41.926,
+        "net40": 7.879,
+        "own": 135.037,
+        "enemy": 127.159
+      },
+      "extra_delta": {
+        "n": 4,
+        "maps": 1,
+        "better": 1,
+        "worse": 2,
+        "positive_maps": 1,
+        "negative_maps": 0,
+        "median": -3.735,
+        "margin10": -13.705,
+        "margin20": 3.297,
+        "margin40": 92.905,
+        "net20": -26.86,
+        "net40": -56.057,
+        "own": -194.84,
+        "enemy": -138.782
+      }
+    }
+  },
+  "rows": {
+    "G13": [
+      {
+        "group": "liquidity",
+        "key": [
+          1244563892,
+          0,
+          "G4"
+        ],
+        "t": 26,
+        "arm": "G13",
+        "margin10": -117.43,
+        "net10": 43.692,
+        "margin20": -261.35,
+        "net20": -50.151,
+        "margin40": -39.07,
+        "net40": 156.737,
+        "first": 1,
+        "own": 763.031,
+        "enemy": 606.293
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G4"
+        ],
+        "t": 31,
+        "arm": "G13",
+        "margin10": -112.63,
+        "net10": 35.241,
+        "margin20": -346.5,
+        "net20": 82.375,
+        "margin40": -399.58,
+        "net40": 131.779,
+        "first": 3,
+        "own": 1081.548,
+        "enemy": 949.768
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          137764361,
+          1,
+          "G4"
+        ],
+        "t": 61,
+        "arm": "G13",
+        "margin10": 43.7,
+        "net10": -51.579,
+        "margin20": -274.56,
+        "net20": -372.762,
+        "margin40": 281.43,
+        "net40": -113.442,
+        "first": 8,
+        "own": 821.509,
+        "enemy": 934.951
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          244968177,
+          1,
+          "G4"
+        ],
+        "t": 41,
+        "arm": "G13",
+        "margin10": -60.54,
+        "net10": 16.58,
+        "margin20": 59.29,
+        "net20": -95.734,
+        "margin40": -744.45,
+        "net40": -560.149,
+        "first": 1,
+        "own": 455.909,
+        "enemy": 1016.057
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G6"
+        ],
+        "t": 33,
+        "arm": "G13",
+        "margin10": -219.53,
+        "net10": -148.866,
+        "margin20": 44.16,
+        "net20": 65.281,
+        "margin40": -119.14,
+        "net40": 57.269,
+        "first": 1,
+        "own": 924.85,
+        "enemy": 867.58
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          1698656094,
+          0,
+          "G6"
+        ],
+        "t": 26,
+        "arm": "G13",
+        "margin10": 60.06,
+        "net10": 109.291,
+        "margin20": 78.91,
+        "net20": 136.928,
+        "margin40": -497.23,
+        "net40": -103.146,
+        "first": 2,
+        "own": 644.111,
+        "enemy": 747.257
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          609771419,
+          1,
+          "G6"
+        ],
+        "t": 48,
+        "arm": "G13",
+        "margin10": -65.75,
+        "net10": -80.423,
+        "margin20": -286.56,
+        "net20": -72.623,
+        "margin40": -562.64,
+        "net40": -229.098,
+        "first": 2,
+        "own": 1069.488,
+        "enemy": 1298.587
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          571799496,
+          1,
+          "G6"
+        ],
+        "t": 53,
+        "arm": "G13",
+        "margin10": -60.96,
+        "net10": 64.014,
+        "margin20": 388.26,
+        "net20": 547.535,
+        "margin40": 404.8,
+        "net40": 826.757,
+        "first": 1,
+        "own": 1483.379,
+        "enemy": 656.622
+      },
+      {
+        "group": "transport",
+        "key": [
+          1698656094,
+          0,
+          "G4"
+        ],
+        "t": 187,
+        "arm": "G13",
+        "margin10": -67.14,
+        "net10": -204.174,
+        "margin20": -56.59,
+        "net20": -45.658,
+        "margin40": -968.13,
+        "net40": -655.46,
+        "first": 8,
+        "own": 923.675,
+        "enemy": 1579.134
+      },
+      {
+        "group": "transport",
+        "key": [
+          572563528,
+          0,
+          "G4"
+        ],
+        "t": 202,
+        "arm": "G13",
+        "margin10": 1065.5,
+        "net10": 1083.524,
+        "margin20": 1348.73,
+        "net20": 1328.773,
+        "margin40": 1595.07,
+        "net40": 1528.29,
+        "first": 5,
+        "own": 2552.099,
+        "enemy": 1023.809
+      },
+      {
+        "group": "transport",
+        "key": [
+          571799496,
+          1,
+          "G4"
+        ],
+        "t": 156,
+        "arm": "G13",
+        "margin10": 273.15,
+        "net10": 417.519,
+        "margin20": -168.5,
+        "net20": 358.798,
+        "margin40": -44.96,
+        "net40": 488.393,
+        "first": 2,
+        "own": 1048.309,
+        "enemy": 559.916
+      },
+      {
+        "group": "transport",
+        "key": [
+          609771419,
+          1,
+          "G4"
+        ],
+        "t": 152,
+        "arm": "G13",
+        "margin10": -470.09,
+        "net10": -343.759,
+        "margin20": -517.43,
+        "net20": -356.052,
+        "margin40": -316.5,
+        "net40": -187.396,
+        "first": 14,
+        "own": 1079.763,
+        "enemy": 1267.159
+      },
+      {
+        "group": "transport",
+        "key": [
+          1244563892,
+          0,
+          "G6"
+        ],
+        "t": 107,
+        "arm": "G13",
+        "margin10": -328.5,
+        "net10": -350.123,
+        "margin20": -115.97,
+        "net20": -383.858,
+        "margin40": 157.48,
+        "net40": -349.984,
+        "first": 4,
+        "own": 1301.435,
+        "enemy": 1651.419
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          0,
+          "G6"
+        ],
+        "t": 214,
+        "arm": "G13",
+        "margin10": -25.2,
+        "net10": -4.751,
+        "margin20": -63.39,
+        "net20": 79.365,
+        "margin40": 850.26,
+        "net40": 1134.019,
+        "first": 8,
+        "own": 1959.416,
+        "enemy": 825.396
+      },
+      {
+        "group": "transport",
+        "key": [
+          828849284,
+          1,
+          "G6"
+        ],
+        "t": 187,
+        "arm": "G13",
+        "margin10": 245.68,
+        "net10": 174.41,
+        "margin20": 714.23,
+        "net20": 622.641,
+        "margin40": 119.2,
+        "net40": 141.105,
+        "first": 7,
+        "own": 1287.869,
+        "enemy": 1146.764
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          1,
+          "G6"
+        ],
+        "t": 130,
+        "arm": "G13",
+        "margin10": 235.53,
+        "net10": 42.91,
+        "margin20": 216.58,
+        "net20": -2.738,
+        "margin40": -172.81,
+        "net40": -302.421,
+        "first": 10,
+        "own": 917.653,
+        "enemy": 1220.074
+      },
+      {
+        "group": "pressure",
+        "key": [
+          686180128,
+          0,
+          "G4"
+        ],
+        "t": 108,
+        "arm": "G13",
+        "margin10": 65.59,
+        "net10": 183.681,
+        "margin20": 518.93,
+        "net20": 521.894,
+        "margin40": 1362.31,
+        "net40": 804.644,
+        "first": 7,
+        "own": 1019.486,
+        "enemy": 214.841
+      },
+      {
+        "group": "pressure",
+        "key": [
+          345107546,
+          0,
+          "G4"
+        ],
+        "t": 189,
+        "arm": "G13",
+        "margin10": -198.58,
+        "net10": -57.265,
+        "margin20": -128.92,
+        "net20": -57.265,
+        "margin40": -1498.16,
+        "net40": -1516.064,
+        "first": 25,
+        "own": 489.448,
+        "enemy": 2005.513
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1977009026,
+          1,
+          "G4"
+        ],
+        "t": 126,
+        "arm": "G13",
+        "margin10": -397.75,
+        "net10": -452.448,
+        "margin20": -408.94,
+        "net20": -522.108,
+        "margin40": -455.2,
+        "net40": -602.762,
+        "first": 9,
+        "own": 508.661,
+        "enemy": 1111.423
+      },
+      {
+        "group": "pressure",
+        "key": [
+          287408754,
+          1,
+          "G4"
+        ],
+        "t": 115,
+        "arm": "G13",
+        "margin10": 330.58,
+        "net10": 355.75,
+        "margin20": 93.33,
+        "net20": 90.602,
+        "margin40": 606.79,
+        "net40": 768.928,
+        "first": 3,
+        "own": 1501.634,
+        "enemy": 732.706
+      },
+      {
+        "group": "pressure",
+        "key": [
+          609771419,
+          0,
+          "G6"
+        ],
+        "t": 164,
+        "arm": "G13",
+        "margin10": 287.12,
+        "net10": 358.937,
+        "margin20": 193.79,
+        "net20": 212.632,
+        "margin40": 187.28,
+        "net40": 29.442,
+        "first": 2,
+        "own": 1376.276,
+        "enemy": 1346.834
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1984677815,
+          0,
+          "G6"
+        ],
+        "t": 188,
+        "arm": "G13",
+        "margin10": -140.05,
+        "net10": -204.623,
+        "margin20": -35.05,
+        "net20": -140.177,
+        "margin40": -216.17,
+        "net40": -291.667,
+        "first": 9,
+        "own": 559.953,
+        "enemy": 851.62
+      },
+      {
+        "group": "pressure",
+        "key": [
+          572563528,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "G13",
+        "margin10": -306.14,
+        "net10": -353.792,
+        "margin20": -769.06,
+        "net20": -711.141,
+        "margin40": -974.1,
+        "net40": -640.725,
+        "first": 13,
+        "own": 358.142,
+        "enemy": 998.867
+      },
+      {
+        "group": "pressure",
+        "key": [
+          244968177,
+          1,
+          "G6"
+        ],
+        "t": 152,
+        "arm": "G13",
+        "margin10": -403.08,
+        "net10": -531.151,
+        "margin20": -14.26,
+        "net20": -247.635,
+        "margin40": -77.23,
+        "net40": -401.922,
+        "first": 12,
+        "own": 766.507,
+        "enemy": 1168.429
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G4"
+        ],
+        "t": 127,
+        "arm": "G13",
+        "margin10": -166.1,
+        "net10": -74.631,
+        "margin20": -413.78,
+        "net20": -118.711,
+        "margin40": -768.51,
+        "net40": -610.651,
+        "first": 5,
+        "own": 707.561,
+        "enemy": 1318.213
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G4"
+        ],
+        "t": 176,
+        "arm": "G13",
+        "margin10": 93.91,
+        "net10": 64.225,
+        "margin20": 701.47,
+        "net20": 606.314,
+        "margin40": 791.0,
+        "net40": 927.462,
+        "first": 2,
+        "own": 1717.74,
+        "enemy": 790.278
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G4"
+        ],
+        "t": 144,
+        "arm": "G13",
+        "margin10": 82.72,
+        "net10": -0.82,
+        "margin20": 491.33,
+        "net20": 470.264,
+        "margin40": 784.2,
+        "net40": 786.342,
+        "first": 5,
+        "own": 1608.154,
+        "enemy": 821.812
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1244563892,
+          1,
+          "G4"
+        ],
+        "t": 162,
+        "arm": "G13",
+        "margin10": 234.61,
+        "net10": 242.055,
+        "margin20": 191.91,
+        "net20": 191.354,
+        "margin40": -9.55,
+        "net40": -32.58,
+        "first": 6,
+        "own": 1063.466,
+        "enemy": 1096.046
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G6"
+        ],
+        "t": 127,
+        "arm": "G13",
+        "margin10": -367.08,
+        "net10": -377.941,
+        "margin20": -370.32,
+        "net20": -564.197,
+        "margin40": 445.17,
+        "net40": -95.089,
+        "first": 1,
+        "own": 1049.176,
+        "enemy": 1144.265
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "G13",
+        "margin10": -132.29,
+        "net10": -221.367,
+        "margin20": -311.36,
+        "net20": -324.897,
+        "margin40": -363.41,
+        "net40": -359.295,
+        "first": 5,
+        "own": 988.832,
+        "enemy": 1348.127
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          1,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "G13",
+        "margin10": -188.68,
+        "net10": -176.27,
+        "margin20": -175.83,
+        "net20": -175.368,
+        "margin40": 436.83,
+        "net40": 323.124,
+        "first": 15,
+        "own": 917.229,
+        "enemy": 594.105
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "G13",
+        "margin10": -105.92,
+        "net10": 116.72,
+        "margin20": 166.59,
+        "net20": 406.61,
+        "margin40": 657.3,
+        "net40": 765.288,
+        "first": 1,
+        "own": 1460.812,
+        "enemy": 695.524
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 58,
+        "arm": "G13",
+        "margin10": -179.99,
+        "net10": -63.036,
+        "margin20": 4.2,
+        "net20": 249.747,
+        "margin40": -630.0,
+        "net40": -239.158,
+        "first": 6,
+        "own": 888.487,
+        "enemy": 1127.646
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 63,
+        "arm": "G13",
+        "margin10": -45.31,
+        "net10": 76.114,
+        "margin20": -522.2,
+        "net20": -280.491,
+        "margin40": -1374.54,
+        "net40": -660.356,
+        "first": 5,
+        "own": 301.848,
+        "enemy": 962.204
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 66,
+        "arm": "G13",
+        "margin10": -160.77,
+        "net10": 21.218,
+        "margin20": -290.79,
+        "net20": 301.679,
+        "margin40": -660.09,
+        "net40": 259.435,
+        "first": 3,
+        "own": 672.249,
+        "enemy": 412.814
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 100,
+        "arm": "G13",
+        "margin10": -545.44,
+        "net10": 106.301,
+        "margin20": -828.73,
+        "net20": -48.267,
+        "margin40": -1364.58,
+        "net40": -315.324,
+        "first": 4,
+        "own": 1520.869,
+        "enemy": 1836.192
+      }
+    ],
+    "G12": [
+      {
+        "group": "liquidity",
+        "key": [
+          1244563892,
+          0,
+          "G4"
+        ],
+        "t": 26,
+        "arm": "G12",
+        "margin10": -117.43,
+        "net10": 43.692,
+        "margin20": -261.35,
+        "net20": -50.151,
+        "margin40": -39.07,
+        "net40": 156.737,
+        "first": 1,
+        "own": 763.031,
+        "enemy": 606.293
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G4"
+        ],
+        "t": 31,
+        "arm": "G12",
+        "margin10": -112.63,
+        "net10": 35.241,
+        "margin20": -346.5,
+        "net20": 82.375,
+        "margin40": -266.07,
+        "net40": 181.895,
+        "first": 3,
+        "own": 1110.91,
+        "enemy": 929.015
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          137764361,
+          1,
+          "G4"
+        ],
+        "t": 61,
+        "arm": "G12",
+        "margin10": 43.7,
+        "net10": -51.579,
+        "margin20": -274.56,
+        "net20": -372.762,
+        "margin40": 281.43,
+        "net40": -113.442,
+        "first": 8,
+        "own": 821.509,
+        "enemy": 934.951
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          244968177,
+          1,
+          "G4"
+        ],
+        "t": 41,
+        "arm": "G12",
+        "margin10": -60.54,
+        "net10": 16.58,
+        "margin20": 59.29,
+        "net20": -95.734,
+        "margin40": -121.52,
+        "net40": -312.219,
+        "first": 1,
+        "own": 419.694,
+        "enemy": 731.913
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G6"
+        ],
+        "t": 33,
+        "arm": "G12",
+        "margin10": -219.53,
+        "net10": -148.866,
+        "margin20": 44.16,
+        "net20": 65.281,
+        "margin40": -119.14,
+        "net40": 57.269,
+        "first": 1,
+        "own": 924.85,
+        "enemy": 867.58
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          1698656094,
+          0,
+          "G6"
+        ],
+        "t": 26,
+        "arm": "G12",
+        "margin10": 60.06,
+        "net10": 109.291,
+        "margin20": 78.91,
+        "net20": 136.928,
+        "margin40": -497.23,
+        "net40": -103.146,
+        "first": 2,
+        "own": 644.111,
+        "enemy": 747.257
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          609771419,
+          1,
+          "G6"
+        ],
+        "t": 48,
+        "arm": "G12",
+        "margin10": -65.75,
+        "net10": -80.423,
+        "margin20": -286.56,
+        "net20": -72.623,
+        "margin40": -562.64,
+        "net40": -229.098,
+        "first": 2,
+        "own": 1069.488,
+        "enemy": 1298.587
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          571799496,
+          1,
+          "G6"
+        ],
+        "t": 53,
+        "arm": "G12",
+        "margin10": -60.96,
+        "net10": 64.014,
+        "margin20": 388.26,
+        "net20": 547.535,
+        "margin40": 404.8,
+        "net40": 826.757,
+        "first": 1,
+        "own": 1483.379,
+        "enemy": 656.622
+      },
+      {
+        "group": "transport",
+        "key": [
+          1698656094,
+          0,
+          "G4"
+        ],
+        "t": 187,
+        "arm": "G12",
+        "margin10": -67.14,
+        "net10": -204.174,
+        "margin20": -56.59,
+        "net20": -45.658,
+        "margin40": -968.13,
+        "net40": -655.46,
+        "first": 8,
+        "own": 923.675,
+        "enemy": 1579.134
+      },
+      {
+        "group": "transport",
+        "key": [
+          572563528,
+          0,
+          "G4"
+        ],
+        "t": 202,
+        "arm": "G12",
+        "margin10": 1065.5,
+        "net10": 1083.524,
+        "margin20": 1348.73,
+        "net20": 1328.773,
+        "margin40": 1595.07,
+        "net40": 1528.29,
+        "first": 5,
+        "own": 2552.099,
+        "enemy": 1023.809
+      },
+      {
+        "group": "transport",
+        "key": [
+          571799496,
+          1,
+          "G4"
+        ],
+        "t": 156,
+        "arm": "G12",
+        "margin10": 66.43,
+        "net10": 168.856,
+        "margin20": -189.94,
+        "net20": -3.247,
+        "margin40": -667.86,
+        "net40": -400.046,
+        "first": 2,
+        "own": 1016.245,
+        "enemy": 1416.291
+      },
+      {
+        "group": "transport",
+        "key": [
+          609771419,
+          1,
+          "G4"
+        ],
+        "t": 152,
+        "arm": "G12",
+        "margin10": -470.09,
+        "net10": -343.759,
+        "margin20": -517.43,
+        "net20": -356.052,
+        "margin40": -316.5,
+        "net40": -187.396,
+        "first": 14,
+        "own": 1079.763,
+        "enemy": 1267.159
+      },
+      {
+        "group": "transport",
+        "key": [
+          1244563892,
+          0,
+          "G6"
+        ],
+        "t": 107,
+        "arm": "G12",
+        "margin10": 145.61,
+        "net10": 106.827,
+        "margin20": 3.38,
+        "net20": -20.797,
+        "margin40": 162.24,
+        "net40": 56.445,
+        "first": 8,
+        "own": 1557.567,
+        "enemy": 1501.122
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          0,
+          "G6"
+        ],
+        "t": 214,
+        "arm": "G12",
+        "margin10": -187.76,
+        "net10": -188.683,
+        "margin20": 1169.93,
+        "net20": 1025.032,
+        "margin40": 1084.95,
+        "net40": 1052.445,
+        "first": 8,
+        "own": 1941.091,
+        "enemy": 888.647
+      },
+      {
+        "group": "transport",
+        "key": [
+          828849284,
+          1,
+          "G6"
+        ],
+        "t": 187,
+        "arm": "G12",
+        "margin10": 245.68,
+        "net10": 174.41,
+        "margin20": 714.23,
+        "net20": 622.641,
+        "margin40": 156.7,
+        "net40": 42.58,
+        "first": 7,
+        "own": 1418.096,
+        "enemy": 1375.516
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          1,
+          "G6"
+        ],
+        "t": 130,
+        "arm": "G12",
+        "margin10": 133.35,
+        "net10": -1.295,
+        "margin20": 615.98,
+        "net20": 379.163,
+        "margin40": 617.63,
+        "net40": 353.808,
+        "first": 9,
+        "own": 1152.343,
+        "enemy": 798.535
+      },
+      {
+        "group": "pressure",
+        "key": [
+          686180128,
+          0,
+          "G4"
+        ],
+        "t": 108,
+        "arm": "G12",
+        "margin10": 77.69,
+        "net10": 198.381,
+        "margin20": 203.33,
+        "net20": 296.735,
+        "margin40": 17.14,
+        "net40": 142.14,
+        "first": 7,
+        "own": 1522.52,
+        "enemy": 1380.379
+      },
+      {
+        "group": "pressure",
+        "key": [
+          345107546,
+          0,
+          "G4"
+        ],
+        "t": 189,
+        "arm": "G12",
+        "margin10": -415.47,
+        "net10": -379.071,
+        "margin20": -187.09,
+        "net20": -89.29,
+        "margin40": 32.16,
+        "net40": -153.645,
+        "first": 11,
+        "own": 888.995,
+        "enemy": 1042.64
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1977009026,
+          1,
+          "G4"
+        ],
+        "t": 126,
+        "arm": "G12",
+        "margin10": -220.17,
+        "net10": -259.638,
+        "margin20": -924.82,
+        "net20": -986.232,
+        "margin40": -508.93,
+        "net40": -664.577,
+        "first": 20,
+        "own": 835.294,
+        "enemy": 1499.871
+      },
+      {
+        "group": "pressure",
+        "key": [
+          287408754,
+          1,
+          "G4"
+        ],
+        "t": 115,
+        "arm": "G12",
+        "margin10": 101.28,
+        "net10": 126.447,
+        "margin20": -222.7,
+        "net20": -149.159,
+        "margin40": 645.28,
+        "net40": 746.996,
+        "first": 3,
+        "own": 1972.399,
+        "enemy": 1225.403
+      },
+      {
+        "group": "pressure",
+        "key": [
+          609771419,
+          0,
+          "G6"
+        ],
+        "t": 164,
+        "arm": "G12",
+        "margin10": 287.12,
+        "net10": 358.937,
+        "margin20": 193.79,
+        "net20": 212.632,
+        "margin40": 2.39,
+        "net40": -120.679,
+        "first": 2,
+        "own": 1367.276,
+        "enemy": 1487.955
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1984677815,
+          0,
+          "G6"
+        ],
+        "t": 188,
+        "arm": "G12",
+        "margin10": -140.05,
+        "net10": -204.623,
+        "margin20": -35.05,
+        "net20": -140.177,
+        "margin40": -216.17,
+        "net40": -291.667,
+        "first": 9,
+        "own": 559.953,
+        "enemy": 851.62
+      },
+      {
+        "group": "pressure",
+        "key": [
+          572563528,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "G12",
+        "margin10": -117.01,
+        "net10": -164.671,
+        "margin20": -486.42,
+        "net20": -513.673,
+        "margin40": -183.55,
+        "net40": 212.189,
+        "first": 9,
+        "own": 1271.578,
+        "enemy": 1059.388
+      },
+      {
+        "group": "pressure",
+        "key": [
+          244968177,
+          1,
+          "G6"
+        ],
+        "t": 152,
+        "arm": "G12",
+        "margin10": -403.08,
+        "net10": -531.151,
+        "margin20": -14.26,
+        "net20": -247.635,
+        "margin40": -77.23,
+        "net40": -401.922,
+        "first": 12,
+        "own": 766.507,
+        "enemy": 1168.429
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G4"
+        ],
+        "t": 127,
+        "arm": "G12",
+        "margin10": -166.1,
+        "net10": -74.631,
+        "margin20": -417.14,
+        "net20": -118.711,
+        "margin40": -52.06,
+        "net40": 217.662,
+        "first": 5,
+        "own": 935.422,
+        "enemy": 717.761
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G4"
+        ],
+        "t": 176,
+        "arm": "G12",
+        "margin10": 93.91,
+        "net10": 64.225,
+        "margin20": 701.47,
+        "net20": 606.314,
+        "margin40": 901.53,
+        "net40": 969.38,
+        "first": 2,
+        "own": 1717.74,
+        "enemy": 748.36
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G4"
+        ],
+        "t": 144,
+        "arm": "G12",
+        "margin10": -5.01,
+        "net10": -130.161,
+        "margin20": 207.0,
+        "net20": 172.609,
+        "margin40": 644.14,
+        "net40": 555.91,
+        "first": 5,
+        "own": 1630.092,
+        "enemy": 1074.182
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1244563892,
+          1,
+          "G4"
+        ],
+        "t": 162,
+        "arm": "G12",
+        "margin10": 234.61,
+        "net10": 242.055,
+        "margin20": 43.62,
+        "net20": 33.767,
+        "margin40": -23.84,
+        "net40": -24.48,
+        "first": 6,
+        "own": 978.626,
+        "enemy": 1003.106
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G6"
+        ],
+        "t": 127,
+        "arm": "G12",
+        "margin10": -367.08,
+        "net10": -377.941,
+        "margin20": -370.32,
+        "net20": -564.197,
+        "margin40": 445.17,
+        "net40": -95.089,
+        "first": 1,
+        "own": 1049.176,
+        "enemy": 1144.265
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "G12",
+        "margin10": -132.29,
+        "net10": -221.367,
+        "margin20": -311.36,
+        "net20": -324.897,
+        "margin40": -363.41,
+        "net40": -359.295,
+        "first": 5,
+        "own": 988.832,
+        "enemy": 1348.127
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          1,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "G12",
+        "margin10": -188.68,
+        "net10": -176.27,
+        "margin20": -175.83,
+        "net20": -175.368,
+        "margin40": 285.88,
+        "net40": 207.349,
+        "first": 15,
+        "own": 915.274,
+        "enemy": 707.925
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "G12",
+        "margin10": -105.92,
+        "net10": 116.72,
+        "margin20": 166.59,
+        "net20": 406.61,
+        "margin40": 657.3,
+        "net40": 765.288,
+        "first": 1,
+        "own": 1460.812,
+        "enemy": 695.524
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 58,
+        "arm": "G12",
+        "margin10": -106.34,
+        "net10": -137.664,
+        "margin20": -508.31,
+        "net20": -101.614,
+        "margin40": -1635.35,
+        "net40": -1163.424,
+        "first": 9,
+        "own": 41.095,
+        "enemy": 1204.519
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 63,
+        "arm": "G12",
+        "margin10": 166.53,
+        "net10": 20.945,
+        "margin20": 83.84,
+        "net20": 65.642,
+        "margin40": -1326.81,
+        "net40": -1146.655,
+        "first": 7,
+        "own": 302.05,
+        "enemy": 1448.705
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 66,
+        "arm": "G12",
+        "margin10": -264.04,
+        "net10": 8.495,
+        "margin20": -427.1,
+        "net20": -111.754,
+        "margin40": -1604.95,
+        "net40": -997.249,
+        "first": 5,
+        "own": 8.495,
+        "enemy": 1005.744
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 100,
+        "arm": "G12",
+        "margin10": -330.34,
+        "net10": -289.318,
+        "margin20": -574.36,
+        "net20": -532.817,
+        "margin40": -1430.18,
+        "net40": -1355.46,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 1355.46
+      }
+    ],
+    "fixed_score": [
+      {
+        "group": "liquidity",
+        "key": [
+          1244563892,
+          0,
+          "G4"
+        ],
+        "t": 26,
+        "arm": "fixed_score",
+        "margin10": -117.43,
+        "net10": 43.692,
+        "margin20": -261.35,
+        "net20": -50.151,
+        "margin40": -39.07,
+        "net40": 156.737,
+        "first": 1,
+        "own": 763.031,
+        "enemy": 606.293
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G4"
+        ],
+        "t": 31,
+        "arm": "fixed_score",
+        "margin10": -112.63,
+        "net10": 35.241,
+        "margin20": -346.5,
+        "net20": 82.375,
+        "margin40": -266.07,
+        "net40": 181.895,
+        "first": 3,
+        "own": 1110.91,
+        "enemy": 929.015
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          137764361,
+          1,
+          "G4"
+        ],
+        "t": 61,
+        "arm": "fixed_score",
+        "margin10": 43.7,
+        "net10": -51.579,
+        "margin20": -274.56,
+        "net20": -372.762,
+        "margin40": 408.58,
+        "net40": 13.71,
+        "first": 8,
+        "own": 948.661,
+        "enemy": 934.951
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          244968177,
+          1,
+          "G4"
+        ],
+        "t": 41,
+        "arm": "fixed_score",
+        "margin10": -60.54,
+        "net10": 16.58,
+        "margin20": -54.91,
+        "net20": -95.734,
+        "margin40": -396.07,
+        "net40": -423.826,
+        "first": 1,
+        "own": 340.07,
+        "enemy": 763.896
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G6"
+        ],
+        "t": 33,
+        "arm": "fixed_score",
+        "margin10": -219.53,
+        "net10": -148.866,
+        "margin20": 44.16,
+        "net20": 65.281,
+        "margin40": -119.14,
+        "net40": 57.269,
+        "first": 1,
+        "own": 924.85,
+        "enemy": 867.58
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          1698656094,
+          0,
+          "G6"
+        ],
+        "t": 26,
+        "arm": "fixed_score",
+        "margin10": 60.06,
+        "net10": 109.291,
+        "margin20": 78.91,
+        "net20": 136.928,
+        "margin40": -497.23,
+        "net40": -103.146,
+        "first": 2,
+        "own": 644.111,
+        "enemy": 747.257
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          609771419,
+          1,
+          "G6"
+        ],
+        "t": 48,
+        "arm": "fixed_score",
+        "margin10": -65.75,
+        "net10": -80.423,
+        "margin20": -286.56,
+        "net20": -72.623,
+        "margin40": -604.84,
+        "net40": -229.098,
+        "first": 2,
+        "own": 1069.488,
+        "enemy": 1298.587
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          571799496,
+          1,
+          "G6"
+        ],
+        "t": 53,
+        "arm": "fixed_score",
+        "margin10": -60.96,
+        "net10": 64.014,
+        "margin20": 388.26,
+        "net20": 547.535,
+        "margin40": 404.8,
+        "net40": 826.757,
+        "first": 1,
+        "own": 1483.379,
+        "enemy": 656.622
+      },
+      {
+        "group": "transport",
+        "key": [
+          1698656094,
+          0,
+          "G4"
+        ],
+        "t": 187,
+        "arm": "fixed_score",
+        "margin10": -65.89,
+        "net10": -204.174,
+        "margin20": -547.4,
+        "net20": -425.626,
+        "margin40": 20.03,
+        "net40": 83.616,
+        "first": 8,
+        "own": 1020.551,
+        "enemy": 936.935
+      },
+      {
+        "group": "transport",
+        "key": [
+          572563528,
+          0,
+          "G4"
+        ],
+        "t": 202,
+        "arm": "fixed_score",
+        "margin10": 1065.5,
+        "net10": 1083.524,
+        "margin20": 1348.73,
+        "net20": 1328.773,
+        "margin40": 1595.07,
+        "net40": 1528.29,
+        "first": 5,
+        "own": 2552.099,
+        "enemy": 1023.809
+      },
+      {
+        "group": "transport",
+        "key": [
+          571799496,
+          1,
+          "G4"
+        ],
+        "t": 156,
+        "arm": "fixed_score",
+        "margin10": 97.36,
+        "net10": 168.856,
+        "margin20": -183.49,
+        "net20": -3.247,
+        "margin40": -876.57,
+        "net40": -505.121,
+        "first": 2,
+        "own": 713.646,
+        "enemy": 1218.767
+      },
+      {
+        "group": "transport",
+        "key": [
+          609771419,
+          1,
+          "G4"
+        ],
+        "t": 152,
+        "arm": "fixed_score",
+        "margin10": -470.09,
+        "net10": -343.759,
+        "margin20": -413.43,
+        "net20": -412.372,
+        "margin40": -427.92,
+        "net40": -263.623,
+        "first": 16,
+        "own": 908.197,
+        "enemy": 1171.82
+      },
+      {
+        "group": "transport",
+        "key": [
+          1244563892,
+          0,
+          "G6"
+        ],
+        "t": 107,
+        "arm": "fixed_score",
+        "margin10": -251.41,
+        "net10": -397.174,
+        "margin20": 613.85,
+        "net20": 331.387,
+        "margin40": 1694.86,
+        "net40": 1388.753,
+        "first": 11,
+        "own": 2429.479,
+        "enemy": 1040.725
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          0,
+          "G6"
+        ],
+        "t": 214,
+        "arm": "fixed_score",
+        "margin10": -187.76,
+        "net10": -188.683,
+        "margin20": 1169.93,
+        "net20": 1025.032,
+        "margin40": 1084.95,
+        "net40": 1052.445,
+        "first": 8,
+        "own": 1941.091,
+        "enemy": 888.647
+      },
+      {
+        "group": "transport",
+        "key": [
+          828849284,
+          1,
+          "G6"
+        ],
+        "t": 187,
+        "arm": "fixed_score",
+        "margin10": 240.14,
+        "net10": 181.095,
+        "margin20": 202.8,
+        "net20": 221.956,
+        "margin40": 302.09,
+        "net40": 207.554,
+        "first": 7,
+        "own": 1084.789,
+        "enemy": 877.234
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          1,
+          "G6"
+        ],
+        "t": 130,
+        "arm": "fixed_score",
+        "margin10": 133.35,
+        "net10": -1.295,
+        "margin20": 364.89,
+        "net20": 103.432,
+        "margin40": 748.49,
+        "net40": 486.487,
+        "first": 9,
+        "own": 1458.682,
+        "enemy": 972.195
+      },
+      {
+        "group": "pressure",
+        "key": [
+          686180128,
+          0,
+          "G4"
+        ],
+        "t": 108,
+        "arm": "fixed_score",
+        "margin10": 77.69,
+        "net10": 198.381,
+        "margin20": 203.33,
+        "net20": 296.735,
+        "margin40": 17.14,
+        "net40": 142.14,
+        "first": 7,
+        "own": 1522.52,
+        "enemy": 1380.379
+      },
+      {
+        "group": "pressure",
+        "key": [
+          345107546,
+          0,
+          "G4"
+        ],
+        "t": 189,
+        "arm": "fixed_score",
+        "margin10": -415.47,
+        "net10": -379.071,
+        "margin20": -187.09,
+        "net20": -89.29,
+        "margin40": 32.16,
+        "net40": -153.645,
+        "first": 11,
+        "own": 888.995,
+        "enemy": 1042.64
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1977009026,
+          1,
+          "G4"
+        ],
+        "t": 126,
+        "arm": "fixed_score",
+        "margin10": -220.17,
+        "net10": -259.638,
+        "margin20": -924.82,
+        "net20": -986.232,
+        "margin40": -508.93,
+        "net40": -664.577,
+        "first": 20,
+        "own": 835.294,
+        "enemy": 1499.871
+      },
+      {
+        "group": "pressure",
+        "key": [
+          287408754,
+          1,
+          "G4"
+        ],
+        "t": 115,
+        "arm": "fixed_score",
+        "margin10": 101.28,
+        "net10": 126.447,
+        "margin20": -222.7,
+        "net20": -149.159,
+        "margin40": 645.28,
+        "net40": 746.996,
+        "first": 3,
+        "own": 1972.399,
+        "enemy": 1225.403
+      },
+      {
+        "group": "pressure",
+        "key": [
+          609771419,
+          0,
+          "G6"
+        ],
+        "t": 164,
+        "arm": "fixed_score",
+        "margin10": 287.12,
+        "net10": 358.937,
+        "margin20": 193.79,
+        "net20": 212.632,
+        "margin40": 276.05,
+        "net40": 43.888,
+        "first": 2,
+        "own": 1487.456,
+        "enemy": 1443.567
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1984677815,
+          0,
+          "G6"
+        ],
+        "t": 188,
+        "arm": "fixed_score",
+        "margin10": -140.05,
+        "net10": -204.623,
+        "margin20": -35.05,
+        "net20": -140.177,
+        "margin40": 280.81,
+        "net40": 64.201,
+        "first": 9,
+        "own": 1036.386,
+        "enemy": 972.185
+      },
+      {
+        "group": "pressure",
+        "key": [
+          572563528,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "fixed_score",
+        "margin10": -117.01,
+        "net10": -164.671,
+        "margin20": -486.42,
+        "net20": -513.673,
+        "margin40": 1.35,
+        "net40": 329.936,
+        "first": 9,
+        "own": 1261.063,
+        "enemy": 931.127
+      },
+      {
+        "group": "pressure",
+        "key": [
+          244968177,
+          1,
+          "G6"
+        ],
+        "t": 152,
+        "arm": "fixed_score",
+        "margin10": -403.08,
+        "net10": -531.151,
+        "margin20": -308.14,
+        "net20": -611.279,
+        "margin40": 239.97,
+        "net40": -190.614,
+        "first": 14,
+        "own": 1066.175,
+        "enemy": 1256.789
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G4"
+        ],
+        "t": 127,
+        "arm": "fixed_score",
+        "margin10": -166.1,
+        "net10": -74.631,
+        "margin20": -417.14,
+        "net20": -118.711,
+        "margin40": -364.03,
+        "net40": -17.127,
+        "first": 5,
+        "own": 791.347,
+        "enemy": 808.474
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G4"
+        ],
+        "t": 176,
+        "arm": "fixed_score",
+        "margin10": 93.91,
+        "net10": 64.225,
+        "margin20": 701.47,
+        "net20": 606.314,
+        "margin40": 901.53,
+        "net40": 969.38,
+        "first": 2,
+        "own": 1717.74,
+        "enemy": 748.36
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G4"
+        ],
+        "t": 144,
+        "arm": "fixed_score",
+        "margin10": -5.01,
+        "net10": -130.161,
+        "margin20": 207.0,
+        "net20": 172.609,
+        "margin40": 468.06,
+        "net40": 528.385,
+        "first": 5,
+        "own": 1649.272,
+        "enemy": 1120.887
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1244563892,
+          1,
+          "G4"
+        ],
+        "t": 162,
+        "arm": "fixed_score",
+        "margin10": 234.61,
+        "net10": 242.055,
+        "margin20": 43.62,
+        "net20": 33.767,
+        "margin40": -23.84,
+        "net40": -24.48,
+        "first": 6,
+        "own": 978.626,
+        "enemy": 1003.106
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G6"
+        ],
+        "t": 127,
+        "arm": "fixed_score",
+        "margin10": -367.08,
+        "net10": -377.941,
+        "margin20": -370.32,
+        "net20": -564.197,
+        "margin40": 445.17,
+        "net40": -95.089,
+        "first": 1,
+        "own": 1049.176,
+        "enemy": 1144.265
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "fixed_score",
+        "margin10": -132.29,
+        "net10": -221.367,
+        "margin20": -20.39,
+        "net20": -83.32,
+        "margin40": -96.45,
+        "net40": -92.303,
+        "first": 5,
+        "own": 986.877,
+        "enemy": 1079.18
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          1,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "fixed_score",
+        "margin10": -188.68,
+        "net10": -176.27,
+        "margin20": 17.96,
+        "net20": 30.922,
+        "margin40": 142.72,
+        "net40": 127.246,
+        "first": 15,
+        "own": 873.413,
+        "enemy": 746.167
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "fixed_score",
+        "margin10": 203.86,
+        "net10": 324.477,
+        "margin20": 171.18,
+        "net20": 423.825,
+        "margin40": 529.38,
+        "net40": 645.22,
+        "first": 1,
+        "own": 1467.447,
+        "enemy": 822.226
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 58,
+        "arm": "fixed_score",
+        "margin10": -287.11,
+        "net10": 29.189,
+        "margin20": -404.52,
+        "net20": 29.189,
+        "margin40": -498.34,
+        "net40": 96.085,
+        "first": 7,
+        "own": 992.661,
+        "enemy": 896.577
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 63,
+        "arm": "fixed_score",
+        "margin10": 166.53,
+        "net10": 20.945,
+        "margin20": 83.84,
+        "net20": 65.642,
+        "margin40": -1514.03,
+        "net40": -1218.867,
+        "first": 7,
+        "own": 308.713,
+        "enemy": 1527.58
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 66,
+        "arm": "fixed_score",
+        "margin10": -264.04,
+        "net10": 8.495,
+        "margin20": -309.06,
+        "net20": -111.754,
+        "margin40": -1106.43,
+        "net40": -520.751,
+        "first": 5,
+        "own": 8.495,
+        "enemy": 529.246
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 100,
+        "arm": "fixed_score",
+        "margin10": -330.34,
+        "net10": -289.318,
+        "margin20": -574.36,
+        "net20": -532.817,
+        "margin40": -1509.45,
+        "net40": -1339.118,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 1339.118
+      }
+    ],
+    "free_pruning": [
+      {
+        "group": "liquidity",
+        "key": [
+          1244563892,
+          0,
+          "G4"
+        ],
+        "t": 26,
+        "arm": "free_pruning",
+        "margin10": -117.43,
+        "net10": 43.692,
+        "margin20": -261.35,
+        "net20": -50.151,
+        "margin40": -39.07,
+        "net40": 156.737,
+        "first": 1,
+        "own": 763.031,
+        "enemy": 606.293
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G4"
+        ],
+        "t": 31,
+        "arm": "free_pruning",
+        "margin10": -112.63,
+        "net10": 35.241,
+        "margin20": -346.5,
+        "net20": 82.375,
+        "margin40": -266.07,
+        "net40": 181.895,
+        "first": 3,
+        "own": 1110.91,
+        "enemy": 929.015
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          137764361,
+          1,
+          "G4"
+        ],
+        "t": 61,
+        "arm": "free_pruning",
+        "margin10": 43.7,
+        "net10": -51.579,
+        "margin20": -274.56,
+        "net20": -372.762,
+        "margin40": 267.22,
+        "net40": -86.312,
+        "first": 8,
+        "own": 844.924,
+        "enemy": 931.236
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          244968177,
+          1,
+          "G4"
+        ],
+        "t": 41,
+        "arm": "free_pruning",
+        "margin10": -3.15,
+        "net10": 173.78,
+        "margin20": -204.37,
+        "net20": -103.388,
+        "margin40": -55.13,
+        "net40": 159.523,
+        "first": 1,
+        "own": 882.218,
+        "enemy": 722.695
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G6"
+        ],
+        "t": 33,
+        "arm": "free_pruning",
+        "margin10": -219.53,
+        "net10": -148.866,
+        "margin20": 44.16,
+        "net20": 65.281,
+        "margin40": 66.01,
+        "net40": 348.786,
+        "first": 1,
+        "own": 1082.505,
+        "enemy": 733.719
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          1698656094,
+          0,
+          "G6"
+        ],
+        "t": 26,
+        "arm": "free_pruning",
+        "margin10": 60.06,
+        "net10": 109.291,
+        "margin20": 78.91,
+        "net20": 136.928,
+        "margin40": -497.23,
+        "net40": -103.146,
+        "first": 2,
+        "own": 644.111,
+        "enemy": 747.257
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          609771419,
+          1,
+          "G6"
+        ],
+        "t": 48,
+        "arm": "free_pruning",
+        "margin10": -65.75,
+        "net10": -80.423,
+        "margin20": -286.56,
+        "net20": -72.623,
+        "margin40": -78.12,
+        "net40": 97.333,
+        "first": 2,
+        "own": 1185.393,
+        "enemy": 1088.061
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          571799496,
+          1,
+          "G6"
+        ],
+        "t": 53,
+        "arm": "free_pruning",
+        "margin10": -60.96,
+        "net10": 64.014,
+        "margin20": 16.01,
+        "net20": 120.825,
+        "margin40": -46.77,
+        "net40": 100.979,
+        "first": 1,
+        "own": 1234.608,
+        "enemy": 1133.629
+      },
+      {
+        "group": "transport",
+        "key": [
+          1698656094,
+          0,
+          "G4"
+        ],
+        "t": 187,
+        "arm": "free_pruning",
+        "margin10": -93.55,
+        "net10": -228.384,
+        "margin20": -151.15,
+        "net20": -304.374,
+        "margin40": -647.95,
+        "net40": -639.433,
+        "first": 10,
+        "own": 859.872,
+        "enemy": 1499.305
+      },
+      {
+        "group": "transport",
+        "key": [
+          572563528,
+          0,
+          "G4"
+        ],
+        "t": 202,
+        "arm": "free_pruning",
+        "margin10": 1299.07,
+        "net10": 1240.068,
+        "margin20": 2236.2,
+        "net20": 2114.861,
+        "margin40": 1890.16,
+        "net40": 2027.644,
+        "first": 5,
+        "own": 2482.805,
+        "enemy": 455.161
+      },
+      {
+        "group": "transport",
+        "key": [
+          571799496,
+          1,
+          "G4"
+        ],
+        "t": 156,
+        "arm": "free_pruning",
+        "margin10": 212.23,
+        "net10": 320.031,
+        "margin20": 130.59,
+        "net20": 254.631,
+        "margin40": 155.92,
+        "net40": 278.823,
+        "first": 2,
+        "own": 983.822,
+        "enemy": 704.998
+      },
+      {
+        "group": "transport",
+        "key": [
+          609771419,
+          1,
+          "G4"
+        ],
+        "t": 152,
+        "arm": "free_pruning",
+        "margin10": -470.09,
+        "net10": -343.759,
+        "margin20": -413.43,
+        "net20": -412.372,
+        "margin40": -427.92,
+        "net40": -263.623,
+        "first": 16,
+        "own": 908.197,
+        "enemy": 1171.82
+      },
+      {
+        "group": "transport",
+        "key": [
+          1244563892,
+          0,
+          "G6"
+        ],
+        "t": 107,
+        "arm": "free_pruning",
+        "margin10": -302.33,
+        "net10": -321.184,
+        "margin20": 565.44,
+        "net20": 453.161,
+        "margin40": 821.26,
+        "net40": 601.728,
+        "first": 6,
+        "own": 2084.601,
+        "enemy": 1482.873
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          0,
+          "G6"
+        ],
+        "t": 214,
+        "arm": "free_pruning",
+        "margin10": -157.64,
+        "net10": -172.845,
+        "margin20": 1151.02,
+        "net20": 1045.998,
+        "margin40": 745.98,
+        "net40": 628.5,
+        "first": 9,
+        "own": 1798.957,
+        "enemy": 1170.457
+      },
+      {
+        "group": "transport",
+        "key": [
+          828849284,
+          1,
+          "G6"
+        ],
+        "t": 187,
+        "arm": "free_pruning",
+        "margin10": 181.69,
+        "net10": 174.41,
+        "margin20": 455.45,
+        "net20": 496.403,
+        "margin40": -313.44,
+        "net40": -281.522,
+        "first": 7,
+        "own": 1094.313,
+        "enemy": 1375.835
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          1,
+          "G6"
+        ],
+        "t": 130,
+        "arm": "free_pruning",
+        "margin10": 158.23,
+        "net10": -1.295,
+        "margin20": -3.32,
+        "net20": -97.701,
+        "margin40": 689.82,
+        "net40": 630.509,
+        "first": 7,
+        "own": 1371.897,
+        "enemy": 741.387
+      },
+      {
+        "group": "pressure",
+        "key": [
+          686180128,
+          0,
+          "G4"
+        ],
+        "t": 108,
+        "arm": "free_pruning",
+        "margin10": 77.69,
+        "net10": 198.381,
+        "margin20": 203.33,
+        "net20": 296.735,
+        "margin40": 17.14,
+        "net40": 142.14,
+        "first": 7,
+        "own": 1522.52,
+        "enemy": 1380.379
+      },
+      {
+        "group": "pressure",
+        "key": [
+          345107546,
+          0,
+          "G4"
+        ],
+        "t": 189,
+        "arm": "free_pruning",
+        "margin10": -415.47,
+        "net10": -379.071,
+        "margin20": -210.71,
+        "net20": -112.78,
+        "margin40": -685.79,
+        "net40": -867.496,
+        "first": 11,
+        "own": 819.748,
+        "enemy": 1687.244
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1977009026,
+          1,
+          "G4"
+        ],
+        "t": 126,
+        "arm": "free_pruning",
+        "margin10": -220.17,
+        "net10": -259.638,
+        "margin20": -924.82,
+        "net20": -986.232,
+        "margin40": -508.93,
+        "net40": -664.577,
+        "first": 20,
+        "own": 835.294,
+        "enemy": 1499.871
+      },
+      {
+        "group": "pressure",
+        "key": [
+          287408754,
+          1,
+          "G4"
+        ],
+        "t": 115,
+        "arm": "free_pruning",
+        "margin10": 101.28,
+        "net10": 126.447,
+        "margin20": -222.7,
+        "net20": -149.159,
+        "margin40": 645.28,
+        "net40": 746.996,
+        "first": 3,
+        "own": 1972.399,
+        "enemy": 1225.403
+      },
+      {
+        "group": "pressure",
+        "key": [
+          609771419,
+          0,
+          "G6"
+        ],
+        "t": 164,
+        "arm": "free_pruning",
+        "margin10": 287.12,
+        "net10": 358.937,
+        "margin20": 193.79,
+        "net20": 212.632,
+        "margin40": -35.1,
+        "net40": -416.748,
+        "first": 2,
+        "own": 1505.319,
+        "enemy": 1922.067
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1984677815,
+          0,
+          "G6"
+        ],
+        "t": 188,
+        "arm": "free_pruning",
+        "margin10": -140.05,
+        "net10": -204.623,
+        "margin20": -35.05,
+        "net20": -140.177,
+        "margin40": 280.81,
+        "net40": 64.201,
+        "first": 9,
+        "own": 1036.386,
+        "enemy": 972.185
+      },
+      {
+        "group": "pressure",
+        "key": [
+          572563528,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "free_pruning",
+        "margin10": -117.01,
+        "net10": -164.671,
+        "margin20": -486.42,
+        "net20": -513.673,
+        "margin40": -89.35,
+        "net40": 337.913,
+        "first": 9,
+        "own": 1269.04,
+        "enemy": 931.127
+      },
+      {
+        "group": "pressure",
+        "key": [
+          244968177,
+          1,
+          "G6"
+        ],
+        "t": 152,
+        "arm": "free_pruning",
+        "margin10": -403.08,
+        "net10": -531.151,
+        "margin20": -308.14,
+        "net20": -611.279,
+        "margin40": 260.83,
+        "net40": -346.773,
+        "first": 14,
+        "own": 928.279,
+        "enemy": 1275.052
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G4"
+        ],
+        "t": 127,
+        "arm": "free_pruning",
+        "margin10": -93.38,
+        "net10": 22.955,
+        "margin20": -160.73,
+        "net20": 95.168,
+        "margin40": -325.58,
+        "net40": 2.672,
+        "first": 5,
+        "own": 670.876,
+        "enemy": 668.205
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G4"
+        ],
+        "t": 176,
+        "arm": "free_pruning",
+        "margin10": 93.91,
+        "net10": 64.225,
+        "margin20": 701.47,
+        "net20": 606.314,
+        "margin40": 713.69,
+        "net40": 673.284,
+        "first": 2,
+        "own": 1480.709,
+        "enemy": 807.425
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G4"
+        ],
+        "t": 144,
+        "arm": "free_pruning",
+        "margin10": -5.01,
+        "net10": -130.161,
+        "margin20": 207.0,
+        "net20": 172.609,
+        "margin40": 554.19,
+        "net40": 557.986,
+        "first": 5,
+        "own": 1632.169,
+        "enemy": 1074.182
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1244563892,
+          1,
+          "G4"
+        ],
+        "t": 162,
+        "arm": "free_pruning",
+        "margin10": 234.61,
+        "net10": 242.055,
+        "margin20": 43.62,
+        "net20": 33.767,
+        "margin40": -23.84,
+        "net40": -24.48,
+        "first": 6,
+        "own": 978.626,
+        "enemy": 1003.106
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G6"
+        ],
+        "t": 127,
+        "arm": "free_pruning",
+        "margin10": -367.08,
+        "net10": -377.941,
+        "margin20": -370.32,
+        "net20": -564.197,
+        "margin40": 445.17,
+        "net40": -95.089,
+        "first": 1,
+        "own": 1049.176,
+        "enemy": 1144.265
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "free_pruning",
+        "margin10": -132.29,
+        "net10": -221.367,
+        "margin20": -43.18,
+        "net20": -92.392,
+        "margin40": -214.44,
+        "net40": -175.393,
+        "first": 5,
+        "own": 921.514,
+        "enemy": 1096.908
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          1,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "free_pruning",
+        "margin10": -188.68,
+        "net10": -176.27,
+        "margin20": 49.17,
+        "net20": 141.487,
+        "margin40": -107.38,
+        "net40": 44.956,
+        "first": 15,
+        "own": 1083.128,
+        "enemy": 1038.172
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "free_pruning",
+        "margin10": -48.94,
+        "net10": 116.72,
+        "margin20": 82.87,
+        "net20": 231.49,
+        "margin40": 127.51,
+        "net40": 393.955,
+        "first": 1,
+        "own": 1174.76,
+        "enemy": 780.805
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 58,
+        "arm": "free_pruning",
+        "margin10": -106.34,
+        "net10": -137.664,
+        "margin20": -613.39,
+        "net20": -160.81,
+        "margin40": -1725.66,
+        "net40": -1025.179,
+        "first": 9,
+        "own": 27.346,
+        "enemy": 1052.524
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 63,
+        "arm": "free_pruning",
+        "margin10": 166.53,
+        "net10": 20.945,
+        "margin20": 21.29,
+        "net20": 37.262,
+        "margin40": -369.42,
+        "net40": -389.342,
+        "first": 7,
+        "own": 258.716,
+        "enemy": 648.058
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 66,
+        "arm": "free_pruning",
+        "margin10": -306.9,
+        "net10": -34.374,
+        "margin20": -647.11,
+        "net20": -309.29,
+        "margin40": -1827.32,
+        "net40": -874.468,
+        "first": 5,
+        "own": 347.776,
+        "enemy": 1222.245
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 100,
+        "arm": "free_pruning",
+        "margin10": -367.59,
+        "net10": -305.476,
+        "margin20": -546.37,
+        "net20": -559.442,
+        "margin40": -1311.85,
+        "net40": -961.295,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 961.295
+      }
+    ],
+    "core": [
+      {
+        "group": "liquidity",
+        "key": [
+          1244563892,
+          0,
+          "G4"
+        ],
+        "t": 26,
+        "arm": "core",
+        "margin10": -117.43,
+        "net10": 43.692,
+        "margin20": -117.48,
+        "net20": -50.151,
+        "margin40": -149.17,
+        "net40": 5.921,
+        "first": 1,
+        "own": 591.657,
+        "enemy": 585.735
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G4"
+        ],
+        "t": 31,
+        "arm": "core",
+        "margin10": -112.63,
+        "net10": 35.241,
+        "margin20": -346.5,
+        "net20": 82.375,
+        "margin40": -261.62,
+        "net40": 234.592,
+        "first": 3,
+        "own": 1066.403,
+        "enemy": 831.811
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          137764361,
+          1,
+          "G4"
+        ],
+        "t": 61,
+        "arm": "core",
+        "margin10": 43.7,
+        "net10": -51.579,
+        "margin20": -274.56,
+        "net20": -372.762,
+        "margin40": 65.19,
+        "net40": -319.932,
+        "first": 8,
+        "own": 782.544,
+        "enemy": 1102.476
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          244968177,
+          1,
+          "G4"
+        ],
+        "t": 41,
+        "arm": "core",
+        "margin10": -3.15,
+        "net10": 173.78,
+        "margin20": -204.37,
+        "net20": -103.388,
+        "margin40": -108.63,
+        "net40": 130.168,
+        "first": 1,
+        "own": 867.339,
+        "enemy": 737.171
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G6"
+        ],
+        "t": 33,
+        "arm": "core",
+        "margin10": -219.53,
+        "net10": -148.866,
+        "margin20": 44.16,
+        "net20": 65.281,
+        "margin40": -314.13,
+        "net40": -4.695,
+        "first": 1,
+        "own": 927.831,
+        "enemy": 932.526
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          1698656094,
+          0,
+          "G6"
+        ],
+        "t": 26,
+        "arm": "core",
+        "margin10": 60.06,
+        "net10": 109.291,
+        "margin20": 78.91,
+        "net20": 136.928,
+        "margin40": -497.23,
+        "net40": -103.146,
+        "first": 2,
+        "own": 644.111,
+        "enemy": 747.257
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          609771419,
+          1,
+          "G6"
+        ],
+        "t": 48,
+        "arm": "core",
+        "margin10": -173.48,
+        "net10": -157.961,
+        "margin20": 26.22,
+        "net20": -58.754,
+        "margin40": -226.86,
+        "net40": -504.349,
+        "first": 2,
+        "own": 939.585,
+        "enemy": 1443.933
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          571799496,
+          1,
+          "G6"
+        ],
+        "t": 53,
+        "arm": "core",
+        "margin10": -60.96,
+        "net10": 64.014,
+        "margin20": 388.26,
+        "net20": 547.535,
+        "margin40": -4.76,
+        "net40": 512.683,
+        "first": 1,
+        "own": 1229.54,
+        "enemy": 716.857
+      },
+      {
+        "group": "transport",
+        "key": [
+          1698656094,
+          0,
+          "G4"
+        ],
+        "t": 187,
+        "arm": "core",
+        "margin10": -196.75,
+        "net10": -228.384,
+        "margin20": 827.68,
+        "net20": 773.485,
+        "margin40": 893.63,
+        "net40": 641.835,
+        "first": 8,
+        "own": 1747.177,
+        "enemy": 1105.342
+      },
+      {
+        "group": "transport",
+        "key": [
+          572563528,
+          0,
+          "G4"
+        ],
+        "t": 202,
+        "arm": "core",
+        "margin10": 1299.07,
+        "net10": 1240.068,
+        "margin20": 2236.2,
+        "net20": 2114.861,
+        "margin40": 1928.25,
+        "net40": 1997.76,
+        "first": 5,
+        "own": 2452.921,
+        "enemy": 455.161
+      },
+      {
+        "group": "transport",
+        "key": [
+          571799496,
+          1,
+          "G4"
+        ],
+        "t": 156,
+        "arm": "core",
+        "margin10": 191.63,
+        "net10": 308.194,
+        "margin20": 51.45,
+        "net20": 210.889,
+        "margin40": -899.93,
+        "net40": -591.392,
+        "first": 2,
+        "own": 738.248,
+        "enemy": 1329.64
+      },
+      {
+        "group": "transport",
+        "key": [
+          609771419,
+          1,
+          "G4"
+        ],
+        "t": 152,
+        "arm": "core",
+        "margin10": -440.69,
+        "net10": -469.96,
+        "margin20": -568.78,
+        "net20": -743.041,
+        "margin40": -498.58,
+        "net40": -660.626,
+        "first": 29,
+        "own": 564.174,
+        "enemy": 1224.8
+      },
+      {
+        "group": "transport",
+        "key": [
+          1244563892,
+          0,
+          "G6"
+        ],
+        "t": 107,
+        "arm": "core",
+        "margin10": -272.33,
+        "net10": -321.184,
+        "margin20": 26.02,
+        "net20": -9.872,
+        "margin40": 33.11,
+        "net40": -230.512,
+        "first": 6,
+        "own": 1446.722,
+        "enemy": 1677.234
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          0,
+          "G6"
+        ],
+        "t": 214,
+        "arm": "core",
+        "margin10": -117.06,
+        "net10": -188.683,
+        "margin20": -303.88,
+        "net20": -12.345,
+        "margin40": 977.43,
+        "net40": 1157.872,
+        "first": 8,
+        "own": 2109.47,
+        "enemy": 951.597
+      },
+      {
+        "group": "transport",
+        "key": [
+          828849284,
+          1,
+          "G6"
+        ],
+        "t": 187,
+        "arm": "core",
+        "margin10": 245.68,
+        "net10": 174.41,
+        "margin20": 313.38,
+        "net20": 183.811,
+        "margin40": -266.16,
+        "net40": -428.585,
+        "first": 7,
+        "own": 994.251,
+        "enemy": 1422.837
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          1,
+          "G6"
+        ],
+        "t": 130,
+        "arm": "core",
+        "margin10": 158.23,
+        "net10": -1.295,
+        "margin20": 351.75,
+        "net20": 129.251,
+        "margin40": 658.06,
+        "net40": 525.559,
+        "first": 7,
+        "own": 1253.038,
+        "enemy": 727.479
+      },
+      {
+        "group": "pressure",
+        "key": [
+          686180128,
+          0,
+          "G4"
+        ],
+        "t": 108,
+        "arm": "core",
+        "margin10": 77.69,
+        "net10": 198.381,
+        "margin20": 203.33,
+        "net20": 296.735,
+        "margin40": 17.14,
+        "net40": 142.14,
+        "first": 7,
+        "own": 1522.52,
+        "enemy": 1380.379
+      },
+      {
+        "group": "pressure",
+        "key": [
+          345107546,
+          0,
+          "G4"
+        ],
+        "t": 189,
+        "arm": "core",
+        "margin10": -415.47,
+        "net10": -379.071,
+        "margin20": -143.73,
+        "net20": -89.29,
+        "margin40": 203.53,
+        "net40": 245.871,
+        "first": 11,
+        "own": 1191.146,
+        "enemy": 945.275
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1977009026,
+          1,
+          "G4"
+        ],
+        "t": 126,
+        "arm": "core",
+        "margin10": -220.17,
+        "net10": -259.638,
+        "margin20": -924.82,
+        "net20": -986.232,
+        "margin40": -508.93,
+        "net40": -664.577,
+        "first": 20,
+        "own": 835.294,
+        "enemy": 1499.871
+      },
+      {
+        "group": "pressure",
+        "key": [
+          287408754,
+          1,
+          "G4"
+        ],
+        "t": 115,
+        "arm": "core",
+        "margin10": 101.28,
+        "net10": 126.447,
+        "margin20": -222.7,
+        "net20": -149.159,
+        "margin40": 507.16,
+        "net40": 459.748,
+        "first": 3,
+        "own": 1676.63,
+        "enemy": 1216.882
+      },
+      {
+        "group": "pressure",
+        "key": [
+          609771419,
+          0,
+          "G6"
+        ],
+        "t": 164,
+        "arm": "core",
+        "margin10": 287.12,
+        "net10": 358.937,
+        "margin20": 193.79,
+        "net20": 212.632,
+        "margin40": 3.5,
+        "net40": -290.211,
+        "first": 2,
+        "own": 1424.842,
+        "enemy": 1715.053
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1984677815,
+          0,
+          "G6"
+        ],
+        "t": 188,
+        "arm": "core",
+        "margin10": -140.05,
+        "net10": -204.623,
+        "margin20": -35.05,
+        "net20": -140.177,
+        "margin40": 280.81,
+        "net40": 64.201,
+        "first": 9,
+        "own": 1036.386,
+        "enemy": 972.185
+      },
+      {
+        "group": "pressure",
+        "key": [
+          572563528,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "core",
+        "margin10": -117.01,
+        "net10": -164.671,
+        "margin20": -486.8,
+        "net20": -513.673,
+        "margin40": 403.6,
+        "net40": 498.246,
+        "first": 9,
+        "own": 1459.739,
+        "enemy": 961.493
+      },
+      {
+        "group": "pressure",
+        "key": [
+          244968177,
+          1,
+          "G6"
+        ],
+        "t": 152,
+        "arm": "core",
+        "margin10": -378.82,
+        "net10": -531.151,
+        "margin20": -606.14,
+        "net20": -1026.796,
+        "margin40": -645.08,
+        "net40": -1067.407,
+        "first": 24,
+        "own": 514.585,
+        "enemy": 1581.992
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G4"
+        ],
+        "t": 127,
+        "arm": "core",
+        "margin10": -134.38,
+        "net10": -74.631,
+        "margin20": -374.48,
+        "net20": -111.012,
+        "margin40": -253.23,
+        "net40": -153.858,
+        "first": 5,
+        "own": 756.932,
+        "enemy": 910.789
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G4"
+        ],
+        "t": 176,
+        "arm": "core",
+        "margin10": 93.91,
+        "net10": 64.225,
+        "margin20": 701.47,
+        "net20": 606.314,
+        "margin40": 901.53,
+        "net40": 969.38,
+        "first": 2,
+        "own": 1717.74,
+        "enemy": 748.36
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G4"
+        ],
+        "t": 144,
+        "arm": "core",
+        "margin10": -5.01,
+        "net10": -130.161,
+        "margin20": 207.0,
+        "net20": 172.609,
+        "margin40": 644.14,
+        "net40": 555.91,
+        "first": 5,
+        "own": 1630.092,
+        "enemy": 1074.182
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1244563892,
+          1,
+          "G4"
+        ],
+        "t": 162,
+        "arm": "core",
+        "margin10": 234.61,
+        "net10": 242.055,
+        "margin20": 43.62,
+        "net20": 33.767,
+        "margin40": -23.84,
+        "net40": -24.48,
+        "first": 6,
+        "own": 978.626,
+        "enemy": 1003.106
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G6"
+        ],
+        "t": 127,
+        "arm": "core",
+        "margin10": -367.08,
+        "net10": -377.941,
+        "margin20": -370.32,
+        "net20": -564.197,
+        "margin40": 34.32,
+        "net40": -375.409,
+        "first": 1,
+        "own": 844.199,
+        "enemy": 1219.608
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "core",
+        "margin10": -132.29,
+        "net10": -221.367,
+        "margin20": -223.53,
+        "net20": -219.365,
+        "margin40": -413.49,
+        "net40": -412.151,
+        "first": 5,
+        "own": 949.764,
+        "enemy": 1361.916
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          1,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "core",
+        "margin10": -188.68,
+        "net10": -176.27,
+        "margin20": 49.17,
+        "net20": 141.487,
+        "margin40": -58.49,
+        "net40": 81.305,
+        "first": 15,
+        "own": 927.95,
+        "enemy": 846.645
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "core",
+        "margin10": -4.04,
+        "net10": 26.376,
+        "margin20": 497.54,
+        "net20": 452.1,
+        "margin40": 699.07,
+        "net40": 399.062,
+        "first": 1,
+        "own": 1200.245,
+        "enemy": 801.184
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 58,
+        "arm": "core",
+        "margin10": -106.34,
+        "net10": -137.664,
+        "margin20": -435.78,
+        "net20": -137.664,
+        "margin40": -1026.89,
+        "net40": -437.44,
+        "first": 9,
+        "own": 784.405,
+        "enemy": 1221.844
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 63,
+        "arm": "core",
+        "margin10": -1.52,
+        "net10": 20.945,
+        "margin20": -320.68,
+        "net20": -77.549,
+        "margin40": -1247.77,
+        "net40": -603.923,
+        "first": 7,
+        "own": 389.582,
+        "enemy": 993.506
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 66,
+        "arm": "core",
+        "margin10": -272.33,
+        "net10": 0.0,
+        "margin20": -480.52,
+        "net20": -96.114,
+        "margin40": -1694.26,
+        "net40": -1201.187,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 1201.187
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 100,
+        "arm": "core",
+        "margin10": -384.56,
+        "net10": -305.476,
+        "margin20": -763.42,
+        "net20": -513.25,
+        "margin40": -1926.71,
+        "net40": -976.22,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 976.22
+      }
+    ],
+    "unified": [
+      {
+        "group": "liquidity",
+        "key": [
+          1244563892,
+          0,
+          "G4"
+        ],
+        "t": 26,
+        "arm": "unified",
+        "margin10": -117.43,
+        "net10": 43.692,
+        "margin20": -117.48,
+        "net20": -50.151,
+        "margin40": -149.17,
+        "net40": 5.921,
+        "first": 1,
+        "own": 591.657,
+        "enemy": 585.735
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G4"
+        ],
+        "t": 31,
+        "arm": "unified",
+        "margin10": -112.63,
+        "net10": 35.241,
+        "margin20": -346.5,
+        "net20": 82.375,
+        "margin40": -261.62,
+        "net40": 234.592,
+        "first": 3,
+        "own": 1066.403,
+        "enemy": 831.811
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          137764361,
+          1,
+          "G4"
+        ],
+        "t": 61,
+        "arm": "unified",
+        "margin10": 43.7,
+        "net10": -51.579,
+        "margin20": -274.56,
+        "net20": -372.762,
+        "margin40": 65.19,
+        "net40": -319.932,
+        "first": 8,
+        "own": 782.544,
+        "enemy": 1102.476
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          244968177,
+          1,
+          "G4"
+        ],
+        "t": 41,
+        "arm": "unified",
+        "margin10": -3.15,
+        "net10": 173.78,
+        "margin20": -204.37,
+        "net20": -103.388,
+        "margin40": -108.63,
+        "net40": 130.168,
+        "first": 1,
+        "own": 867.339,
+        "enemy": 737.171
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          287408754,
+          0,
+          "G6"
+        ],
+        "t": 33,
+        "arm": "unified",
+        "margin10": -219.53,
+        "net10": -148.866,
+        "margin20": 44.16,
+        "net20": 65.281,
+        "margin40": -314.13,
+        "net40": -4.695,
+        "first": 1,
+        "own": 927.831,
+        "enemy": 932.526
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          1698656094,
+          0,
+          "G6"
+        ],
+        "t": 26,
+        "arm": "unified",
+        "margin10": 60.06,
+        "net10": 109.291,
+        "margin20": 78.91,
+        "net20": 136.928,
+        "margin40": -497.23,
+        "net40": -103.146,
+        "first": 2,
+        "own": 644.111,
+        "enemy": 747.257
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          609771419,
+          1,
+          "G6"
+        ],
+        "t": 48,
+        "arm": "unified",
+        "margin10": -173.48,
+        "net10": -157.961,
+        "margin20": 26.22,
+        "net20": -58.754,
+        "margin40": -226.86,
+        "net40": -504.349,
+        "first": 2,
+        "own": 939.585,
+        "enemy": 1443.933
+      },
+      {
+        "group": "liquidity",
+        "key": [
+          571799496,
+          1,
+          "G6"
+        ],
+        "t": 53,
+        "arm": "unified",
+        "margin10": -60.96,
+        "net10": 64.014,
+        "margin20": 388.26,
+        "net20": 547.535,
+        "margin40": -4.76,
+        "net40": 512.683,
+        "first": 1,
+        "own": 1229.54,
+        "enemy": 716.857
+      },
+      {
+        "group": "transport",
+        "key": [
+          1698656094,
+          0,
+          "G4"
+        ],
+        "t": 187,
+        "arm": "unified",
+        "margin10": -196.75,
+        "net10": -228.384,
+        "margin20": 827.68,
+        "net20": 773.485,
+        "margin40": 893.63,
+        "net40": 641.835,
+        "first": 8,
+        "own": 1747.177,
+        "enemy": 1105.342
+      },
+      {
+        "group": "transport",
+        "key": [
+          572563528,
+          0,
+          "G4"
+        ],
+        "t": 202,
+        "arm": "unified",
+        "margin10": 1299.07,
+        "net10": 1240.068,
+        "margin20": 2236.2,
+        "net20": 2114.861,
+        "margin40": 1928.25,
+        "net40": 1997.76,
+        "first": 5,
+        "own": 2452.921,
+        "enemy": 455.161
+      },
+      {
+        "group": "transport",
+        "key": [
+          571799496,
+          1,
+          "G4"
+        ],
+        "t": 156,
+        "arm": "unified",
+        "margin10": 191.63,
+        "net10": 308.194,
+        "margin20": -55.31,
+        "net20": 210.889,
+        "margin40": -547.71,
+        "net40": -320.959,
+        "first": 2,
+        "own": 1231.543,
+        "enemy": 1552.501
+      },
+      {
+        "group": "transport",
+        "key": [
+          609771419,
+          1,
+          "G4"
+        ],
+        "t": 152,
+        "arm": "unified",
+        "margin10": -440.69,
+        "net10": -469.96,
+        "margin20": -666.52,
+        "net20": -743.041,
+        "margin40": -120.28,
+        "net40": -225.543,
+        "first": 29,
+        "own": 840.74,
+        "enemy": 1066.284
+      },
+      {
+        "group": "transport",
+        "key": [
+          1244563892,
+          0,
+          "G6"
+        ],
+        "t": 107,
+        "arm": "unified",
+        "margin10": -316.93,
+        "net10": -321.184,
+        "margin20": 156.33,
+        "net20": 18.123,
+        "margin40": 1277.55,
+        "net40": 863.049,
+        "first": 6,
+        "own": 2237.689,
+        "enemy": 1374.64
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          0,
+          "G6"
+        ],
+        "t": 214,
+        "arm": "unified",
+        "margin10": -157.72,
+        "net10": -188.683,
+        "margin20": 719.98,
+        "net20": 715.029,
+        "margin40": 433.18,
+        "net40": 455.941,
+        "first": 8,
+        "own": 1436.598,
+        "enemy": 980.657
+      },
+      {
+        "group": "transport",
+        "key": [
+          828849284,
+          1,
+          "G6"
+        ],
+        "t": 187,
+        "arm": "unified",
+        "margin10": 245.68,
+        "net10": 174.41,
+        "margin20": 355.1,
+        "net20": 289.837,
+        "margin40": 484.09,
+        "net40": 308.985,
+        "first": 7,
+        "own": 1463.615,
+        "enemy": 1154.629
+      },
+      {
+        "group": "transport",
+        "key": [
+          1195451501,
+          1,
+          "G6"
+        ],
+        "t": 130,
+        "arm": "unified",
+        "margin10": 158.23,
+        "net10": -1.295,
+        "margin20": 25.89,
+        "net20": -199.851,
+        "margin40": -149.94,
+        "net40": -239.694,
+        "first": 7,
+        "own": 518.909,
+        "enemy": 758.603
+      },
+      {
+        "group": "pressure",
+        "key": [
+          686180128,
+          0,
+          "G4"
+        ],
+        "t": 108,
+        "arm": "unified",
+        "margin10": 77.69,
+        "net10": 198.381,
+        "margin20": 203.33,
+        "net20": 296.735,
+        "margin40": 17.14,
+        "net40": 142.14,
+        "first": 7,
+        "own": 1522.52,
+        "enemy": 1380.379
+      },
+      {
+        "group": "pressure",
+        "key": [
+          345107546,
+          0,
+          "G4"
+        ],
+        "t": 189,
+        "arm": "unified",
+        "margin10": -415.47,
+        "net10": -379.071,
+        "margin20": -143.73,
+        "net20": -89.29,
+        "margin40": 203.53,
+        "net40": 245.871,
+        "first": 11,
+        "own": 1191.146,
+        "enemy": 945.275
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1977009026,
+          1,
+          "G4"
+        ],
+        "t": 126,
+        "arm": "unified",
+        "margin10": -220.17,
+        "net10": -259.638,
+        "margin20": -924.82,
+        "net20": -986.232,
+        "margin40": -508.93,
+        "net40": -664.577,
+        "first": 20,
+        "own": 835.294,
+        "enemy": 1499.871
+      },
+      {
+        "group": "pressure",
+        "key": [
+          287408754,
+          1,
+          "G4"
+        ],
+        "t": 115,
+        "arm": "unified",
+        "margin10": 101.28,
+        "net10": 126.447,
+        "margin20": -222.7,
+        "net20": -149.159,
+        "margin40": 507.16,
+        "net40": 459.748,
+        "first": 3,
+        "own": 1676.63,
+        "enemy": 1216.882
+      },
+      {
+        "group": "pressure",
+        "key": [
+          609771419,
+          0,
+          "G6"
+        ],
+        "t": 164,
+        "arm": "unified",
+        "margin10": 287.12,
+        "net10": 358.937,
+        "margin20": 193.79,
+        "net20": 212.632,
+        "margin40": 3.5,
+        "net40": -290.211,
+        "first": 2,
+        "own": 1424.842,
+        "enemy": 1715.053
+      },
+      {
+        "group": "pressure",
+        "key": [
+          1984677815,
+          0,
+          "G6"
+        ],
+        "t": 188,
+        "arm": "unified",
+        "margin10": -140.05,
+        "net10": -204.623,
+        "margin20": -35.05,
+        "net20": -140.177,
+        "margin40": 280.81,
+        "net40": 64.201,
+        "first": 9,
+        "own": 1036.386,
+        "enemy": 972.185
+      },
+      {
+        "group": "pressure",
+        "key": [
+          572563528,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "unified",
+        "margin10": -117.01,
+        "net10": -164.671,
+        "margin20": -486.8,
+        "net20": -513.673,
+        "margin40": 403.6,
+        "net40": 498.246,
+        "first": 9,
+        "own": 1459.739,
+        "enemy": 961.493
+      },
+      {
+        "group": "pressure",
+        "key": [
+          244968177,
+          1,
+          "G6"
+        ],
+        "t": 152,
+        "arm": "unified",
+        "margin10": -378.82,
+        "net10": -531.151,
+        "margin20": -606.14,
+        "net20": -1026.796,
+        "margin40": -645.08,
+        "net40": -1067.407,
+        "first": 24,
+        "own": 514.585,
+        "enemy": 1581.992
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G4"
+        ],
+        "t": 127,
+        "arm": "unified",
+        "margin10": -134.38,
+        "net10": -74.631,
+        "margin20": -374.48,
+        "net20": -111.012,
+        "margin40": -253.23,
+        "net40": -153.858,
+        "first": 5,
+        "own": 756.932,
+        "enemy": 910.789
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G4"
+        ],
+        "t": 176,
+        "arm": "unified",
+        "margin10": 295.63,
+        "net10": 322.619,
+        "margin20": 304.58,
+        "net20": 332.187,
+        "margin40": 525.42,
+        "net40": 478.217,
+        "first": 2,
+        "own": 1692.958,
+        "enemy": 1214.741
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G4"
+        ],
+        "t": 144,
+        "arm": "unified",
+        "margin10": -5.01,
+        "net10": -130.161,
+        "margin20": 207.0,
+        "net20": 172.609,
+        "margin40": 644.14,
+        "net40": 555.91,
+        "first": 5,
+        "own": 1630.092,
+        "enemy": 1074.182
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1244563892,
+          1,
+          "G4"
+        ],
+        "t": 162,
+        "arm": "unified",
+        "margin10": 234.61,
+        "net10": 242.055,
+        "margin20": 43.62,
+        "net20": 33.767,
+        "margin40": -23.84,
+        "net40": -24.48,
+        "first": 6,
+        "own": 978.626,
+        "enemy": 1003.106
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          244968177,
+          0,
+          "G6"
+        ],
+        "t": 127,
+        "arm": "unified",
+        "margin10": -367.08,
+        "net10": -377.941,
+        "margin20": -370.32,
+        "net20": -564.197,
+        "margin40": 34.32,
+        "net40": -375.409,
+        "first": 1,
+        "own": 844.199,
+        "enemy": 1219.608
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          0,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "unified",
+        "margin10": -132.29,
+        "net10": -221.367,
+        "margin20": -223.53,
+        "net20": -219.365,
+        "margin40": -413.49,
+        "net40": -412.151,
+        "first": 5,
+        "own": 949.764,
+        "enemy": 1361.916
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1977009026,
+          1,
+          "G6"
+        ],
+        "t": 176,
+        "arm": "unified",
+        "margin10": -188.68,
+        "net10": -176.27,
+        "margin20": 49.17,
+        "net20": 141.487,
+        "margin40": -58.49,
+        "net40": 81.305,
+        "first": 15,
+        "own": 927.95,
+        "enemy": 846.645
+      },
+      {
+        "group": "ordinary",
+        "key": [
+          1044794594,
+          1,
+          "G6"
+        ],
+        "t": 144,
+        "arm": "unified",
+        "margin10": -4.04,
+        "net10": 26.376,
+        "margin20": 497.54,
+        "net20": 452.1,
+        "margin40": 699.07,
+        "net40": 399.062,
+        "first": 1,
+        "own": 1200.245,
+        "enemy": 801.184
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 58,
+        "arm": "unified",
+        "margin10": -106.34,
+        "net10": -137.664,
+        "margin20": -535.61,
+        "net20": -250.406,
+        "margin40": -1208.67,
+        "net40": -828.894,
+        "first": 9,
+        "own": 5.045,
+        "enemy": 833.94
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 63,
+        "arm": "unified",
+        "margin10": -1.52,
+        "net10": 20.945,
+        "margin20": -320.68,
+        "net20": -77.549,
+        "margin40": -1255.24,
+        "net40": -603.923,
+        "first": 7,
+        "own": 389.582,
+        "enemy": 993.506
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 66,
+        "arm": "unified",
+        "margin10": -272.33,
+        "net10": 0.0,
+        "margin20": -480.52,
+        "net20": -96.114,
+        "margin40": -1694.26,
+        "net40": -1201.187,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 1201.187
+      },
+      {
+        "group": "crisis",
+        "key": [
+          856971161,
+          0,
+          "G4"
+        ],
+        "t": 100,
+        "arm": "unified",
+        "margin10": -439.38,
+        "net10": -289.318,
+        "margin20": -650.4,
+        "net20": -507.949,
+        "margin40": -1365.84,
+        "net40": -808.994,
+        "first": 41,
+        "own": 0.0,
+        "enemy": 808.994
+      }
+    ]
+  }
+}
