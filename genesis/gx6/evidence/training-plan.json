@@ -1,0 +1,40 @@
+{
+  "device": "mps",
+  "fallback": false,
+  "seed": 629178,
+  "epochs": 12,
+  "batch": 256,
+  "lr": 0.00032,
+  "lr_end": 3e-05,
+  "optimizer": "AdamW",
+  "wd": 0.001,
+  "horizons": [
+    60,
+    120,
+    "terminal"
+  ],
+  "gain_weights": [
+    0.2,
+    0.35,
+    0.45
+  ],
+  "objective": "0.50 smooth L1 future gain + 0.30 smooth L1 final spread + 0.20 win BCE + teacher anchor",
+  "pick": "minimum validation composite among fine-tuned epochs; blind game test after choice",
+  "update": [
+    "v_conv.weight",
+    "v_conv.bias",
+    "v_fc1.weight",
+    "v_fc1.bias",
+    "v_fc2.weight",
+    "v_fc2.bias",
+    "cd_fc1.weight",
+    "cd_fc1.bias",
+    "cd_fc2.weight",
+    "cd_fc2.bias"
+  ],
+  "frozen": "X4-E policy, shared encoders, belief, decoder, search, clocks, leaf formula",
+  "base": "826c0d82ea3da9c9eec1005b8bf44645606473d03c16dae07c0f566dc83e0aa2",
+  "manifest": "11f71a90c0b621c09f9e65efa1806468c0350527b22851845df4b53e7e05100e",
+  "encoding": "076ad3ef610bba171ff25cdbff7e76d687b99bcb5de317ab31f503072b650437",
+  "script": "0cf79190f70738a791eb73f29c4e5fdef1cd3321639e8c6d8b4bc7db3bfd6e2b"
+}

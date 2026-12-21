@@ -1,0 +1,138 @@
+{
+  "snapshot": "https://github.com/JUZI1/carbon-league-replays",
+  "commit": "dbf8d81f00122193a5460fd4e42788765f8c3c39",
+  "index": "d53d8a29b01321ffc9e480715190fc8281a0577c1c1f4b2c72b6fd85906f22ab",
+  "leaderboard": "https://117.72.210.134/api/leaderboard",
+  "board_sha": "405fe5dee52c4abb779059f53469e8bd54d1bb633fbe10e62b24381236a9153f",
+  "captured": "2026-12-21T22:52:04+08:00",
+  "top": [
+    {
+      "id": "439bfeacde3d9d5239aa0e408e97c501",
+      "board_rank": 1,
+      "games": 56,
+      "wins": 55,
+      "name": "Yig-v2"
+    },
+    {
+      "id": "82ae7be8699343d452278b48b51ad8d0",
+      "board_rank": 2,
+      "games": 72,
+      "wins": 53,
+      "name": "天玑11500"
+    },
+    {
+      "id": "156ccfb34e509fda4a639af55987e737",
+      "board_rank": 3,
+      "games": 74,
+      "wins": 50,
+      "name": "昆仑潮汐"
+    },
+    {
+      "id": "e53bdfb1dbff29ed04c8fb3797923b7e",
+      "board_rank": 4,
+      "games": 72,
+      "wins": 52,
+      "name": "天玑12000"
+    },
+    {
+      "id": "fde5a58cea402f9ee9c88787fb179f42",
+      "board_rank": 5,
+      "games": 56,
+      "wins": 41,
+      "name": "昆仑听潮"
+    },
+    {
+      "id": "874b5f4558efb3ae44933a663f87d263",
+      "board_rank": 6,
+      "games": 187,
+      "wins": 97,
+      "name": "Hakimi-Robber-IX"
+    },
+    {
+      "id": "70be427eb5a0eb067a4a66aed26d73a4",
+      "board_rank": 7,
+      "games": 17,
+      "wins": 16,
+      "name": "小保底-KunlunTide2-1221-645a"
+    },
+    {
+      "id": "15b202147a473d162d7e192b279de4a5",
+      "board_rank": 8,
+      "games": 55,
+      "wins": 31,
+      "name": ".豆神 v3"
+    },
+    {
+      "id": "b5dd87fccdacd57027c5666b5abb2352",
+      "board_rank": 9,
+      "games": 57,
+      "wins": 38,
+      "name": "astra6.3-CarbonZero-4"
+    },
+    {
+      "id": "050fe5259dbc63ba68d69469a0ff55d5",
+      "board_rank": 10,
+      "games": 197,
+      "wins": 118,
+      "name": "应龙"
+    }
+  ],
+  "matches": 172,
+  "excluded": {
+    "short": 13,
+    "internal": 11
+  },
+  "partitions": {
+    "train": {
+      "games": 104,
+      "maps": 104,
+      "states": 61984,
+      "by_rank": {
+        "1": 35,
+        "2": 8,
+        "3": 7,
+        "4": 10,
+        "5": 33,
+        "6": 2,
+        "7": 7,
+        "8": 19,
+        "9": 16,
+        "10": 5
+      }
+    },
+    "valid": {
+      "games": 22,
+      "maps": 22,
+      "states": 13112,
+      "by_rank": {
+        "1": 7,
+        "2": 2,
+        "3": 1,
+        "4": 2,
+        "5": 7,
+        "6": 3,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2
+      }
+    },
+    "test": {
+      "games": 22,
+      "maps": 22,
+      "states": 13112,
+      "by_rank": {
+        "1": 7,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 7,
+        "6": 2,
+        "7": 3,
+        "8": 5,
+        "9": 3
+      }
+    }
+  },
+  "split_seed": 612221
+}

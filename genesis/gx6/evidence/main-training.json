@@ -1,0 +1,658 @@
+{
+  "device": "mps:0",
+  "torch": "2.5.1",
+  "fallback": false,
+  "seconds": 74.21,
+  "steps": 2916,
+  "parameters": 21155,
+  "calibration": {
+    "gain_scale": 283.6068452413881,
+    "spread_scale": 3000,
+    "slope": 283.6068452413881
+  },
+  "parent_valid": {
+    "loss": 1.183248,
+    "gain_mae": 892.549,
+    "spread_mae": 0.39353,
+    "brier": 0.168207,
+    "win_accuracy": 0.75076
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": 1.0001789,
+      "validation": {
+        "loss": 1.046075,
+        "gain_mae": 863.106,
+        "spread_mae": 0.25915,
+        "brier": 0.162627,
+        "win_accuracy": 0.75229
+      }
+    },
+    {
+      "epoch": 2,
+      "train": 0.9696054,
+      "validation": {
+        "loss": 1.022866,
+        "gain_mae": 851.113,
+        "spread_mae": 0.25742,
+        "brier": 0.162204,
+        "win_accuracy": 0.75206
+      }
+    },
+    {
+      "epoch": 3,
+      "train": 0.9584153,
+      "validation": {
+        "loss": 1.0152555,
+        "gain_mae": 848.36,
+        "spread_mae": 0.25515,
+        "brier": 0.162647,
+        "win_accuracy": 0.75282
+      }
+    },
+    {
+      "epoch": 4,
+      "train": 0.9513505,
+      "validation": {
+        "loss": 1.0134367,
+        "gain_mae": 844.674,
+        "spread_mae": 0.2565,
+        "brier": 0.162702,
+        "win_accuracy": 0.75191
+      }
+    },
+    {
+      "epoch": 5,
+      "train": 0.9453958,
+      "validation": {
+        "loss": 1.0106845,
+        "gain_mae": 843.768,
+        "spread_mae": 0.25767,
+        "brier": 0.162933,
+        "win_accuracy": 0.7513
+      }
+    },
+    {
+      "epoch": 6,
+      "train": 0.9422725,
+      "validation": {
+        "loss": 1.0095165,
+        "gain_mae": 843.585,
+        "spread_mae": 0.25797,
+        "brier": 0.163107,
+        "win_accuracy": 0.75153
+      }
+    },
+    {
+      "epoch": 7,
+      "train": 0.938525,
+      "validation": {
+        "loss": 1.0117525,
+        "gain_mae": 843.782,
+        "spread_mae": 0.25882,
+        "brier": 0.162975,
+        "win_accuracy": 0.75084
+      }
+    },
+    {
+      "epoch": 8,
+      "train": 0.9353451,
+      "validation": {
+        "loss": 1.007826,
+        "gain_mae": 843.52,
+        "spread_mae": 0.2548,
+        "brier": 0.163008,
+        "win_accuracy": 0.75114
+      }
+    },
+    {
+      "epoch": 9,
+      "train": 0.9334561,
+      "validation": {
+        "loss": 1.0062485,
+        "gain_mae": 841.948,
+        "spread_mae": 0.2573,
+        "brier": 0.16315,
+        "win_accuracy": 0.75069
+      }
+    },
+    {
+      "epoch": 10,
+      "train": 0.932163,
+      "validation": {
+        "loss": 1.0069072,
+        "gain_mae": 841.762,
+        "spread_mae": 0.25811,
+        "brier": 0.163106,
+        "win_accuracy": 0.75175
+      }
+    },
+    {
+      "epoch": 11,
+      "train": 0.9309538,
+      "validation": {
+        "loss": 1.0071306,
+        "gain_mae": 841.868,
+        "spread_mae": 0.25783,
+        "brier": 0.163203,
+        "win_accuracy": 0.75145
+      }
+    },
+    {
+      "epoch": 12,
+      "train": 0.929799,
+      "validation": {
+        "loss": 1.0071884,
+        "gain_mae": 841.857,
+        "spread_mae": 0.25781,
+        "brier": 0.16325,
+        "win_accuracy": 0.75114
+      }
+    }
+  ],
+  "chosen": {
+    "epoch": 9,
+    "train": 0.9334561,
+    "validation": {
+      "loss": 1.0062485,
+      "gain_mae": 841.948,
+      "spread_mae": 0.2573,
+      "brier": 0.16315,
+      "win_accuracy": 0.75069
+    }
+  },
+  "test": {
+    "all": {
+      "states": 13112,
+      "games": 22,
+      "before": {
+        "loss": 1.1120158,
+        "gain_mae": 733.476,
+        "spread_mae": 0.43201,
+        "brier": 0.151046,
+        "win_accuracy": 0.77753
+      },
+      "after": {
+        "loss": 0.9694303,
+        "gain_mae": 699.475,
+        "spread_mae": 0.26167,
+        "brier": 0.152575,
+        "win_accuracy": 0.768
+      }
+    },
+    "Yig": {
+      "states": 4172,
+      "games": 7,
+      "before": {
+        "loss": 0.9682346,
+        "gain_mae": 638.336,
+        "spread_mae": 0.45058,
+        "brier": 0.110294,
+        "win_accuracy": 0.82598
+      },
+      "after": {
+        "loss": 0.8330061,
+        "gain_mae": 638.936,
+        "spread_mae": 0.2541,
+        "brier": 0.116782,
+        "win_accuracy": 0.81088
+      }
+    },
+    "opening": {
+      "states": 4400,
+      "games": 22,
+      "before": {
+        "loss": 1.2800248,
+        "gain_mae": 956.02,
+        "spread_mae": 0.52101,
+        "brier": 0.221873,
+        "win_accuracy": 0.6525
+      },
+      "after": {
+        "loss": 1.208946,
+        "gain_mae": 954.966,
+        "spread_mae": 0.36728,
+        "brier": 0.221993,
+        "win_accuracy": 0.64114
+      }
+    },
+    "middle": {
+      "states": 6600,
+      "games": 22,
+      "before": {
+        "loss": 1.0707935,
+        "gain_mae": 654.425,
+        "spread_mae": 0.41487,
+        "brier": 0.128857,
+        "win_accuracy": 0.81621
+      },
+      "after": {
+        "loss": 0.9475623,
+        "gain_mae": 644.78,
+        "spread_mae": 0.23481,
+        "brier": 0.132073,
+        "win_accuracy": 0.80439
+      }
+    },
+    "closing": {
+      "states": 2112,
+      "games": 22,
+      "before": {
+        "loss": 0.8908156,
+        "gain_mae": 516.874,
+        "spread_mae": 0.30017,
+        "brier": 0.072827,
+        "win_accuracy": 0.91714
+      },
+      "after": {
+        "loss": 0.5387769,
+        "gain_mae": 338.126,
+        "spread_mae": 0.12558,
+        "brier": 0.072026,
+        "win_accuracy": 0.91856
+      }
+    }
+  },
+  "games": [
+    {
+      "id": "dacea397f043a956b4548e749c90f1af",
+      "game": 1,
+      "before": {
+        "loss": 0.7817236,
+        "gain_mae": 474.077,
+        "spread_mae": 0.21199,
+        "brier": 0.083279,
+        "win_accuracy": 0.85067
+      },
+      "after": {
+        "loss": 0.6435355,
+        "gain_mae": 400.336,
+        "spread_mae": 0.14592,
+        "brier": 0.081398,
+        "win_accuracy": 0.85906
+      }
+    },
+    {
+      "id": "9a1552aed4c86f536c79f8715647f8fb",
+      "game": 1,
+      "before": {
+        "loss": 0.7406292,
+        "gain_mae": 467.49,
+        "spread_mae": 0.23958,
+        "brier": 0.029462,
+        "win_accuracy": 0.97483
+      },
+      "after": {
+        "loss": 0.5903292,
+        "gain_mae": 394.257,
+        "spread_mae": 0.1238,
+        "brier": 0.024632,
+        "win_accuracy": 0.9849
+      }
+    },
+    {
+      "id": "0710e5a2d1d18e78d2dc01dbf60d4cd9",
+      "game": 1,
+      "before": {
+        "loss": 1.391318,
+        "gain_mae": 674.729,
+        "spread_mae": 0.2801,
+        "brier": 0.464795,
+        "win_accuracy": 0.38591
+      },
+      "after": {
+        "loss": 1.2784023,
+        "gain_mae": 617.713,
+        "spread_mae": 0.22594,
+        "brier": 0.480546,
+        "win_accuracy": 0.34396
+      }
+    },
+    {
+      "id": "ebfe9b088b81c98def76b55487843cb9",
+      "game": 1,
+      "before": {
+        "loss": 1.2772869,
+        "gain_mae": 736.626,
+        "spread_mae": 0.3204,
+        "brier": 0.141568,
+        "win_accuracy": 0.7802
+      },
+      "after": {
+        "loss": 1.1704497,
+        "gain_mae": 679.335,
+        "spread_mae": 0.29823,
+        "brier": 0.136179,
+        "win_accuracy": 0.76846
+      }
+    },
+    {
+      "id": "8785a9d0866dca69f165b0948053c99e",
+      "game": 1,
+      "before": {
+        "loss": 1.1703478,
+        "gain_mae": 1812.765,
+        "spread_mae": 1.02838,
+        "brier": 0.054456,
+        "win_accuracy": 0.9245
+      },
+      "after": {
+        "loss": 0.616354,
+        "gain_mae": 1685.843,
+        "spread_mae": 0.37913,
+        "brier": 0.038365,
+        "win_accuracy": 0.9547
+      }
+    },
+    {
+      "id": "485a77516733186c16f30cf816865796",
+      "game": 1,
+      "before": {
+        "loss": 1.3853904,
+        "gain_mae": 792.417,
+        "spread_mae": 0.31458,
+        "brier": 0.144667,
+        "win_accuracy": 0.79195
+      },
+      "after": {
+        "loss": 1.3069342,
+        "gain_mae": 743.222,
+        "spread_mae": 0.30871,
+        "brier": 0.15889,
+        "win_accuracy": 0.76846
+      }
+    },
+    {
+      "id": "edc9b833c70c3384562daabe09f099d2",
+      "game": 1,
+      "before": {
+        "loss": 1.2239531,
+        "gain_mae": 668.404,
+        "spread_mae": 0.34058,
+        "brier": 0.191427,
+        "win_accuracy": 0.72315
+      },
+      "after": {
+        "loss": 1.0753092,
+        "gain_mae": 606.561,
+        "spread_mae": 0.25061,
+        "brier": 0.173181,
+        "win_accuracy": 0.75336
+      }
+    },
+    {
+      "id": "9afa0a5ee4405fcb83fe020a02428341",
+      "game": 1,
+      "before": {
+        "loss": 1.5835326,
+        "gain_mae": 664.519,
+        "spread_mae": 0.43727,
+        "brier": 0.601811,
+        "win_accuracy": 0.22148
+      },
+      "after": {
+        "loss": 1.4703996,
+        "gain_mae": 640.698,
+        "spread_mae": 0.2898,
+        "brier": 0.585416,
+        "win_accuracy": 0.20638
+      }
+    },
+    {
+      "id": "6ebade3ca798773ac9a9d1f843d141ab",
+      "game": 1,
+      "before": {
+        "loss": 0.6449181,
+        "gain_mae": 381.239,
+        "spread_mae": 0.16305,
+        "brier": 0.128131,
+        "win_accuracy": 0.82886
+      },
+      "after": {
+        "loss": 0.6224325,
+        "gain_mae": 361.747,
+        "spread_mae": 0.14322,
+        "brier": 0.153598,
+        "win_accuracy": 0.77852
+      }
+    },
+    {
+      "id": "660d00d8628aa15b916d660b875bcd7c",
+      "game": 1,
+      "before": {
+        "loss": 1.3985049,
+        "gain_mae": 1610.514,
+        "spread_mae": 0.82475,
+        "brier": 0.100264,
+        "win_accuracy": 0.8557
+      },
+      "after": {
+        "loss": 1.2491579,
+        "gain_mae": 1621.401,
+        "spread_mae": 0.43815,
+        "brier": 0.101306,
+        "win_accuracy": 0.83893
+      }
+    },
+    {
+      "id": "cafbe4b802c94c54968e7ff387597711",
+      "game": 1,
+      "before": {
+        "loss": 1.0933807,
+        "gain_mae": 646.919,
+        "spread_mae": 0.35402,
+        "brier": 0.050942,
+        "win_accuracy": 0.90772
+      },
+      "after": {
+        "loss": 0.9795771,
+        "gain_mae": 600.664,
+        "spread_mae": 0.21446,
+        "brier": 0.049551,
+        "win_accuracy": 0.91275
+      }
+    },
+    {
+      "id": "dd0e25fcbdce0f3587173b65546b5b1e",
+      "game": 1,
+      "before": {
+        "loss": 1.0189549,
+        "gain_mae": 593.137,
+        "spread_mae": 0.24147,
+        "brier": 0.107938,
+        "win_accuracy": 0.84396
+      },
+      "after": {
+        "loss": 1.0377407,
+        "gain_mae": 592.257,
+        "spread_mae": 0.24977,
+        "brier": 0.133464,
+        "win_accuracy": 0.78523
+      }
+    },
+    {
+      "id": "cbb613967d6c60efe74384f5b9dc1d04",
+      "game": 1,
+      "before": {
+        "loss": 0.5645717,
+        "gain_mae": 292.634,
+        "spread_mae": 0.18889,
+        "brier": 0.267046,
+        "win_accuracy": 0.53188
+      },
+      "after": {
+        "loss": 0.5791255,
+        "gain_mae": 310.549,
+        "spread_mae": 0.16641,
+        "brier": 0.260669,
+        "win_accuracy": 0.52181
+      }
+    },
+    {
+      "id": "e89ebe53a76e654b34e69e92008883bc",
+      "game": 1,
+      "before": {
+        "loss": 1.2386261,
+        "gain_mae": 687.983,
+        "spread_mae": 0.31561,
+        "brier": 0.198337,
+        "win_accuracy": 0.68624
+      },
+      "after": {
+        "loss": 1.1940176,
+        "gain_mae": 667.629,
+        "spread_mae": 0.26996,
+        "brier": 0.209957,
+        "win_accuracy": 0.66107
+      }
+    },
+    {
+      "id": "9e16dfd3624b8433b299a540484085da",
+      "game": 1,
+      "before": {
+        "loss": 0.9142488,
+        "gain_mae": 581.415,
+        "spread_mae": 0.31335,
+        "brier": 0.028356,
+        "win_accuracy": 0.95805
+      },
+      "after": {
+        "loss": 0.7819685,
+        "gain_mae": 522.902,
+        "spread_mae": 0.16826,
+        "brier": 0.028645,
+        "win_accuracy": 0.96309
+      }
+    },
+    {
+      "id": "2c050b74539fc8df34f6694c4c87030b",
+      "game": 1,
+      "before": {
+        "loss": 0.5202721,
+        "gain_mae": 434.809,
+        "spread_mae": 0.42508,
+        "brier": 0.01016,
+        "win_accuracy": 0.99161
+      },
+      "after": {
+        "loss": 0.4528819,
+        "gain_mae": 449.255,
+        "spread_mae": 0.12321,
+        "brier": 0.00992,
+        "win_accuracy": 0.99832
+      }
+    },
+    {
+      "id": "ba9b9c50490f6995190d0238e6050b91",
+      "game": 1,
+      "before": {
+        "loss": 1.1355782,
+        "gain_mae": 1085.96,
+        "spread_mae": 1.35506,
+        "brier": 0.015556,
+        "win_accuracy": 0.97819
+      },
+      "after": {
+        "loss": 0.478374,
+        "gain_mae": 1186.739,
+        "spread_mae": 0.49239,
+        "brier": 0.015932,
+        "win_accuracy": 0.97819
+      }
+    },
+    {
+      "id": "a37c0e01656776d6102e16a93cc599a5",
+      "game": 1,
+      "before": {
+        "loss": 1.1813405,
+        "gain_mae": 656.842,
+        "spread_mae": 0.3837,
+        "brier": 0.158244,
+        "win_accuracy": 0.75336
+      },
+      "after": {
+        "loss": 1.2444005,
+        "gain_mae": 701.014,
+        "spread_mae": 0.33651,
+        "brier": 0.155399,
+        "win_accuracy": 0.74832
+      }
+    },
+    {
+      "id": "cfd0fa919f8f1768c8819a9f8cc88304",
+      "game": 1,
+      "before": {
+        "loss": 0.9361492,
+        "gain_mae": 564.292,
+        "spread_mae": 0.22495,
+        "brier": 0.077257,
+        "win_accuracy": 0.86913
+      },
+      "after": {
+        "loss": 0.7710726,
+        "gain_mae": 473.63,
+        "spread_mae": 0.15902,
+        "brier": 0.07525,
+        "win_accuracy": 0.88423
+      }
+    },
+    {
+      "id": "8bfc35c20c570b7fcfbd189449c61832",
+      "game": 1,
+      "before": {
+        "loss": 1.2489922,
+        "gain_mae": 682.102,
+        "spread_mae": 0.30861,
+        "brier": 0.245251,
+        "win_accuracy": 0.63926
+      },
+      "after": {
+        "loss": 1.1868018,
+        "gain_mae": 653.073,
+        "spread_mae": 0.24508,
+        "brier": 0.257567,
+        "win_accuracy": 0.60906
+      }
+    },
+    {
+      "id": "e74c600751b51a296cca4c2092a51baa",
+      "game": 1,
+      "before": {
+        "loss": 0.8472942,
+        "gain_mae": 471.029,
+        "spread_mae": 0.20415,
+        "brier": 0.213705,
+        "win_accuracy": 0.62752
+      },
+      "after": {
+        "loss": 0.7669732,
+        "gain_mae": 429.716,
+        "spread_mae": 0.17325,
+        "brier": 0.214287,
+        "win_accuracy": 0.59396
+      }
+    },
+    {
+      "id": "095cb4c3efb0d36790d16f8b16dfb855",
+      "game": 1,
+      "before": {
+        "loss": 2.1673324,
+        "gain_mae": 1156.562,
+        "spread_mae": 1.02876,
+        "brier": 0.010352,
+        "win_accuracy": 0.98154
+      },
+      "after": {
+        "loss": 1.8312287,
+        "gain_mae": 1049.916,
+        "spread_mae": 0.55482,
+        "brier": 0.012505,
+        "win_accuracy": 0.98322
+      }
+    }
+  ],
+  "weights": "ae94e73691a669855628e539e618946cf28da81827d203912fbfa71c0c129c30",
+  "training": "ffcaf77d10c0af99e818128d0f3bfd242ed58b3b68dcf0e7835aa39015dac319",
+  "driver_bytes_at_end": 1102905344
+}
