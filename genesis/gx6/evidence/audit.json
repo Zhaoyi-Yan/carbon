@@ -1,0 +1,879 @@
+{
+  "hashes": {
+    "decisions": "8a9193ec9ab2175ece302cddcdfda53bb51312a744ce43813c15c57a24493360",
+    "orchard": "670cd92e8ac042fbed0ec1d17c5ee255bade0d149e6b6fa4a11a8423d3b51040",
+    "holdings": "ed192560f31adc5e84923b7c7d81e59a6999cefb59fc5b9bc63a391ba1c9f616"
+  },
+  "decisions": {
+    "n": 100,
+    "K_E": 0,
+    "E_X6": 41,
+    "K_X6": 41,
+    "units": {
+      "collect": 65,
+      "plant": 16,
+      "base": 3
+    },
+    "E_new_main": 12,
+    "X6_old_main": 14,
+    "E_new_roll": 40,
+    "X6_old_roll": 37,
+    "mean_candidates": 17.57,
+    "mean_replies": 3.16,
+    "changed_set": 1,
+    "orig_selected_missing": 0,
+    "no_planter_choice": 8,
+    "with_planter": 99,
+    "first_agree": 70,
+    "survivor_agree": 33,
+    "E_winner_pruned": 8,
+    "X6_winner_pruned": 14,
+    "logged_in_pool": 100,
+    "matches_logged": 36,
+    "exact_reply": 20,
+    "within_one": 70
+  },
+  "changed_by_role": {
+    "collect": 37,
+    "plant": 14,
+    "base": 2
+  },
+  "ledger": {
+    "mean_middle": -174.36,
+    "median_middle": 60.57,
+    "gained_middle": 12,
+    "same_leader_250_end": 18,
+    "omit_map_1042605942": 117.43,
+    "omit_map_335412015": -250.49
+  },
+  "orchard": {
+    "at_100": {
+      "K": 5.9,
+      "X6": 5.55,
+      "mean": -0.35,
+      "median": -0.5,
+      "negative": 10
+    },
+    "bank": {
+      "K": 3705.16,
+      "X6": 3781.25,
+      "mean": 76.09,
+      "median": 209.96,
+      "negative": 8
+    },
+    "cash": {
+      "K": 3485.69,
+      "X6": 3311.34,
+      "mean": -174.36,
+      "median": 60.57,
+      "negative": 8
+    },
+    "net": {
+      "K": 808.04,
+      "X6": 577.09,
+      "mean": -230.95,
+      "median": -161.81,
+      "negative": 13
+    },
+    "old_net": {
+      "K": 237.3,
+      "X6": 201.63,
+      "mean": -35.66,
+      "median": 63.2,
+      "negative": 9
+    },
+    "old_through_end": {
+      "K": 237.3,
+      "X6": 201.63,
+      "mean": -35.66,
+      "median": 63.2,
+      "negative": 9
+    },
+    "old_turns": {
+      "K": 119.25,
+      "X6": 102.65,
+      "mean": -16.6,
+      "median": -2.5,
+      "negative": 10
+    },
+    "other": {
+      "K": 0.0,
+      "X6": -0.0,
+      "mean": -0.01,
+      "median": -0.01,
+      "negative": 12
+    },
+    "plant_cost": {
+      "K": 1180.85,
+      "X6": 1147.25,
+      "mean": -33.6,
+      "median": 122.17,
+      "negative": 8
+    },
+    "plant_count": {
+      "K": 17.4,
+      "X6": 16.85,
+      "mean": -0.55,
+      "median": 1.0,
+      "negative": 8
+    },
+    "plant_net": {
+      "K": 209.5,
+      "X6": 72.16,
+      "mean": -137.34,
+      "median": -162.85,
+      "negative": 12
+    },
+    "plant_through_end": {
+      "K": 344.14,
+      "X6": 212.49,
+      "mean": -131.65,
+      "median": -185.59,
+      "negative": 11
+    },
+    "plant_turns": {
+      "K": 459.1,
+      "X6": 411.2,
+      "mean": -47.9,
+      "median": -9.5,
+      "negative": 11
+    },
+    "take_cost": {
+      "K": 260,
+      "X6": 254,
+      "mean": -6,
+      "median": -20.0,
+      "negative": 11
+    },
+    "take_count": {
+      "K": 13,
+      "X6": 12.7,
+      "mean": -0.3,
+      "median": -1.0,
+      "negative": 11
+    },
+    "take_net": {
+      "K": 361.23,
+      "X6": 303.3,
+      "mean": -57.94,
+      "median": -43.71,
+      "negative": 12
+    },
+    "take_through_end": {
+      "K": 417.53,
+      "X6": 347.44,
+      "mean": -70.09,
+      "median": -47.95,
+      "negative": 12
+    },
+    "take_turns": {
+      "K": 316.05,
+      "X6": 308.65,
+      "mean": -7.4,
+      "median": -10.5,
+      "negative": 11
+    }
+  },
+  "holdings": {
+    "E": {
+      "games": 30,
+      "opponent": {
+        "before_guard": {
+          "count": 80,
+          "early": 29,
+          "mean_net": 5.0054
+        },
+        "cargo_per_turn": 0.28755,
+        "count": 516,
+        "early10": 117,
+        "far": {
+          "count": 403,
+          "early": 88,
+          "mean_net": 17.5904
+        },
+        "ground_per_turn": 2.81678,
+        "income_turns": 14550,
+        "mean_net_per_game": 291.117,
+        "mean_per_tree": {
+          "cargo": 8.1083,
+          "ground": 79.4266,
+          "held": 29.1977,
+          "net": 16.9254,
+          "price": 70.6095
+        },
+        "near": {
+          "count": 113,
+          "early": 29,
+          "mean_net": 14.5538
+        },
+        "profitable": 274,
+        "taken": 309
+      },
+      "player": {
+        "before_guard": {
+          "count": 89,
+          "early": 31,
+          "mean_net": 2.6883
+        },
+        "cargo_per_turn": 0.1784,
+        "count": 535,
+        "early10": 138,
+        "far": {
+          "count": 403,
+          "early": 97,
+          "mean_net": 10.4774
+        },
+        "ground_per_turn": 2.74471,
+        "income_turns": 14437,
+        "mean_net_per_game": 160.067,
+        "mean_per_tree": {
+          "cargo": 4.8141,
+          "ground": 74.0662,
+          "held": 27.985,
+          "net": 8.9757,
+          "price": 69.9046
+        },
+        "near": {
+          "count": 132,
+          "early": 41,
+          "mean_net": 4.3911
+        },
+        "profitable": 266,
+        "taken": 325
+      }
+    },
+    "T": {
+      "games": 18,
+      "opponent": {
+        "before_guard": {
+          "count": 67,
+          "early": 30,
+          "mean_net": 4.3089
+        },
+        "cargo_per_turn": 0.21462,
+        "count": 314,
+        "early10": 90,
+        "far": {
+          "count": 235,
+          "early": 63,
+          "mean_net": 12.3355
+        },
+        "ground_per_turn": 2.76331,
+        "income_turns": 8464,
+        "mean_net_per_game": 210.27,
+        "mean_per_tree": {
+          "cargo": 5.7852,
+          "ground": 74.4863,
+          "held": 27.9554,
+          "net": 12.0537,
+          "price": 68.2178
+        },
+        "near": {
+          "count": 79,
+          "early": 27,
+          "mean_net": 11.2154
+        },
+        "profitable": 175,
+        "taken": 189
+      },
+      "player": {
+        "before_guard": {
+          "count": 58,
+          "early": 25,
+          "mean_net": 3.6139
+        },
+        "cargo_per_turn": 0.18129,
+        "count": 316,
+        "early10": 89,
+        "far": {
+          "count": 222,
+          "early": 54,
+          "mean_net": 12.9034
+        },
+        "ground_per_turn": 2.92171,
+        "income_turns": 8140,
+        "mean_net_per_game": 187.297,
+        "mean_per_tree": {
+          "cargo": 4.6701,
+          "ground": 75.2618,
+          "held": 26.7595,
+          "net": 10.6688,
+          "price": 69.2631
+        },
+        "near": {
+          "count": 94,
+          "early": 35,
+          "mean_net": 5.3914
+        },
+        "profitable": 157,
+        "taken": 208
+      }
+    },
+    "X6": {
+      "games": 20,
+      "opponent": {
+        "before_guard": {
+          "count": 56,
+          "early": 13,
+          "mean_net": 14.4252
+        },
+        "cargo_per_turn": 0.19862,
+        "count": 348,
+        "early10": 63,
+        "far": {
+          "count": 261,
+          "early": 44,
+          "mean_net": 19.2094
+        },
+        "ground_per_turn": 2.76973,
+        "income_turns": 10275,
+        "mean_net_per_game": 344.141,
+        "mean_per_tree": {
+          "cargo": 5.8645,
+          "ground": 81.7786,
+          "held": 30.5259,
+          "net": 19.7782,
+          "price": 67.8649
+        },
+        "near": {
+          "count": 87,
+          "early": 19,
+          "mean_net": 21.4847
+        },
+        "profitable": 205,
+        "taken": 198
+      },
+      "player": {
+        "before_guard": {
+          "count": 61,
+          "early": 26,
+          "mean_net": 4.4071
+        },
+        "cargo_per_turn": 0.19899,
+        "count": 337,
+        "early10": 86,
+        "far": {
+          "count": 244,
+          "early": 56,
+          "mean_net": 14.348
+        },
+        "ground_per_turn": 2.72737,
+        "income_turns": 9293,
+        "mean_net_per_game": 212.487,
+        "mean_per_tree": {
+          "cargo": 5.4873,
+          "ground": 75.2091,
+          "held": 28.5757,
+          "net": 12.6105,
+          "price": 68.0859
+        },
+        "near": {
+          "count": 93,
+          "early": 30,
+          "mean_net": 8.0519
+        },
+        "profitable": 182,
+        "taken": 204
+      }
+    }
+  },
+  "by_map": {
+    "E": {
+      "maps": 15,
+      "higher_early_loss": 10,
+      "lower_net": 6,
+      "pairs": [
+        {
+          "seed": 158977525,
+          "player": {
+            "early": 6,
+            "planted": 31,
+            "net": 510.222
+          },
+          "opponent": {
+            "early": 10,
+            "planted": 37,
+            "net": 0.337
+          },
+          "more_early": false
+        },
+        {
+          "seed": 213956834,
+          "player": {
+            "early": 8,
+            "planted": 44,
+            "net": 204.748
+          },
+          "opponent": {
+            "early": 11,
+            "planted": 27,
+            "net": -11.59
+          },
+          "more_early": false
+        },
+        {
+          "seed": 411561005,
+          "player": {
+            "early": 11,
+            "planted": 40,
+            "net": 20.308
+          },
+          "opponent": {
+            "early": 6,
+            "planted": 30,
+            "net": -79.868
+          },
+          "more_early": true
+        },
+        {
+          "seed": 412426528,
+          "player": {
+            "early": 12,
+            "planted": 45,
+            "net": 541.388
+          },
+          "opponent": {
+            "early": 4,
+            "planted": 24,
+            "net": 474.577
+          },
+          "more_early": true
+        },
+        {
+          "seed": 465350092,
+          "player": {
+            "early": 6,
+            "planted": 33,
+            "net": 1007.994
+          },
+          "opponent": {
+            "early": 9,
+            "planted": 41,
+            "net": 471.742
+          },
+          "more_early": false
+        },
+        {
+          "seed": 489067733,
+          "player": {
+            "early": 10,
+            "planted": 37,
+            "net": -73.66
+          },
+          "opponent": {
+            "early": 7,
+            "planted": 31,
+            "net": 715.435
+          },
+          "more_early": true
+        },
+        {
+          "seed": 864396684,
+          "player": {
+            "early": 6,
+            "planted": 30,
+            "net": 345.386
+          },
+          "opponent": {
+            "early": 12,
+            "planted": 31,
+            "net": -317.643
+          },
+          "more_early": false
+        },
+        {
+          "seed": 954905893,
+          "player": {
+            "early": 9,
+            "planted": 35,
+            "net": -14.867
+          },
+          "opponent": {
+            "early": 10,
+            "planted": 39,
+            "net": 701.357
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1116707710,
+          "player": {
+            "early": 11,
+            "planted": 38,
+            "net": 447.094
+          },
+          "opponent": {
+            "early": 5,
+            "planted": 34,
+            "net": 770.909
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1227328435,
+          "player": {
+            "early": 10,
+            "planted": 29,
+            "net": 95.875
+          },
+          "opponent": {
+            "early": 6,
+            "planted": 33,
+            "net": 615.264
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1427637302,
+          "player": {
+            "early": 7,
+            "planted": 19,
+            "net": 53.805
+          },
+          "opponent": {
+            "early": 5,
+            "planted": 52,
+            "net": 4166.298
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1495344913,
+          "player": {
+            "early": 11,
+            "planted": 36,
+            "net": 354.366
+          },
+          "opponent": {
+            "early": 13,
+            "planted": 37,
+            "net": 68.618
+          },
+          "more_early": false
+        },
+        {
+          "seed": 1598765939,
+          "player": {
+            "early": 9,
+            "planted": 43,
+            "net": 844.866
+          },
+          "opponent": {
+            "early": 5,
+            "planted": 27,
+            "net": 377.17
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1931071714,
+          "player": {
+            "early": 12,
+            "planted": 35,
+            "net": 77.646
+          },
+          "opponent": {
+            "early": 9,
+            "planted": 41,
+            "net": 50.809
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1960120699,
+          "player": {
+            "early": 10,
+            "planted": 40,
+            "net": 386.825
+          },
+          "opponent": {
+            "early": 5,
+            "planted": 32,
+            "net": 730.106
+          },
+          "more_early": true
+        }
+      ]
+    },
+    "T": {
+      "maps": 9,
+      "higher_early_loss": 5,
+      "lower_net": 5,
+      "pairs": [
+        {
+          "seed": 213776974,
+          "player": {
+            "early": 10,
+            "planted": 37,
+            "net": 965.835
+          },
+          "opponent": {
+            "early": 7,
+            "planted": 35,
+            "net": 851.555
+          },
+          "more_early": true
+        },
+        {
+          "seed": 465708340,
+          "player": {
+            "early": 8,
+            "planted": 34,
+            "net": 493.955
+          },
+          "opponent": {
+            "early": 12,
+            "planted": 38,
+            "net": 301.339
+          },
+          "more_early": false
+        },
+        {
+          "seed": 524623655,
+          "player": {
+            "early": 8,
+            "planted": 29,
+            "net": 31.484
+          },
+          "opponent": {
+            "early": 10,
+            "planted": 37,
+            "net": 296.105
+          },
+          "more_early": true
+        },
+        {
+          "seed": 531091728,
+          "player": {
+            "early": 14,
+            "planted": 36,
+            "net": -382.382
+          },
+          "opponent": {
+            "early": 7,
+            "planted": 35,
+            "net": 188.477
+          },
+          "more_early": true
+        },
+        {
+          "seed": 547993324,
+          "player": {
+            "early": 15,
+            "planted": 34,
+            "net": 555.11
+          },
+          "opponent": {
+            "early": 9,
+            "planted": 33,
+            "net": 561.598
+          },
+          "more_early": true
+        },
+        {
+          "seed": 648948566,
+          "player": {
+            "early": 7,
+            "planted": 41,
+            "net": 928.743
+          },
+          "opponent": {
+            "early": 14,
+            "planted": 36,
+            "net": 539.597
+          },
+          "more_early": false
+        },
+        {
+          "seed": 802404157,
+          "player": {
+            "early": 7,
+            "planted": 34,
+            "net": 402.411
+          },
+          "opponent": {
+            "early": 10,
+            "planted": 32,
+            "net": 372.474
+          },
+          "more_early": false
+        },
+        {
+          "seed": 1749421012,
+          "player": {
+            "early": 9,
+            "planted": 34,
+            "net": 326.172
+          },
+          "opponent": {
+            "early": 13,
+            "planted": 37,
+            "net": 412.226
+          },
+          "more_early": false
+        },
+        {
+          "seed": 1973670748,
+          "player": {
+            "early": 11,
+            "planted": 37,
+            "net": 50.018
+          },
+          "opponent": {
+            "early": 8,
+            "planted": 31,
+            "net": 261.488
+          },
+          "more_early": true
+        }
+      ]
+    },
+    "X6": {
+      "maps": 10,
+      "higher_early_loss": 8,
+      "lower_net": 7,
+      "pairs": [
+        {
+          "seed": 116433061,
+          "player": {
+            "early": 7,
+            "planted": 38,
+            "net": 905.006
+          },
+          "opponent": {
+            "early": 7,
+            "planted": 29,
+            "net": 280.65
+          },
+          "more_early": false
+        },
+        {
+          "seed": 143247729,
+          "player": {
+            "early": 6,
+            "planted": 38,
+            "net": 870.861
+          },
+          "opponent": {
+            "early": 4,
+            "planted": 32,
+            "net": 725.276
+          },
+          "more_early": true
+        },
+        {
+          "seed": 335412015,
+          "player": {
+            "early": 6,
+            "planted": 29,
+            "net": 86.985
+          },
+          "opponent": {
+            "early": 5,
+            "planted": 35,
+            "net": 305.08
+          },
+          "more_early": true
+        },
+        {
+          "seed": 780159771,
+          "player": {
+            "early": 11,
+            "planted": 38,
+            "net": 223.974
+          },
+          "opponent": {
+            "early": 3,
+            "planted": 31,
+            "net": 667.056
+          },
+          "more_early": true
+        },
+        {
+          "seed": 889019896,
+          "player": {
+            "early": 14,
+            "planted": 35,
+            "net": 7.049
+          },
+          "opponent": {
+            "early": 5,
+            "planted": 33,
+            "net": 877.381
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1042605942,
+          "player": {
+            "early": 10,
+            "planted": 26,
+            "net": 591.665
+          },
+          "opponent": {
+            "early": 9,
+            "planted": 47,
+            "net": 1884.51
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1250117938,
+          "player": {
+            "early": 4,
+            "planted": 32,
+            "net": 801.772
+          },
+          "opponent": {
+            "early": 7,
+            "planted": 33,
+            "net": 553.573
+          },
+          "more_early": false
+        },
+        {
+          "seed": 1405664538,
+          "player": {
+            "early": 11,
+            "planted": 37,
+            "net": 239.453
+          },
+          "opponent": {
+            "early": 9,
+            "planted": 35,
+            "net": 691.026
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1526282125,
+          "player": {
+            "early": 10,
+            "planted": 30,
+            "net": 285.836
+          },
+          "opponent": {
+            "early": 13,
+            "planted": 41,
+            "net": 382.481
+          },
+          "more_early": true
+        },
+        {
+          "seed": 1916644253,
+          "player": {
+            "early": 7,
+            "planted": 34,
+            "net": 237.138
+          },
+          "opponent": {
+            "early": 1,
+            "planted": 32,
+            "net": 515.79
+          },
+          "more_early": true
+        }
+      ]
+    }
+  }
+}
