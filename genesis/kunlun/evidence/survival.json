@@ -1,0 +1,4048 @@
+[
+  {
+    "name": "G4",
+    "seat": 0,
+    "chosen": {
+      "player-0-worker-1": "LEFT",
+      "player-0-worker-0": "RIGHT",
+      "player-0-recrtCenter-0": "RECPLANTER",
+      "player-0-recrtCenter-1": "RECPLANTER"
+    },
+    "actual_reply_index": 0,
+    "plan": {
+      "player-0-worker-0": "RIGHT",
+      "player-0-worker-1": "LEFT",
+      "player-0-recrtCenter-1": "RECPLANTER"
+    },
+    "prior": -2.628274381160736,
+    "start": -9.892807006835938,
+    "indices": [
+      [
+        1,
+        -7.193287078791169,
+        false
+      ],
+      [
+        2,
+        -11.735308343690704,
+        false
+      ],
+      [
+        3,
+        -12.829612723975142,
+        true
+      ],
+      [
+        4,
+        -27.52443694121497,
+        false
+      ],
+      [
+        5,
+        -19.997497983962198,
+        true
+      ],
+      [
+        6,
+        -17.539995898413896,
+        true
+      ],
+      [
+        7,
+        -11.146379184118286,
+        true
+      ],
+      [
+        8,
+        -2.9831015631565867,
+        true
+      ]
+    ],
+    "primary": {
+      "player-0-worker-1": "LEFT",
+      "player-0-worker-0": "RIGHT",
+      "player-0-recrtCenter-0": "RECPLANTER",
+      "player-0-recrtCenter-1": "RECPLANTER"
+    },
+    "replies": [
+      {
+        "player-1-worker-1": "RIGHT",
+        "player-1-worker-0": "LEFT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-1-worker-0": "RIGHT",
+        "player-1-worker-1": "RIGHT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      }
+    ],
+    "traces": [
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.018294807700133562,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": true,
+        "value": 0.10614918362937674,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": false,
+        "value": -7.192186357121851,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": false,
+        "value": -7.15426426716387,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.02598332445476082,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": true,
+        "value": 0.18130633115174283,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": false,
+        "value": -11.661588572933718,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": false,
+        "value": -11.899066430810707,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.024551105462248177,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": true,
+        "value": 9.740728998150159,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": false,
+        "value": -12.420360593526306,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "LEFT",
+            "player-0-recrtCenter-1": "RECCOLLECTOR"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": false,
+        "value": -4.420303127736439,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.006407615392086334,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": true,
+        "value": 18.29608868064469,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": false,
+        "value": -16.83087479727216,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": false,
+        "value": -46.21573318119641,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.006606187409543066,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": true,
+        "value": 26.725682364302152,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": false,
+        "value": -9.728329444773316,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": false,
+        "value": -28.789721060544853,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.0077362977955786685,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": true,
+        "value": 26.420461126013997,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": false,
+        "value": -4.5730540372853445,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": false,
+        "value": -35.970306149944236,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT",
+            "player-0-recrtCenter-1": "RECCOLLECTOR"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.010035389522645113,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": true,
+        "value": 17.78058082783976,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": false,
+        "value": 0.5096962897887076,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-2": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": false,
+        "value": -33.67180930160539,
+        "cash": [
+          24.54,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.009838621114467615,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": true,
+        "value": 8.984339999559687,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": false,
+        "value": 5.353531934272752,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-2": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": false,
+        "value": -22.817130982937684,
+        "cash": [
+          24.54,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "UP"
+          }
+        ]
+      }
+    ],
+    "depth": 9,
+    "score": -38.26945213806948,
+    "threshold": 19.0,
+    "unpenalized": -9.358433945301385,
+    "finalists": [
+      {
+        "player-0-worker-1": "LEFT",
+        "player-0-worker-0": "RIGHT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "DOWN",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "LEFT",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      }
+    ]
+  },
+  {
+    "name": "G4",
+    "seat": 1,
+    "chosen": {
+      "player-1-worker-1": "RIGHT",
+      "player-1-worker-0": "LEFT",
+      "player-1-recrtCenter-0": "RECPLANTER",
+      "player-1-recrtCenter-1": "RECPLANTER"
+    },
+    "actual_reply_index": 0,
+    "plan": {
+      "player-1-worker-0": "LEFT",
+      "player-1-worker-1": "RIGHT",
+      "player-1-recrtCenter-1": "RECPLANTER"
+    },
+    "prior": -2.6450873613357544,
+    "start": -9.892807006835938,
+    "indices": [
+      [
+        1,
+        -7.17754064817364,
+        false
+      ],
+      [
+        2,
+        -12.03853736982254,
+        false
+      ],
+      [
+        3,
+        -12.569863140796762,
+        true
+      ],
+      [
+        4,
+        -21.035630558740827,
+        false
+      ],
+      [
+        5,
+        -12.938782650066283,
+        true
+      ],
+      [
+        6,
+        -8.163033413398011,
+        true
+      ],
+      [
+        7,
+        0.11354045666348049,
+        true
+      ],
+      [
+        8,
+        6.395581563347273,
+        true
+      ]
+    ],
+    "primary": {
+      "player-1-worker-1": "RIGHT",
+      "player-1-worker-0": "LEFT",
+      "player-1-recrtCenter-0": "RECPLANTER",
+      "player-1-recrtCenter-1": "RECPLANTER"
+    },
+    "replies": [
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "LEFT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "RIGHT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      }
+    ],
+    "traces": [
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.018294807700133562,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": true,
+        "value": 0.24843126606292007,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": false,
+        "value": -7.162196868428499,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": false,
+        "value": -6.903731180235849,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.02598332445476082,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": true,
+        "value": 0.21485541803711022,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": false,
+        "value": -11.999623737633486,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": false,
+        "value": -11.868432710093707,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.024551105462248177,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": true,
+        "value": 9.664894978545552,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": false,
+        "value": -12.606441828564419,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "RIGHT",
+            "player-1-recrtCenter-0": "RECCOLLECTOR"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": false,
+        "value": -2.8015335569310977,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.006407615392086334,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": true,
+        "value": 9.489341040519525,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "DOWN",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": false,
+        "value": -16.849453126823853,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": false,
+        "value": -26.056490202884827,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.006606187409543066,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": true,
+        "value": 18.010288140034973,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": false,
+        "value": -9.627815363542036,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": false,
+        "value": -6.410350298214452,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.0077362977955786685,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": true,
+        "value": 8.88010487711489,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": false,
+        "value": -4.502226294941297,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": false,
+        "value": -11.97946315384264,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "RIGHT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "UP"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "DOWN",
+            "player-1-recrtCenter-0": "RECCOLLECTOR"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.010035389522645113,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": true,
+        "value": -0.17244010721535752,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": false,
+        "value": 0.37703064800408304,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": false,
+        "value": -1.005549754468616,
+        "cash": [
+          19.79,
+          24.54
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "RIGHT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-3": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.009838621114467615,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {},
+          {}
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": true,
+        "value": -8.264966729337027,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "DOWN",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": false,
+        "value": 5.240368168230718,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": false,
+        "value": 7.980590056314204,
+        "cash": [
+          19.79,
+          24.54
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-3": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      }
+    ],
+    "depth": 9,
+    "score": -28.038537164100017,
+    "threshold": 19.0,
+    "unpenalized": 1.0574238105932814,
+    "finalists": [
+      {
+        "player-1-worker-1": "RIGHT",
+        "player-1-worker-0": "LEFT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-1-worker-0": "UP",
+        "player-1-worker-1": "RIGHT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-1-worker-0": "LEFT",
+        "player-1-worker-1": "RIGHT",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      }
+    ]
+  },
+  {
+    "name": "X2",
+    "seat": 0,
+    "chosen": {
+      "player-0-worker-1": "LEFT",
+      "player-0-worker-0": "RIGHT",
+      "player-0-recrtCenter-0": "RECPLANTER",
+      "player-0-recrtCenter-1": "RECPLANTER"
+    },
+    "actual_reply_index": 0,
+    "plan": {
+      "player-0-worker-0": "RIGHT",
+      "player-0-worker-1": "LEFT",
+      "player-0-recrtCenter-0": "RECPLANTER"
+    },
+    "prior": -2.8330227732658386,
+    "start": -9.892807006835938,
+    "indices": [
+      [
+        1,
+        -7.73520751305496,
+        false
+      ],
+      [
+        2,
+        -12.335893327447403,
+        false
+      ],
+      [
+        3,
+        -12.655942667847743,
+        true
+      ],
+      [
+        4,
+        -10.01991080051967,
+        false
+      ],
+      [
+        5,
+        -3.376081691738994,
+        true
+      ],
+      [
+        6,
+        -1.5394989201781164,
+        true
+      ],
+      [
+        7,
+        3.6705208253794144,
+        true
+      ],
+      [
+        8,
+        8.688421357340534,
+        true
+      ]
+    ],
+    "primary": {
+      "player-0-worker-1": "LEFT",
+      "player-0-worker-0": "RIGHT",
+      "player-0-recrtCenter-0": "RECPLANTER",
+      "player-0-recrtCenter-1": "RECPLANTER"
+    },
+    "replies": [
+      {
+        "player-1-worker-1": "RIGHT",
+        "player-1-worker-0": "LEFT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-1-worker-0": "RIGHT",
+        "player-1-worker-1": "RIGHT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      }
+    ],
+    "traces": [
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.03562775700033514,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": true,
+        "value": 0.046583401428742885,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": false,
+        "value": -7.718430340823558,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "UP",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": false,
+        "value": -7.8699933698374815,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.3789651656043301,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": true,
+        "value": -0.10467744267706165,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": false,
+        "value": -12.741638257611191,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "UP",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": false,
+        "value": -12.210270589469935,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-3": "UP",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": true,
+        "value": -1.7730385497807077,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": true,
+        "value": 9.487759068417127,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": false,
+        "value": -14.329740698123393,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT",
+            "player-0-recrtCenter-1": "RECCOLLECTOR"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": false,
+        "value": -3.511647080271118,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": true,
+        "value": -1.2247599372975735,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": true,
+        "value": 18.14299793724987,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": false,
+        "value": -3.392350859579308,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-3": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": false,
+        "value": -19.053162357966343,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.23914305643573958,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-3": "UP",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": true,
+        "value": 26.8662402865279,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": false,
+        "value": 3.378283368686697,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": false,
+        "value": -0.7138122538440004,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": true,
+        "value": -1.8618791890558946,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT"
+          },
+          {}
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": true,
+        "value": 18.057147486040094,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": false,
+        "value": 7.45400723946887,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "UP"
+          },
+          {
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": false,
+        "value": -21.051969734459117,
+        "cash": [
+          49.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT",
+            "player-0-recrtCenter-1": "RECCOLLECTOR"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.32783170782734083,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": true,
+        "value": 17.59606920590765,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": false,
+        "value": 11.712891666724431,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "UP",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": false,
+        "value": -7.702009863359317,
+        "cash": [
+          24.54,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-0": "RIGHT"
+          },
+          {
+            "player-1-worker-0": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.3785199699052792,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": true,
+        "value": 17.39285958253857,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": false,
+        "value": 15.785452057613249,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-2": "RIGHT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": false,
+        "value": 2.829053996440647,
+        "cash": [
+          24.54,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-0": "RIGHT"
+          },
+          {
+            "player-1-worker-0": "DOWN",
+            "player-1-worker-2": "UP"
+          }
+        ]
+      }
+    ],
+    "depth": 9,
+    "score": -34.012480287773066,
+    "threshold": 19.0,
+    "unpenalized": -2.849229781848841,
+    "finalists": [
+      {
+        "player-0-worker-1": "LEFT",
+        "player-0-worker-0": "RIGHT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "RIGHT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "LEFT",
+        "player-0-recrtCenter-0": "RECPLANTER"
+      }
+    ]
+  },
+  {
+    "name": "X2",
+    "seat": 1,
+    "chosen": {
+      "player-1-worker-1": "RIGHT",
+      "player-1-worker-0": "LEFT",
+      "player-1-recrtCenter-0": "RECPLANTER",
+      "player-1-recrtCenter-1": "RECPLANTER"
+    },
+    "actual_reply_index": 0,
+    "plan": {
+      "player-1-worker-0": "LEFT",
+      "player-1-worker-1": "RIGHT",
+      "player-1-recrtCenter-1": "RECPLANTER"
+    },
+    "prior": -2.864809036254883,
+    "start": -9.892807006835938,
+    "indices": [
+      [
+        1,
+        -7.845775717342802,
+        false
+      ],
+      [
+        2,
+        -13.000104537407136,
+        false
+      ],
+      [
+        3,
+        -15.044181234759442,
+        true
+      ],
+      [
+        4,
+        -18.821195635453105,
+        false
+      ],
+      [
+        5,
+        -11.974253151460497,
+        true
+      ],
+      [
+        6,
+        -7.514254715172835,
+        true
+      ],
+      [
+        7,
+        -0.5572007896236383,
+        true
+      ],
+      [
+        8,
+        5.006184418798611,
+        true
+      ]
+    ],
+    "primary": {
+      "player-1-worker-1": "RIGHT",
+      "player-1-worker-0": "LEFT",
+      "player-1-recrtCenter-0": "RECPLANTER",
+      "player-1-recrtCenter-1": "RECPLANTER"
+    },
+    "replies": [
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "LEFT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "RIGHT",
+        "player-0-recrtCenter-0": "RECPLANTER",
+        "player-0-recrtCenter-1": "RECPLANTER"
+      }
+    ],
+    "traces": [
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.03562775700033514,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": true,
+        "value": -0.012639757317911365,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 0,
+        "anchor": false,
+        "value": -7.80563400173094,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 1,
+        "reply": 1,
+        "anchor": false,
+        "value": -7.874037923483195,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.3789651656043301,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "DOWN",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": true,
+        "value": -0.18284979267701168,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-3": "RIGHT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 0,
+        "anchor": false,
+        "value": -12.698683393374663,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "reply": 1,
+        "anchor": false,
+        "value": -12.51609252340077,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          2,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-0": "RIGHT",
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-0": "LEFT",
+            "player-1-worker-2": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": true,
+        "value": 1.7730385497807077,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "UP"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "RIGHT"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": true,
+        "value": 9.787260904246311,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 0,
+        "anchor": false,
+        "value": -13.435653070130215,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "RIGHT",
+            "player-1-recrtCenter-0": "RECCOLLECTOR"
+          }
+        ]
+      },
+      {
+        "depth": 3,
+        "reply": 1,
+        "anchor": false,
+        "value": -3.842166614668831,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": true,
+        "value": 1.2247599372975735,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "RIGHT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "UP"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": true,
+        "value": -12.16563412328529,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-2": "RIGHT",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 0,
+        "anchor": false,
+        "value": -18.074169365866535,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "reply": 1,
+        "anchor": false,
+        "value": -26.878423587567337,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.23914305643573958,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN",
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-3": "UP",
+            "player-1-worker-2": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": true,
+        "value": 7.707484250717954,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-3": "DOWN",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 0,
+        "anchor": false,
+        "value": -10.759007606543435,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 5,
+        "reply": 1,
+        "anchor": false,
+        "value": -7.644981348872603,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "RIGHT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "RIGHT"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": true,
+        "value": 1.8618791890558946,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT"
+          },
+          {}
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": true,
+        "value": -7.789875439562579,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 0,
+        "anchor": false,
+        "value": -5.870758602195051,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 6,
+        "reply": 1,
+        "anchor": false,
+        "value": -13.426082953797154,
+        "cash": [
+          19.79,
+          49.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-1": "LEFT",
+            "player-1-worker-2": "DOWN",
+            "player-1-recrtCenter-0": "RECCOLLECTOR"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": true,
+        "value": 0.32783170782734083,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT"
+          },
+          {
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": true,
+        "value": -13.718005603643372,
+        "cash": [
+          19.79,
+          24.54
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "LEFT",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "UP",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 0,
+        "anchor": false,
+        "value": -0.899984523379228,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 7,
+        "reply": 1,
+        "anchor": false,
+        "value": -8.50805870220544,
+        "cash": [
+          19.79,
+          24.54
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": true,
+        "value": -0.3785199699052792,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          0
+        ],
+        "next": [
+          {
+            "player-0-worker-3": "LEFT",
+            "player-0-worker-2": "LEFT"
+          },
+          {
+            "player-1-worker-2": "LEFT",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": true,
+        "value": -10.84225183428555,
+        "cash": [
+          19.79,
+          24.54
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-2": "UP",
+            "player-0-worker-3": "DOWN"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-2": "UP",
+            "player-1-worker-3": "DOWN"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 0,
+        "anchor": false,
+        "value": 3.9155945639074154,
+        "cash": [
+          19.79,
+          19.79
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          0,
+          1
+        ],
+        "next": [
+          {
+            "player-0-worker-2": "DOWN"
+          },
+          {
+            "player-1-worker-3": "LEFT"
+          }
+        ]
+      },
+      {
+        "depth": 8,
+        "reply": 1,
+        "anchor": false,
+        "value": 0.2875795190030992,
+        "cash": [
+          19.79,
+          24.54
+        ],
+        "trees": [
+          0,
+          0
+        ],
+        "collectors": [
+          1,
+          2
+        ],
+        "next": [
+          {
+            "player-0-worker-1": "UP",
+            "player-0-worker-3": "DOWN",
+            "player-0-worker-2": "UP"
+          },
+          {
+            "player-1-worker-1": "RIGHT",
+            "player-1-worker-3": "LEFT",
+            "player-1-worker-2": "DOWN"
+          }
+        ]
+      }
+    ],
+    "depth": 9,
+    "score": -30.59814739055404,
+    "threshold": 19.0,
+    "unpenalized": 0.9147520082496712,
+    "finalists": [
+      {
+        "player-1-worker-1": "RIGHT",
+        "player-1-worker-0": "LEFT",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-1-worker-0": "LEFT",
+        "player-1-worker-1": "DOWN",
+        "player-1-recrtCenter-0": "RECPLANTER",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      {
+        "player-1-worker-0": "LEFT",
+        "player-1-worker-1": "RIGHT",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      }
+    ]
+  }
+]
