@@ -1,0 +1,2513 @@
+{
+  "scoreboard": {
+    "G4": {
+      "n": 72,
+      "wins": 62,
+      "draws": 0,
+      "margin": 2520.677,
+      "minimum_wins": 18
+    },
+    "X1": {
+      "n": 70,
+      "wins": 65,
+      "draws": 0,
+      "margin": 2644.181,
+      "minimum_wins": 20,
+      "qualifies": false
+    },
+    "X2": {
+      "n": 72,
+      "wins": 65,
+      "draws": 0,
+      "margin": 2853.249,
+      "minimum_wins": 18,
+      "qualifies": false
+    },
+    "X3": {
+      "n": 20,
+      "wins": 14,
+      "draws": 0,
+      "margin": 1390.764,
+      "minimum_wins": 1,
+      "qualifies": false
+    }
+  },
+  "opponents": {
+    "X1": {
+      "G4": {
+        "paired": {
+          "n": 40,
+          "wins": 23,
+          "draws": 0,
+          "mean": 149.79
+        },
+        "seats": [
+          {
+            "n": 20,
+            "wins": 9,
+            "draws": 0,
+            "mean": -118.97
+          },
+          {
+            "n": 20,
+            "wins": 14,
+            "draws": 0,
+            "mean": 418.55
+          }
+        ],
+        "positive_maps": 15,
+        "times": [
+          {
+            "slow": 0,
+            "mean_ms": 548.459,
+            "max_ms": 696.181
+          },
+          {
+            "slow": 0,
+            "mean_ms": 548.878,
+            "max_ms": 781.932
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 5,
+        "swept_against": 2,
+        "map_ci95": {
+          "wins": [
+            0.45,
+            0.7
+          ],
+          "margin": [
+            -267.9972,
+            532.2934
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 31.66,
+            "bank": 90.57,
+            "hiring": 8.25,
+            "trees_net": -67.16,
+            "lost_load": -37.83
+          },
+          "100-250": {
+            "margin": 70.97,
+            "bank": -157.47,
+            "hiring": 0.0,
+            "trees_net": 228.44,
+            "lost_load": 107.55
+          },
+          "250-299": {
+            "margin": 47.16,
+            "bank": -21.15,
+            "hiring": -2.25,
+            "trees_net": 70.56,
+            "lost_load": 108.92
+          },
+          "0-299": {
+            "margin": 149.79,
+            "bank": -88.05,
+            "hiring": 6.0,
+            "trees_net": 231.84,
+            "lost_load": 178.65
+          }
+        },
+        "direct_gate": false
+      },
+      "Seaborgium": {
+        "paired": {
+          "n": 22,
+          "wins": 20,
+          "draws": 0,
+          "mean": 1562.75
+        },
+        "seats": [
+          {
+            "n": 11,
+            "wins": 11,
+            "draws": 0,
+            "mean": 1704.57
+          },
+          {
+            "n": 11,
+            "wins": 9,
+            "draws": 0,
+            "mean": 1420.92
+          }
+        ],
+        "positive_maps": 11,
+        "times": [
+          {
+            "slow": 4,
+            "mean_ms": 556.395,
+            "max_ms": 1272.796
+          },
+          {
+            "slow": 0,
+            "mean_ms": 116.66,
+            "max_ms": 584.343
+          }
+        ],
+        "early": 1,
+        "faults": 0,
+        "swept": 9,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.7727,
+            1.0
+          ],
+          "margin": [
+            1105.2786,
+            2037.4376
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 437.04,
+            "bank": 153.98,
+            "hiring": 10.91,
+            "trees_net": 272.15,
+            "lost_load": -71.74
+          },
+          "100-250": {
+            "margin": 924.67,
+            "bank": 683.24,
+            "hiring": 77.73,
+            "trees_net": 163.71,
+            "lost_load": -522.07
+          },
+          "250-299": {
+            "margin": 201.03,
+            "bank": 358.4,
+            "hiring": -43.64,
+            "trees_net": -113.73,
+            "lost_load": -172.03
+          },
+          "0-299": {
+            "margin": 1562.75,
+            "bank": 1195.62,
+            "hiring": 45.0,
+            "trees_net": 322.13,
+            "lost_load": -765.85
+          }
+        },
+        "direct_gate": null
+      },
+      "MasterReal": {
+        "paired": {
+          "n": 24,
+          "wins": 22,
+          "draws": 0,
+          "mean": 4263.39
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 11,
+            "draws": 0,
+            "mean": 4036.86
+          },
+          {
+            "n": 12,
+            "wins": 11,
+            "draws": 0,
+            "mean": 4489.92
+          }
+        ],
+        "positive_maps": 11,
+        "times": [
+          {
+            "slow": 3,
+            "mean_ms": 559.379,
+            "max_ms": 1088.268
+          },
+          {
+            "slow": 1,
+            "mean_ms": 498.52,
+            "max_ms": 1323.04
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 10,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.7917,
+            1.0
+          ],
+          "margin": [
+            2868.3607,
+            5362.6751
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 641.77,
+            "bank": 537.78,
+            "hiring": 111.25,
+            "trees_net": -7.26,
+            "lost_load": -190.61
+          },
+          "100-250": {
+            "margin": 3236.48,
+            "bank": 3662.54,
+            "hiring": 358.75,
+            "trees_net": -784.81,
+            "lost_load": -2874.11
+          },
+          "250-299": {
+            "margin": 385.14,
+            "bank": 225.97,
+            "hiring": 162.5,
+            "trees_net": -3.34,
+            "lost_load": -629.96
+          },
+          "0-299": {
+            "margin": 4263.39,
+            "bank": 4426.29,
+            "hiring": 632.5,
+            "trees_net": -795.4,
+            "lost_load": -3694.68
+          }
+        },
+        "direct_gate": null
+      },
+      "Deepseek": {
+        "paired": {
+          "n": 24,
+          "wins": 23,
+          "draws": 0,
+          "mean": 2016.29
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 11,
+            "draws": 0,
+            "mean": 1987.96
+          },
+          {
+            "n": 12,
+            "wins": 12,
+            "draws": 0,
+            "mean": 2044.62
+          }
+        ],
+        "positive_maps": 12,
+        "times": [
+          {
+            "slow": 0,
+            "mean_ms": 554.428,
+            "max_ms": 961.328
+          },
+          {
+            "slow": 0,
+            "mean_ms": 103.69,
+            "max_ms": 283.768
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 11,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.875,
+            1.0
+          ],
+          "margin": [
+            1560.3511,
+            2553.2753
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 588.9,
+            "bank": 247.13,
+            "hiring": 17.5,
+            "trees_net": 324.27,
+            "lost_load": -122.73
+          },
+          "100-250": {
+            "margin": 969.38,
+            "bank": 695.34,
+            "hiring": 58.75,
+            "trees_net": 215.29,
+            "lost_load": -279.4
+          },
+          "250-299": {
+            "margin": 458.01,
+            "bank": 522.05,
+            "hiring": -35.0,
+            "trees_net": -29.04,
+            "lost_load": -173.32
+          },
+          "0-299": {
+            "margin": 2016.29,
+            "bank": 1464.52,
+            "hiring": 41.25,
+            "trees_net": 510.52,
+            "lost_load": -575.45
+          }
+        },
+        "direct_gate": null
+      }
+    },
+    "X2": {
+      "G4": {
+        "paired": {
+          "n": 40,
+          "wins": 22,
+          "draws": 0,
+          "mean": -119.27
+        },
+        "seats": [
+          {
+            "n": 20,
+            "wins": 8,
+            "draws": 0,
+            "mean": -409.19
+          },
+          {
+            "n": 20,
+            "wins": 14,
+            "draws": 0,
+            "mean": 170.65
+          }
+        ],
+        "positive_maps": 10,
+        "times": [
+          {
+            "slow": 0,
+            "mean_ms": 547.87,
+            "max_ms": 724.408
+          },
+          {
+            "slow": 0,
+            "mean_ms": 547.614,
+            "max_ms": 673.761
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 3,
+        "swept_against": 1,
+        "map_ci95": {
+          "wins": [
+            0.45,
+            0.65
+          ],
+          "margin": [
+            -743.5862,
+            444.1398
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 80.91,
+            "bank": 34.11,
+            "hiring": 3.75,
+            "trees_net": 43.05,
+            "lost_load": -30.79
+          },
+          "100-250": {
+            "margin": -94.86,
+            "bank": -53.3,
+            "hiring": 4.5,
+            "trees_net": -46.06,
+            "lost_load": 25.74
+          },
+          "250-299": {
+            "margin": -105.32,
+            "bank": -59.11,
+            "hiring": 1.5,
+            "trees_net": -47.72,
+            "lost_load": 83.28
+          },
+          "0-299": {
+            "margin": -119.27,
+            "bank": -78.3,
+            "hiring": 9.75,
+            "trees_net": -50.72,
+            "lost_load": 78.23
+          }
+        },
+        "direct_gate": false
+      },
+      "Seaborgium": {
+        "paired": {
+          "n": 24,
+          "wins": 18,
+          "draws": 0,
+          "mean": 890.82
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 11,
+            "draws": 0,
+            "mean": 1164.1
+          },
+          {
+            "n": 12,
+            "wins": 7,
+            "draws": 0,
+            "mean": 617.55
+          }
+        ],
+        "positive_maps": 10,
+        "times": [
+          {
+            "slow": 3,
+            "mean_ms": 557.118,
+            "max_ms": 1183.496
+          },
+          {
+            "slow": 0,
+            "mean_ms": 118.971,
+            "max_ms": 545.494
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 6,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.625,
+            0.875
+          ],
+          "margin": [
+            421.3092,
+            1360.8408
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 381.11,
+            "bank": 166.14,
+            "hiring": 13.75,
+            "trees_net": 201.22,
+            "lost_load": -20.11
+          },
+          "100-250": {
+            "margin": 283.77,
+            "bank": 284.01,
+            "hiring": 47.5,
+            "trees_net": -47.74,
+            "lost_load": -225.3
+          },
+          "250-299": {
+            "margin": 225.94,
+            "bank": 237.99,
+            "hiring": -47.5,
+            "trees_net": 35.45,
+            "lost_load": -77.55
+          },
+          "0-299": {
+            "margin": 890.82,
+            "bank": 688.14,
+            "hiring": 13.75,
+            "trees_net": 188.93,
+            "lost_load": -322.96
+          }
+        },
+        "direct_gate": null
+      },
+      "MasterReal": {
+        "paired": {
+          "n": 24,
+          "wins": 23,
+          "draws": 0,
+          "mean": 5477.77
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 12,
+            "draws": 0,
+            "mean": 5497.28
+          },
+          {
+            "n": 12,
+            "wins": 11,
+            "draws": 0,
+            "mean": 5458.26
+          }
+        ],
+        "positive_maps": 12,
+        "times": [
+          {
+            "slow": 2,
+            "mean_ms": 558.234,
+            "max_ms": 1048.488
+          },
+          {
+            "slow": 0,
+            "mean_ms": 493.665,
+            "max_ms": 980.767
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 11,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.875,
+            1.0
+          ],
+          "margin": [
+            4179.9646,
+            6661.93
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 1011.44,
+            "bank": 787.19,
+            "hiring": 81.25,
+            "trees_net": 143.0,
+            "lost_load": -254.78
+          },
+          "100-250": {
+            "margin": 3826.46,
+            "bank": 4026.3,
+            "hiring": 415.0,
+            "trees_net": -614.84,
+            "lost_load": -3198.05
+          },
+          "250-299": {
+            "margin": 639.87,
+            "bank": 534.1,
+            "hiring": 137.5,
+            "trees_net": -31.73,
+            "lost_load": -726.85
+          },
+          "0-299": {
+            "margin": 5477.77,
+            "bank": 5347.59,
+            "hiring": 633.75,
+            "trees_net": -503.57,
+            "lost_load": -4179.68
+          }
+        },
+        "direct_gate": null
+      },
+      "Deepseek": {
+        "paired": {
+          "n": 24,
+          "wins": 24,
+          "draws": 0,
+          "mean": 2191.16
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 12,
+            "draws": 0,
+            "mean": 1900.16
+          },
+          {
+            "n": 12,
+            "wins": 12,
+            "draws": 0,
+            "mean": 2482.15
+          }
+        ],
+        "positive_maps": 12,
+        "times": [
+          {
+            "slow": 4,
+            "mean_ms": 556.308,
+            "max_ms": 1209.594
+          },
+          {
+            "slow": 0,
+            "mean_ms": 104.2,
+            "max_ms": 282.867
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 12,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            1.0,
+            1.0
+          ],
+          "margin": [
+            1684.8941,
+            2728.4901
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 506.73,
+            "bank": 280.26,
+            "hiring": 5.0,
+            "trees_net": 221.47,
+            "lost_load": -63.32
+          },
+          "100-250": {
+            "margin": 982.92,
+            "bank": 529.28,
+            "hiring": 63.75,
+            "trees_net": 389.9,
+            "lost_load": -290.49
+          },
+          "250-299": {
+            "margin": 701.5,
+            "bank": 567.83,
+            "hiring": -26.25,
+            "trees_net": 159.92,
+            "lost_load": -230.01
+          },
+          "0-299": {
+            "margin": 2191.16,
+            "bank": 1377.36,
+            "hiring": 42.5,
+            "trees_net": 771.29,
+            "lost_load": -583.82
+          }
+        },
+        "direct_gate": null
+      }
+    },
+    "X3": {
+      "G4": {
+        "paired": {
+          "n": 40,
+          "wins": 18,
+          "draws": 0,
+          "mean": 75.08
+        },
+        "seats": [
+          {
+            "n": 20,
+            "wins": 6,
+            "draws": 0,
+            "mean": -299.57
+          },
+          {
+            "n": 20,
+            "wins": 12,
+            "draws": 0,
+            "mean": 449.74
+          }
+        ],
+        "positive_maps": 10,
+        "times": [
+          {
+            "slow": 0,
+            "mean_ms": 664.425,
+            "max_ms": 887.526
+          },
+          {
+            "slow": 0,
+            "mean_ms": 548.245,
+            "max_ms": 684.209
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 5,
+        "swept_against": 7,
+        "map_ci95": {
+          "wins": [
+            0.275,
+            0.625
+          ],
+          "margin": [
+            -264.5816,
+            504.138
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": -99.69,
+            "bank": -18.49,
+            "hiring": -6.75,
+            "trees_net": -74.46,
+            "lost_load": -11.99
+          },
+          "100-250": {
+            "margin": 105.73,
+            "bank": 132.82,
+            "hiring": 17.25,
+            "trees_net": -44.34,
+            "lost_load": -158.27
+          },
+          "250-299": {
+            "margin": 69.04,
+            "bank": 107.52,
+            "hiring": 7.5,
+            "trees_net": -45.97,
+            "lost_load": -104.98
+          },
+          "0-299": {
+            "margin": 75.08,
+            "bank": 221.85,
+            "hiring": 18.0,
+            "trees_net": -164.76,
+            "lost_load": -275.25
+          }
+        },
+        "direct_gate": false
+      },
+      "Seaborgium": {
+        "paired": {
+          "n": 10,
+          "wins": 5,
+          "draws": 0,
+          "mean": 365.63
+        },
+        "seats": [
+          {
+            "n": 5,
+            "wins": 3,
+            "draws": 0,
+            "mean": 604.13
+          },
+          {
+            "n": 5,
+            "wins": 2,
+            "draws": 0,
+            "mean": 127.13
+          }
+        ],
+        "positive_maps": 2,
+        "times": [
+          {
+            "slow": 46,
+            "mean_ms": 646.809,
+            "max_ms": 1463.952
+          },
+          {
+            "slow": 0,
+            "mean_ms": 108.961,
+            "max_ms": 585.188
+          }
+        ],
+        "early": 0,
+        "faults": 11,
+        "swept": 2,
+        "swept_against": 2,
+        "map_ci95": {
+          "wins": [
+            0.1,
+            0.9
+          ],
+          "margin": [
+            -463.763,
+            1332.209
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 502.07,
+            "bank": 219.98,
+            "hiring": 18.0,
+            "trees_net": 264.09,
+            "lost_load": -86.35
+          },
+          "100-250": {
+            "margin": -349.06,
+            "bank": -353.5,
+            "hiring": 15.0,
+            "trees_net": -10.57,
+            "lost_load": -14.87
+          },
+          "250-299": {
+            "margin": 212.62,
+            "bank": 163.83,
+            "hiring": -45.0,
+            "trees_net": 93.79,
+            "lost_load": -11.84
+          },
+          "0-299": {
+            "margin": 365.63,
+            "bank": 30.31,
+            "hiring": -12.0,
+            "trees_net": 347.32,
+            "lost_load": -113.07
+          }
+        },
+        "direct_gate": null
+      },
+      "MasterReal": {
+        "paired": {
+          "n": 2,
+          "wins": 1,
+          "draws": 0,
+          "mean": 962.98
+        },
+        "seats": [
+          {
+            "n": 1,
+            "wins": 0,
+            "draws": 0,
+            "mean": -491.95
+          },
+          {
+            "n": 1,
+            "wins": 1,
+            "draws": 0,
+            "mean": 2417.91
+          }
+        ],
+        "positive_maps": 1,
+        "times": [
+          {
+            "slow": 56,
+            "mean_ms": 662.52,
+            "max_ms": 1591.045
+          },
+          {
+            "slow": 2,
+            "mean_ms": 500.24,
+            "max_ms": 1310.064
+          }
+        ],
+        "early": 0,
+        "faults": 14,
+        "swept": 0,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.5,
+            0.5
+          ],
+          "margin": [
+            962.98,
+            962.98
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 495.5,
+            "bank": 517.45,
+            "hiring": 90.0,
+            "trees_net": -111.96,
+            "lost_load": 75.35
+          },
+          "100-250": {
+            "margin": 871.07,
+            "bank": 1011.27,
+            "hiring": 195.0,
+            "trees_net": -335.19,
+            "lost_load": -896.79
+          },
+          "250-299": {
+            "margin": -403.59,
+            "bank": -275.54,
+            "hiring": 120.0,
+            "trees_net": -248.05,
+            "lost_load": -266.08
+          },
+          "0-299": {
+            "margin": 962.98,
+            "bank": 1253.18,
+            "hiring": 405.0,
+            "trees_net": -695.2,
+            "lost_load": -1087.53
+          }
+        },
+        "direct_gate": null
+      },
+      "Deepseek": {
+        "paired": {
+          "n": 8,
+          "wins": 8,
+          "draws": 0,
+          "mean": 2779.12
+        },
+        "seats": [
+          {
+            "n": 4,
+            "wins": 4,
+            "draws": 0,
+            "mean": 2682.79
+          },
+          {
+            "n": 4,
+            "wins": 4,
+            "draws": 0,
+            "mean": 2875.46
+          }
+        ],
+        "positive_maps": 4,
+        "times": [
+          {
+            "slow": 42,
+            "mean_ms": 659.471,
+            "max_ms": 1327.567
+          },
+          {
+            "slow": 0,
+            "mean_ms": 102.514,
+            "max_ms": 243.551
+          }
+        ],
+        "early": 0,
+        "faults": 9,
+        "swept": 4,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            1.0,
+            1.0
+          ],
+          "margin": [
+            2365.975,
+            3198.0588
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 523.35,
+            "bank": 307.57,
+            "hiring": 18.75,
+            "trees_net": 197.03,
+            "lost_load": -142.52
+          },
+          "100-250": {
+            "margin": 1495.64,
+            "bank": 1149.11,
+            "hiring": 93.75,
+            "trees_net": 252.78,
+            "lost_load": -721.69
+          },
+          "250-299": {
+            "margin": 760.13,
+            "bank": 546.19,
+            "hiring": -26.25,
+            "trees_net": 240.19,
+            "lost_load": -125.28
+          },
+          "0-299": {
+            "margin": 2779.12,
+            "bank": 2002.87,
+            "hiring": 86.25,
+            "trees_net": 690.01,
+            "lost_load": -989.49
+          }
+        },
+        "direct_gate": null
+      }
+    },
+    "G4": {
+      "Seaborgium": {
+        "paired": {
+          "n": 24,
+          "wins": 18,
+          "draws": 0,
+          "mean": 821.53
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 9,
+            "draws": 0,
+            "mean": 770.4
+          },
+          {
+            "n": 12,
+            "wins": 9,
+            "draws": 0,
+            "mean": 872.66
+          }
+        ],
+        "positive_maps": 10,
+        "times": [
+          {
+            "slow": 2,
+            "mean_ms": 557.802,
+            "max_ms": 1111.069
+          },
+          {
+            "slow": 0,
+            "mean_ms": 114.138,
+            "max_ms": 633.6
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 7,
+        "swept_against": 1,
+        "map_ci95": {
+          "wins": [
+            0.5417,
+            0.9167
+          ],
+          "margin": [
+            424.2232,
+            1260.4723
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 306.73,
+            "bank": 161.54,
+            "hiring": 6.25,
+            "trees_net": 138.95,
+            "lost_load": 3.25
+          },
+          "100-250": {
+            "margin": 410.82,
+            "bank": 283.9,
+            "hiring": 40.0,
+            "trees_net": 86.92,
+            "lost_load": -125.7
+          },
+          "250-299": {
+            "margin": 103.98,
+            "bank": 85.04,
+            "hiring": -36.25,
+            "trees_net": 55.18,
+            "lost_load": 48.61
+          },
+          "0-299": {
+            "margin": 821.53,
+            "bank": 530.48,
+            "hiring": 10.0,
+            "trees_net": 281.05,
+            "lost_load": -73.84
+          }
+        },
+        "direct_gate": null
+      },
+      "MasterReal": {
+        "paired": {
+          "n": 24,
+          "wins": 22,
+          "draws": 0,
+          "mean": 4630.12
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 10,
+            "draws": 0,
+            "mean": 4097.4
+          },
+          {
+            "n": 12,
+            "wins": 12,
+            "draws": 0,
+            "mean": 5162.83
+          }
+        ],
+        "positive_maps": 11,
+        "times": [
+          {
+            "slow": 7,
+            "mean_ms": 563.96,
+            "max_ms": 1150.617
+          },
+          {
+            "slow": 1,
+            "mean_ms": 469.187,
+            "max_ms": 1123.505
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 10,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.7917,
+            1.0
+          ],
+          "margin": [
+            3066.6784,
+            5999.7724
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 447.48,
+            "bank": 520.76,
+            "hiring": 78.75,
+            "trees_net": -152.03,
+            "lost_load": -23.56
+          },
+          "100-250": {
+            "margin": 3585.04,
+            "bank": 3811.38,
+            "hiring": 387.5,
+            "trees_net": -613.84,
+            "lost_load": -2919.87
+          },
+          "250-299": {
+            "margin": 597.6,
+            "bank": 455.77,
+            "hiring": 143.75,
+            "trees_net": -1.92,
+            "lost_load": -688.34
+          },
+          "0-299": {
+            "margin": 4630.12,
+            "bank": 4787.9,
+            "hiring": 610.0,
+            "trees_net": -767.79,
+            "lost_load": -3631.77
+          }
+        },
+        "direct_gate": null
+      },
+      "Deepseek": {
+        "paired": {
+          "n": 24,
+          "wins": 22,
+          "draws": 0,
+          "mean": 2110.39
+        },
+        "seats": [
+          {
+            "n": 12,
+            "wins": 10,
+            "draws": 0,
+            "mean": 1659.92
+          },
+          {
+            "n": 12,
+            "wins": 12,
+            "draws": 0,
+            "mean": 2560.85
+          }
+        ],
+        "positive_maps": 12,
+        "times": [
+          {
+            "slow": 3,
+            "mean_ms": 557.431,
+            "max_ms": 1028.103
+          },
+          {
+            "slow": 0,
+            "mean_ms": 107.097,
+            "max_ms": 444.921
+          }
+        ],
+        "early": 0,
+        "faults": 0,
+        "swept": 10,
+        "swept_against": 0,
+        "map_ci95": {
+          "wins": [
+            0.7917,
+            1.0
+          ],
+          "margin": [
+            1440.5971,
+            2792.7055
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": 524.67,
+            "bank": 253.39,
+            "hiring": 21.25,
+            "trees_net": 250.03,
+            "lost_load": -97.11
+          },
+          "100-250": {
+            "margin": 1001.99,
+            "bank": 667.53,
+            "hiring": 58.75,
+            "trees_net": 275.72,
+            "lost_load": -414.99
+          },
+          "250-299": {
+            "margin": 583.72,
+            "bank": 520.96,
+            "hiring": -32.5,
+            "trees_net": 95.27,
+            "lost_load": -268.26
+          },
+          "0-299": {
+            "margin": 2110.39,
+            "bank": 1441.88,
+            "hiring": 47.5,
+            "trees_net": 621.01,
+            "lost_load": -780.35
+          }
+        },
+        "direct_gate": null
+      }
+    }
+  },
+  "comparisons": {
+    "X1-G4": {
+      "public": {
+        "n": 70,
+        "maps": 12,
+        "better_maps": 6,
+        "worse_maps": 6,
+        "pairs_up": 6,
+        "pairs_down": 2,
+        "points": {
+          "mean": 0.05714,
+          "ci95": [
+            -0.01515,
+            0.15714
+          ]
+        },
+        "margin": {
+          "mean": 61.23086,
+          "ci95": [
+            -760.45599,
+            857.77943
+          ]
+        },
+        "bank": {
+          "mean": 78.21389,
+          "ci95": [
+            -505.2166,
+            672.57604
+          ]
+        },
+        "trees_net": {
+          "mean": -35.84017,
+          "ci95": [
+            -359.69494,
+            305.48486
+          ]
+        },
+        "early": {
+          "mean": 113.51486,
+          "ci95": [
+            -89.19884,
+            302.143
+          ]
+        },
+        "middle": {
+          "mean": 40.19457,
+          "ci95": [
+            -473.04377,
+            574.0318
+          ]
+        },
+        "late": {
+          "mean": -92.47857,
+          "ci95": [
+            -275.36444,
+            83.85775
+          ]
+        }
+      },
+      "Seaborgium": {
+        "n": 22,
+        "maps": 11,
+        "better_maps": 8,
+        "worse_maps": 3,
+        "pairs_up": 3,
+        "pairs_down": 0,
+        "points": {
+          "mean": 0.13636,
+          "ci95": [
+            0.0,
+            0.27273
+          ]
+        },
+        "margin": {
+          "mean": 697.54136,
+          "ci95": [
+            196.24626,
+            1193.41405
+          ]
+        },
+        "bank": {
+          "mean": 618.64195,
+          "ci95": [
+            115.04893,
+            1192.71811
+          ]
+        },
+        "trees_net": {
+          "mean": 36.62668,
+          "ci95": [
+            -272.07059,
+            342.18926
+          ]
+        },
+        "early": {
+          "mean": 79.16091,
+          "ci95": [
+            -132.89419,
+            290.25383
+          ]
+        },
+        "middle": {
+          "mean": 543.70955,
+          "ci95": [
+            62.1793,
+            998.9076
+          ]
+        },
+        "late": {
+          "mean": 74.67091,
+          "ci95": [
+            -171.86206,
+            309.89178
+          ]
+        }
+      },
+      "MasterReal": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 7,
+        "worse_maps": 5,
+        "pairs_up": 2,
+        "pairs_down": 2,
+        "points": {
+          "mean": 0.0,
+          "ci95": [
+            -0.16667,
+            0.16667
+          ]
+        },
+        "margin": {
+          "mean": -366.72625,
+          "ci95": [
+            -2667.57577,
+            1776.7175
+          ]
+        },
+        "bank": {
+          "mean": -361.61104,
+          "ci95": [
+            -1825.55594,
+            986.27392
+          ]
+        },
+        "trees_net": {
+          "mean": -27.61521,
+          "ci95": [
+            -927.85512,
+            914.08337
+          ]
+        },
+        "early": {
+          "mean": 194.28583,
+          "ci95": [
+            -231.16095,
+            611.74045
+          ]
+        },
+        "middle": {
+          "mean": -348.5525,
+          "ci95": [
+            -1939.08565,
+            1116.28867
+          ]
+        },
+        "late": {
+          "mean": -212.45958,
+          "ci95": [
+            -661.12897,
+            243.39948
+          ]
+        }
+      },
+      "Deepseek": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 4,
+        "worse_maps": 8,
+        "pairs_up": 1,
+        "pairs_down": 0,
+        "points": {
+          "mean": 0.04167,
+          "ci95": [
+            0.0,
+            0.125
+          ]
+        },
+        "margin": {
+          "mean": -94.09667,
+          "ci95": [
+            -799.6083,
+            656.82519
+          ]
+        },
+        "bank": {
+          "mean": 22.64642,
+          "ci95": [
+            -515.55378,
+            571.16253
+          ]
+        },
+        "trees_net": {
+          "mean": -110.49308,
+          "ci95": [
+            -469.14741,
+            259.63205
+          ]
+        },
+        "early": {
+          "mean": 64.235,
+          "ci95": [
+            -152.14083,
+            315.43476
+          ]
+        },
+        "middle": {
+          "mean": -32.61375,
+          "ci95": [
+            -542.25356,
+            465.06447
+          ]
+        },
+        "late": {
+          "mean": -125.71792,
+          "ci95": [
+            -384.98901,
+            125.58327
+          ]
+        }
+      }
+    },
+    "X2-G4": {
+      "public": {
+        "n": 72,
+        "maps": 12,
+        "better_maps": 8,
+        "worse_maps": 4,
+        "pairs_up": 9,
+        "pairs_down": 6,
+        "points": {
+          "mean": 0.04167,
+          "ci95": [
+            -0.05556,
+            0.13889
+          ]
+        },
+        "margin": {
+          "mean": 332.57208,
+          "ci95": [
+            -438.52692,
+            1046.49517
+          ]
+        },
+        "bank": {
+          "mean": 217.61174,
+          "ci95": [
+            -334.03549,
+            763.58321
+          ]
+        },
+        "trees_net": {
+          "mean": 107.46035,
+          "ci95": [
+            -142.81087,
+            336.03272
+          ]
+        },
+        "early": {
+          "mean": 206.79986,
+          "ci95": [
+            62.20026,
+            338.37012
+          ]
+        },
+        "middle": {
+          "mean": 31.76792,
+          "ci95": [
+            -490.40076,
+            504.89044
+          ]
+        },
+        "late": {
+          "mean": 94.00431,
+          "ci95": [
+            -125.99252,
+            307.31402
+          ]
+        }
+      },
+      "Seaborgium": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 6,
+        "worse_maps": 6,
+        "pairs_up": 5,
+        "pairs_down": 5,
+        "points": {
+          "mean": 0.0,
+          "ci95": [
+            -0.16667,
+            0.16667
+          ]
+        },
+        "margin": {
+          "mean": 69.29167,
+          "ci95": [
+            -511.51845,
+            651.07795
+          ]
+        },
+        "bank": {
+          "mean": 157.66142,
+          "ci95": [
+            -361.22241,
+            701.65633
+          ]
+        },
+        "trees_net": {
+          "mean": -92.11975,
+          "ci95": [
+            -391.07348,
+            200.35771
+          ]
+        },
+        "early": {
+          "mean": 74.37875,
+          "ci95": [
+            -71.00013,
+            225.36546
+          ]
+        },
+        "middle": {
+          "mean": -127.04917,
+          "ci95": [
+            -683.53889,
+            480.98022
+          ]
+        },
+        "late": {
+          "mean": 121.96208,
+          "ci95": [
+            -131.5427,
+            384.8148
+          ]
+        }
+      },
+      "MasterReal": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 6,
+        "worse_maps": 6,
+        "pairs_up": 2,
+        "pairs_down": 1,
+        "points": {
+          "mean": 0.04167,
+          "ci95": [
+            -0.08333,
+            0.16667
+          ]
+        },
+        "margin": {
+          "mean": 847.655,
+          "ci95": [
+            -1007.52119,
+            2829.65972
+          ]
+        },
+        "bank": {
+          "mean": 559.69008,
+          "ci95": [
+            -699.04069,
+            1993.3673
+          ]
+        },
+        "trees_net": {
+          "mean": 264.21492,
+          "ci95": [
+            -418.26708,
+            881.11015
+          ]
+        },
+        "early": {
+          "mean": 563.9575,
+          "ci95": [
+            255.40605,
+            865.83793
+          ]
+        },
+        "middle": {
+          "mean": 241.42167,
+          "ci95": [
+            -1104.77972,
+            1537.67856
+          ]
+        },
+        "late": {
+          "mean": 42.27583,
+          "ci95": [
+            -471.86374,
+            632.82475
+          ]
+        }
+      },
+      "Deepseek": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 6,
+        "worse_maps": 6,
+        "pairs_up": 2,
+        "pairs_down": 0,
+        "points": {
+          "mean": 0.08333,
+          "ci95": [
+            0.0,
+            0.20833
+          ]
+        },
+        "margin": {
+          "mean": 80.76958,
+          "ci95": [
+            -630.81735,
+            800.30778
+          ]
+        },
+        "bank": {
+          "mean": -64.51629,
+          "ci95": [
+            -578.81707,
+            449.94851
+          ]
+        },
+        "trees_net": {
+          "mean": 150.28587,
+          "ci95": [
+            -183.36066,
+            505.55264
+          ]
+        },
+        "early": {
+          "mean": -17.93667,
+          "ci95": [
+            -200.1852,
+            188.88969
+          ]
+        },
+        "middle": {
+          "mean": -19.06875,
+          "ci95": [
+            -453.95591,
+            461.1142
+          ]
+        },
+        "late": {
+          "mean": 117.775,
+          "ci95": [
+            -164.54511,
+            373.63196
+          ]
+        }
+      }
+    },
+    "X3-G4": {
+      "public": {
+        "n": 20,
+        "maps": 8,
+        "better_maps": 4,
+        "worse_maps": 4,
+        "pairs_up": 3,
+        "pairs_down": 6,
+        "points": {
+          "mean": -0.15,
+          "ci95": [
+            -0.5,
+            0.25
+          ]
+        },
+        "margin": {
+          "mean": -280.8355,
+          "ci95": [
+            -1237.44257,
+            672.444
+          ]
+        },
+        "bank": {
+          "mean": -320.41295,
+          "ci95": [
+            -1223.4948,
+            577.6648
+          ]
+        },
+        "trees_net": {
+          "mean": 48.57745,
+          "ci95": [
+            -382.77275,
+            542.11139
+          ]
+        },
+        "early": {
+          "mean": -7.62,
+          "ci95": [
+            -190.70765,
+            253.62611
+          ]
+        },
+        "middle": {
+          "mean": -363.6405,
+          "ci95": [
+            -1306.15056,
+            519.73364
+          ]
+        },
+        "late": {
+          "mean": 90.425,
+          "ci95": [
+            -204.403,
+            390.336
+          ]
+        }
+      },
+      "Seaborgium": {
+        "n": 10,
+        "maps": 5,
+        "better_maps": 2,
+        "worse_maps": 3,
+        "pairs_up": 2,
+        "pairs_down": 5,
+        "points": {
+          "mean": -0.3,
+          "ci95": [
+            -0.9,
+            0.4
+          ]
+        },
+        "margin": {
+          "mean": -664.272,
+          "ci95": [
+            -1938.585,
+            610.041
+          ]
+        },
+        "bank": {
+          "mean": -687.0062,
+          "ci95": [
+            -1810.2324,
+            436.22
+          ]
+        },
+        "trees_net": {
+          "mean": 34.7342,
+          "ci95": [
+            -489.131,
+            558.5994
+          ]
+        },
+        "early": {
+          "mean": 105.719,
+          "ci95": [
+            -306.853,
+            454.467
+          ]
+        },
+        "middle": {
+          "mean": -882.197,
+          "ci95": [
+            -1872.905,
+            268.287
+          ]
+        },
+        "late": {
+          "mean": 112.206,
+          "ci95": [
+            -278.222,
+            570.195
+          ]
+        }
+      },
+      "MasterReal": {
+        "n": 2,
+        "maps": 1,
+        "better_maps": 0,
+        "worse_maps": 1,
+        "pairs_up": 0,
+        "pairs_down": 1,
+        "points": {
+          "mean": -0.5,
+          "ci95": [
+            -0.5,
+            -0.5
+          ]
+        },
+        "margin": {
+          "mean": -1856.875,
+          "ci95": [
+            -1856.875,
+            -1856.875
+          ]
+        },
+        "bank": {
+          "mean": -2036.1325,
+          "ci95": [
+            -2036.1325,
+            -2036.1325
+          ]
+        },
+        "trees_net": {
+          "mean": 329.2575,
+          "ci95": [
+            329.2575,
+            329.2575
+          ]
+        },
+        "early": {
+          "mean": 341.03,
+          "ci95": [
+            341.03,
+            341.03
+          ]
+        },
+        "middle": {
+          "mean": -2001.5,
+          "ci95": [
+            -2001.5,
+            -2001.5
+          ]
+        },
+        "late": {
+          "mean": -196.405,
+          "ci95": [
+            -196.405,
+            -196.405
+          ]
+        }
+      },
+      "Deepseek": {
+        "n": 8,
+        "maps": 4,
+        "better_maps": 3,
+        "worse_maps": 1,
+        "pairs_up": 1,
+        "pairs_down": 0,
+        "points": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "margin": {
+          "mean": 592.47,
+          "ci95": [
+            -357.14375,
+            1357.66875
+          ]
+        },
+        "bank": {
+          "mean": 566.7585,
+          "ci95": [
+            -190.46512,
+            1442.60387
+          ]
+        },
+        "trees_net": {
+          "mean": -4.2885,
+          "ci95": [
+            -876.31237,
+            964.20562
+          ]
+        },
+        "early": {
+          "mean": -236.45625,
+          "ci95": [
+            -668.645,
+            144.76125
+          ]
+        },
+        "middle": {
+          "mean": 694.02,
+          "ci95": [
+            -227.50875,
+            1467.18125
+          ]
+        },
+        "late": {
+          "mean": 134.90625,
+          "ci95": [
+            -325.1325,
+            615.6
+          ]
+        }
+      }
+    },
+    "X2-X1": {
+      "public": {
+        "n": 70,
+        "maps": 12,
+        "better_maps": 7,
+        "worse_maps": 5,
+        "pairs_up": 4,
+        "pairs_down": 5,
+        "points": {
+          "mean": -0.01429,
+          "ci95": [
+            -0.08824,
+            0.07143
+          ]
+        },
+        "margin": {
+          "mean": 298.90014,
+          "ci95": [
+            -275.64477,
+            975.64614
+          ]
+        },
+        "bank": {
+          "mean": 141.38643,
+          "ci95": [
+            -319.77634,
+            629.69165
+          ]
+        },
+        "trees_net": {
+          "mean": 168.65657,
+          "ci95": [
+            -190.57158,
+            519.62037
+          ]
+        },
+        "early": {
+          "mean": 85.56329,
+          "ci95": [
+            -44.57004,
+            222.40398
+          ]
+        },
+        "middle": {
+          "mean": 34.22329,
+          "ci95": [
+            -433.24937,
+            536.56642
+          ]
+        },
+        "late": {
+          "mean": 179.11357,
+          "ci95": [
+            13.61198,
+            337.01253
+          ]
+        }
+      },
+      "Seaborgium": {
+        "n": 22,
+        "maps": 11,
+        "better_maps": 3,
+        "worse_maps": 8,
+        "pairs_up": 1,
+        "pairs_down": 4,
+        "points": {
+          "mean": -0.13636,
+          "ci95": [
+            -0.31818,
+            0.04545
+          ]
+        },
+        "margin": {
+          "mean": -564.49682,
+          "ci95": [
+            -1302.01327,
+            196.36276
+          ]
+        },
+        "bank": {
+          "mean": -460.10327,
+          "ci95": [
+            -1307.15555,
+            348.08707
+          ]
+        },
+        "trees_net": {
+          "mean": -66.21173,
+          "ci95": [
+            -418.9535,
+            325.40655
+          ]
+        },
+        "early": {
+          "mean": -41.38955,
+          "ci95": [
+            -249.71151,
+            176.87556
+          ]
+        },
+        "middle": {
+          "mean": -549.49227,
+          "ci95": [
+            -1299.55892,
+            254.67449
+          ]
+        },
+        "late": {
+          "mean": 26.385,
+          "ci95": [
+            -248.76178,
+            306.89637
+          ]
+        }
+      },
+      "MasterReal": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 7,
+        "worse_maps": 5,
+        "pairs_up": 2,
+        "pairs_down": 1,
+        "points": {
+          "mean": 0.04167,
+          "ci95": [
+            -0.08333,
+            0.16667
+          ]
+        },
+        "margin": {
+          "mean": 1214.38125,
+          "ci95": [
+            -491.99611,
+            3185.82292
+          ]
+        },
+        "bank": {
+          "mean": 921.30112,
+          "ci95": [
+            -218.20747,
+            2247.35286
+          ]
+        },
+        "trees_net": {
+          "mean": 291.83012,
+          "ci95": [
+            -494.29888,
+            1056.42559
+          ]
+        },
+        "early": {
+          "mean": 369.67167,
+          "ci95": [
+            35.89825,
+            718.85837
+          ]
+        },
+        "middle": {
+          "mean": 589.97417,
+          "ci95": [
+            -718.43902,
+            2095.54978
+          ]
+        },
+        "late": {
+          "mean": 254.73542,
+          "ci95": [
+            -116.5308,
+            654.39566
+          ]
+        }
+      },
+      "Deepseek": {
+        "n": 24,
+        "maps": 12,
+        "better_maps": 5,
+        "worse_maps": 7,
+        "pairs_up": 1,
+        "pairs_down": 0,
+        "points": {
+          "mean": 0.04167,
+          "ci95": [
+            0.0,
+            0.125
+          ]
+        },
+        "margin": {
+          "mean": 174.86625,
+          "ci95": [
+            -236.72221,
+            684.94218
+          ]
+        },
+        "bank": {
+          "mean": -87.16271,
+          "ci95": [
+            -417.84523,
+            273.49975
+          ]
+        },
+        "trees_net": {
+          "mean": 260.77896,
+          "ci95": [
+            -53.10662,
+            585.58394
+          ]
+        },
+        "early": {
+          "mean": -82.17167,
+          "ci95": [
+            -306.08209,
+            135.11699
+          ]
+        },
+        "middle": {
+          "mean": 13.545,
+          "ci95": [
+            -344.59564,
+            359.23408
+          ]
+        },
+        "late": {
+          "mean": 243.49292,
+          "ci95": [
+            -16.80855,
+            529.51424
+          ]
+        }
+      },
+      "G4": {
+        "n": 40,
+        "maps": 20,
+        "better_maps": 8,
+        "worse_maps": 12,
+        "pairs_up": 10,
+        "pairs_down": 11,
+        "points": {
+          "mean": -0.025,
+          "ci95": [
+            -0.2,
+            0.15
+          ]
+        },
+        "margin": {
+          "mean": -269.06325,
+          "ci95": [
+            -897.97371,
+            337.37608
+          ]
+        },
+        "bank": {
+          "mean": 9.7501,
+          "ci95": [
+            -436.69858,
+            494.80368
+          ]
+        },
+        "trees_net": {
+          "mean": -282.56335,
+          "ci95": [
+            -580.37215,
+            -8.25552
+          ]
+        },
+        "early": {
+          "mean": 49.2545,
+          "ci95": [
+            -90.51604,
+            178.40253
+          ]
+        },
+        "middle": {
+          "mean": -165.8375,
+          "ci95": [
+            -658.61741,
+            409.97342
+          ]
+        },
+        "late": {
+          "mean": -152.48025,
+          "ci95": [
+            -413.42076,
+            66.10411
+          ]
+        }
+      }
+    },
+    "X3-X2": {
+      "public": {
+        "n": 20,
+        "maps": 8,
+        "better_maps": 5,
+        "worse_maps": 3,
+        "pairs_up": 2,
+        "pairs_down": 5,
+        "points": {
+          "mean": -0.15,
+          "ci95": [
+            -0.45,
+            0.11111
+          ]
+        },
+        "margin": {
+          "mean": -53.007,
+          "ci95": [
+            -842.656,
+            615.44611
+          ]
+        },
+        "bank": {
+          "mean": -56.5265,
+          "ci95": [
+            -845.14294,
+            623.84931
+          ]
+        },
+        "trees_net": {
+          "mean": -21.9805,
+          "ci95": [
+            -208.61145,
+            175.41714
+          ]
+        },
+        "early": {
+          "mean": 28.5025,
+          "ci95": [
+            -161.36333,
+            237.0946
+          ]
+        },
+        "middle": {
+          "mean": 27.6975,
+          "ci95": [
+            -599.08167,
+            550.3825
+          ]
+        },
+        "late": {
+          "mean": -109.207,
+          "ci95": [
+            -460.42,
+            140.575
+          ]
+        }
+      },
+      "Seaborgium": {
+        "n": 10,
+        "maps": 5,
+        "better_maps": 2,
+        "worse_maps": 3,
+        "pairs_up": 2,
+        "pairs_down": 4,
+        "points": {
+          "mean": -0.2,
+          "ci95": [
+            -0.7,
+            0.3
+          ]
+        },
+        "margin": {
+          "mean": -121.159,
+          "ci95": [
+            -1320.582,
+            1234.957
+          ]
+        },
+        "bank": {
+          "mean": -246.6404,
+          "ci95": [
+            -1381.2808,
+            1127.6561
+          ]
+        },
+        "trees_net": {
+          "mean": 89.4814,
+          "ci95": [
+            -94.8346,
+            312.7805
+          ]
+        },
+        "early": {
+          "mean": 70.448,
+          "ci95": [
+            -234.536,
+            361.756
+          ]
+        },
+        "middle": {
+          "mean": -175.708,
+          "ci95": [
+            -973.809,
+            622.393
+          ]
+        },
+        "late": {
+          "mean": -15.899,
+          "ci95": [
+            -638.711,
+            700.471
+          ]
+        }
+      },
+      "MasterReal": {
+        "n": 2,
+        "maps": 1,
+        "better_maps": 0,
+        "worse_maps": 1,
+        "pairs_up": 0,
+        "pairs_down": 1,
+        "points": {
+          "mean": -0.5,
+          "ci95": [
+            -0.5,
+            -0.5
+          ]
+        },
+        "margin": {
+          "mean": -1694.685,
+          "ci95": [
+            -1694.685,
+            -1694.685
+          ]
+        },
+        "bank": {
+          "mean": -1328.721,
+          "ci95": [
+            -1328.721,
+            -1328.721
+          ]
+        },
+        "trees_net": {
+          "mean": -245.964,
+          "ci95": [
+            -245.964,
+            -245.964
+          ]
+        },
+        "early": {
+          "mean": 39.015,
+          "ci95": [
+            39.015,
+            39.015
+          ]
+        },
+        "middle": {
+          "mean": -860.57,
+          "ci95": [
+            -860.57,
+            -860.57
+          ]
+        },
+        "late": {
+          "mean": -873.13,
+          "ci95": [
+            -873.13,
+            -873.13
+          ]
+        }
+      },
+      "Deepseek": {
+        "n": 8,
+        "maps": 4,
+        "better_maps": 3,
+        "worse_maps": 1,
+        "pairs_up": 0,
+        "pairs_down": 0,
+        "points": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "margin": {
+          "mean": 442.6025,
+          "ci95": [
+            -782.28625,
+            1486.16375
+          ]
+        },
+        "bank": {
+          "mean": 499.1645,
+          "ci95": [
+            -514.75388,
+            1537.39413
+          ]
+        },
+        "trees_net": {
+          "mean": -105.312,
+          "ci95": [
+            -420.887,
+            171.64875
+          ]
+        },
+        "early": {
+          "mean": -26.5575,
+          "ci95": [
+            -569.3575,
+            445.9675
+          ]
+        },
+        "middle": {
+          "mean": 504.02125,
+          "ci95": [
+            49.28,
+            1105.715
+          ]
+        },
+        "late": {
+          "mean": -34.86125,
+          "ci95": [
+            -679.65625,
+            321.555
+          ]
+        }
+      },
+      "G4": {
+        "n": 40,
+        "maps": 20,
+        "better_maps": 10,
+        "worse_maps": 10,
+        "pairs_up": 6,
+        "pairs_down": 10,
+        "points": {
+          "mean": -0.1,
+          "ci95": [
+            -0.275,
+            0.075
+          ]
+        },
+        "margin": {
+          "mean": 194.35475,
+          "ci95": [
+            -270.34683,
+            737.69387
+          ]
+        },
+        "bank": {
+          "mean": 300.14535,
+          "ci95": [
+            -17.93514,
+            657.07657
+          ]
+        },
+        "trees_net": {
+          "mean": -114.0406,
+          "ci95": [
+            -572.07499,
+            391.46322
+          ]
+        },
+        "early": {
+          "mean": -180.606,
+          "ci95": [
+            -336.83753,
+            -24.10937
+          ]
+        },
+        "middle": {
+          "mean": 200.59425,
+          "ci95": [
+            -193.86868,
+            624.57115
+          ]
+        },
+        "late": {
+          "mean": 174.3665,
+          "ci95": [
+            -3.13316,
+            360.10942
+          ]
+        }
+      }
+    }
+  },
+  "raw": "82f8c3ee70b67817a281d9ccf38e33be5a3b5c95c9fe7550b8de27ee6e811bf1",
+  "schedule": "a022176af2a4ca0fdeed64719ac7d000826ad17d7630cbea197cb10e39f9fe41"
+}

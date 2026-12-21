@@ -1,0 +1,37 @@
+{
+  "candidates": {
+    "X1": [
+      64,
+      6
+    ],
+    "X2": [
+      64,
+      6
+    ],
+    "X3": [
+      96,
+      9
+    ]
+  },
+  "g4": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+  "tag": "carbon-baseline-genesis-g4",
+  "commit": "c7f76304c55af528f0f4fc9d846d19ad00cca354",
+  "train_script": "8eaf945de235c09302427a35109b50b75f073bfc89a0c4fe1b0fe42fd796a9b9",
+  "model": "7e33704d2d3b337777ecae30bdbfd5d9efed136469663c886a8384d2dc8f4edc",
+  "optimizer": "AdamW + OneCycleLR",
+  "seed": 54127,
+  "epochs": 12,
+  "data": "76a70b0f0b267bda866876801c8d318dacb73c305d449986984bb8a72de0850b",
+  "sources": "2a927a39b47f25d500f7633d0fc09223377caa57bccb79f699c2d34c847dd827",
+  "torch": "2.5.1",
+  "device": "mps",
+  "fallback": false,
+  "shared_logic": [
+    "selection",
+    "augmentation",
+    "search",
+    "calibration"
+  ],
+  "pick": "worker_ce + 0.45*base_ce + 0.0003*value_mae30 on latest validation",
+  "size_max_exclusive": 10000000
+}

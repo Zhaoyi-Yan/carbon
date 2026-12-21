@@ -1,0 +1,114 @@
+{
+  "variants": [
+    "X1",
+    "X2",
+    "X3"
+  ],
+  "baseline": {
+    "sha256": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+    "tag": "carbon-baseline-genesis-g4",
+    "commit": "c7f76304c55af528f0f4fc9d846d19ad00cca354"
+  },
+  "public": {
+    "Seaborgium": {
+      "sha256": "cddd0edca159afa9e23c3c0b88df1c16214683d0041782145f5c0f16c0c41592",
+      "source": "https://117.72.210.134/source/46519fd1fc10c79bbb3b341ea733d083",
+      "opposing_seats": 6,
+      "name": "Seaborgium",
+      "board": "heavy",
+      "board_rank": 23,
+      "id": "46519fd1fc10c79bbb3b341ea733d083",
+      "games": 31,
+      "wins": 18
+    },
+    "MasterReal": {
+      "sha256": "e7250d2b4c4ce28acd202e49cc61d3337549b47f16c1fa3050d84c8d234b15a6",
+      "source": "https://117.72.210.134/source/ee40d3682b14f2cf28674bec9386b448",
+      "opposing_seats": 1,
+      "name": "Master-Real",
+      "board": "heavy",
+      "board_rank": 63,
+      "id": "ee40d3682b14f2cf28674bec9386b448",
+      "games": 673,
+      "wins": 406
+    },
+    "Deepseek": {
+      "sha256": "bc982f0e4af49921b1540014c8e9ea1bb8b3020a19d61d882b7556d206667cbe",
+      "source": "https://117.72.210.134/source/021da77b279a24952426efa86876174e",
+      "opposing_seats": 0,
+      "name": "deepseek v1",
+      "board": "light",
+      "board_rank": 4,
+      "id": "021da77b279a24952426efa86876174e",
+      "games": 46,
+      "wins": 31
+    }
+  },
+  "board": "6178c6a8c26c5ad197cb38ca356b1e2c411e37f641dd9ac4422afc8d711b7709",
+  "training": "c4f36029353f4e1ea4a17aa49a2174e31a8e773d4b1851a1d8a6691963424992",
+  "seeds": [
+    1650246700,
+    851328447,
+    984325213,
+    2063405904,
+    948207946,
+    1003638626,
+    352045035,
+    1008744676,
+    1851226527,
+    1654700715,
+    2018937236,
+    1281739750,
+    899433914,
+    691749492,
+    1050869227,
+    1687949209,
+    415189271,
+    467723350,
+    601329990,
+    280041153
+  ],
+  "layouts": [
+    "c5e8175dd6904147500f79e49831bca47d5b6115f570be5436c83c02f5e3b327",
+    "1b73d7f19e07336248121df2f99a688c1dfe11c5a4b50973a67f1fece421aa26",
+    "41dd913fb56aea568fbfa4082511164410c35ab02f583d85d2b7ff3ea28e5507",
+    "55f24bf0a4b0489f949c2e472ec5b7362a3a5c6fa94b50df7e7885a2c9c4de34",
+    "9874ed052a48ecf6ad4bcdc9e570b2d8e60caf4adba045352a353d1924b366b6",
+    "22b491f9ec5571a6f1c838ba0a0f952e23614ab682f24a5fbb0ab5cbcbf6289d",
+    "005336e08136b66bcb66b89784913bea448a54afdd2b2012e18d8e4d7591ba04",
+    "f32973e7ecafb08dfa70615b018227836f6de21a15f83db555c09a8a9ad3ec64",
+    "4e1c188b9da5f7293f227e9101aadbcf53893aceeaf6011ead8397ac83d7b17e",
+    "e1aff05606f698cb285a4307fdd50a4601da8fd2b5c420bdc27f51bd6a6cd1c4",
+    "41dcde11529e314efa909e69661892fc7bbaccb80fc4e5fa9f262dd3e2f7d7f6",
+    "fde7e556f692b7e7aba93872f74df639982d574b70f0dd4b71bc6c612a15ec2c",
+    "341350003ef170d906ba22df7b87360518efd9b91c45b4a76998f9e10e0dca93",
+    "5d43e504083b2d534fd31f363aebd0f083d67dbecf9568103575280217a33a73",
+    "3687797848c16e15672d4b1dd0085cbce7ff117fd0d2070c3920120a2da133d2",
+    "2637068aa7eed7aa0d1add876a1778ec310e8e3cf9dc81586bcce05263d6726a",
+    "f2c52463f3607bf2a56ddb385be3097863eee8db92c7b898648c5f8bb191b86f",
+    "fc88e61f9fa04d219ed72991648f12a7d3039d6e328f006d447efe9fd2079ba9",
+    "b273622ed14469ca215be8c1d736405411a71478d04259d8cdf2df7bb29386d9",
+    "2be4ffd506c28125ba1385c22dc45162ceb56f57e8aa8bd379010f7e633266cb"
+  ],
+  "public_maps": [
+    1650246700,
+    851328447,
+    984325213,
+    2063405904,
+    948207946,
+    1003638626,
+    352045035,
+    1008744676,
+    1851226527,
+    1654700715,
+    2018937236,
+    1281739750
+  ],
+  "gate": "G4: all 40 full games, >=27 wins, >10 per seat, >=15 positive map sums and mean margin >0. Each public strategy: 24 full games, >12 wins, positive margin. Across public opponents: same-map paired points gain over G4 >=0 and margin gain >0. No slow step for the candidate. Qualifies only for a new-map confirmation, no auto promotion.",
+  "jobs": 8,
+  "order": 75366931,
+  "counts": [
+    120,
+    288
+  ]
+}
