@@ -6,8 +6,10 @@ from datetime import datetime, timezone, timedelta
 import gzip
 import json
 import sys
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent/'kunlun'))
-import study
+import importlib.util
+spec = importlib.util.spec_from_file_location('kunlun_study', Path(__file__).resolve().parent.parent/'kunlun/study.py')
+study = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(study)
 
 YIG = '439bfeacde3d9d5239aa0e408e97c501'
 SITE = 'https://117.72.210.134'

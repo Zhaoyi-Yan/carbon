@@ -1,0 +1,52 @@
+{
+  "strategy": "Genesis-X4-A.py",
+  "sha256": "92630885ec1e8a033eecdc6e59e7dbbfe5f40299a1cc149f8b2e3ff07b3b88eb",
+  "fixture_sha256": "dbd8826677db48af7da64cae0399bde9c65df00c66ff68bd5472e3f85692a085",
+  "fixture": "replays/a3198163a072bf0de07df2183d23fc83-1.json.gz",
+  "load_s": 1.8428331249742769,
+  "loaded": {
+    "rss_mib": 288.828125,
+    "peak_mib": 288.828125
+  },
+  "end": {
+    "rss_mib": 134.015625,
+    "peak_mib": 304.671875
+  },
+  "steps": 299,
+  "max_ms": 703.5801250021905,
+  "mean_ms": 555.8998985919769,
+  "slow": 0,
+  "search": {
+    "turns": 299,
+    "probed": 268,
+    "refined": 238,
+    "changed": 88,
+    "nodes": 17105,
+    "depth": 950,
+    "deadline": 293
+  },
+  "probe": [
+    {
+      "seed": 376279398,
+      "turn": 9,
+      "seat": 0,
+      "action": {
+        "player-0-worker-0": "RIGHT",
+        "player-0-worker-1": "LEFT",
+        "player-0-recrtCenter-0": "RECPLANTER"
+      },
+      "cash": 49.79
+    },
+    {
+      "seed": 376279398,
+      "turn": 9,
+      "seat": 1,
+      "action": {
+        "player-1-worker-0": "LEFT",
+        "player-1-worker-1": "RIGHT",
+        "player-1-recrtCenter-1": "RECPLANTER"
+      },
+      "cash": 49.79
+    }
+  ]
+}

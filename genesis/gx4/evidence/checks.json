@@ -1,0 +1,22 @@
+{
+  "schedule": "c5b685a572d2c3efbc9e58629590910e640b95baf8814eed018ff96ae9390441",
+  "schedule_checks": {
+    "singleton": true,
+    "independent_holdout": true,
+    "diagnostic_exclusion": true
+  },
+  "modules": {
+    "cash_guard": true,
+    "one_versus_two": true,
+    "payoff_equivariance": true,
+    "shared_deposit": true,
+    "unreachable": true,
+    "tree_expiry": true
+  },
+  "cache": {
+    "equal_inputs": true,
+    "rejected_stale": true,
+    "max_worker_error": 2.9206275939941406e-06,
+    "max_hire_error": 1.5497207641601562e-06
+  }
+}
