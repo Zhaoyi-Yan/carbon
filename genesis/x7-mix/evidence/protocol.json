@@ -1,0 +1,61 @@
+{
+  "commit": "ae89f6e295b8e064f3327261a030f3d1ca884f74",
+  "policy": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "value": "c5eb58be8065802c5eb863d2b32b4e05308069341ea1c187ab1ca7c8b1acb5b1",
+  "previous": "9045f8b79ac2d5a29f957787684616a936e29818a02297f883cd93929990a296",
+  "parent": "772460a30971b201a4b94fd6bab44fc1094dad2ddc52e67a352957dae3c1d8aa",
+  "supplement": "d58b5282a8cc2fa9360a976c10c4d9dbfebe392ec914bb8975ec36b03e5d54f2",
+  "scripts": {
+    "foundation.py": "0b30a5e511261e3d7c496f7ba6b2e83f90d687a4895481f5ec33128e124629d5",
+    "tactics.py": "dcbe7fbdaacc3a18119e4e7a563685ad5c8c56cfd3fd8d60c5fa553b02cda842",
+    "experiment.py": "fed4859b4ede5ebb76e997714fb2bb15f6290036eab2a02d7b8e010c8be001c8"
+  },
+  "frozen_helpers": {
+    "common.py": "0d317cfecd1e3e5e5032b43810f4d5f4ad5a697dc2fcc3903fa532b7f84c08bf",
+    "behavior.py": "da777a696d8cd05aa04561ccbcdced0e2d4fd57959c7cbbb8b4c77053df0bd65",
+    "simulate.py": "606af5bfc6e9ecdd4fb800e7bfe414fa744b80031a01af704d5778b91b2e736e"
+  },
+  "panels": {
+    "maps": "9867418154d157b437ed5ebb67a901ad28db3fa2ca0fcc79ebe981d42fcbfaba",
+    "roots": "a193b57816a77d99c11233e931c2892a06893adbd8f1c013aebb394622c7bacc"
+  },
+  "methods": [
+    "A equal D4 + mean",
+    "B tactical mix + weighted mean",
+    "C equal D4 + tail adjustment",
+    "D tactical mix + tail adjustment"
+  ],
+  "ablation": "same diverse paths with static prior weights and mean; no new rollouts",
+  "modes": [
+    "neutral",
+    "neutral2",
+    "return",
+    "harvest",
+    "intercept",
+    "block",
+    "forest",
+    "protect"
+  ],
+  "prior": [
+    0.16,
+    0.16,
+    0.14,
+    0.12,
+    0.11,
+    0.11,
+    0.1,
+    0.1
+  ],
+  "history": 16,
+  "switch": 0.12,
+  "evidence": 0.35,
+  "prior_floor": 0.35,
+  "tail": 0.25,
+  "risk_weight": 0.25,
+  "sim_steps": 6,
+  "orientations": 8,
+  "forecast": "one forecast per independent public map. Coverage of true location at +6, weighted modal hit, probability Brier with death token. Higher coverage and hit, lower Brier.",
+  "actions": "paired change in actor cash margin at +20 vs always taking original action. Ties keep original. Compare B,C,D to A and D to B. Separate main 190 and 45 loss-selected robustness cases.",
+  "secondary": "13 additional G14 archived starts. First distinct intervention, fixed order, same opposing first move. Different policies may continue to intervene, so these outcomes remain separate.",
+  "caution": "All primary point directions must improve before claiming simultaneous improvement. Use 3000 map bootstrap replicates to assess uncertainty. No tuning on results or new training."
+}
