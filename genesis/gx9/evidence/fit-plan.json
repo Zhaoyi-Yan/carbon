@@ -1,0 +1,18 @@
+{
+  "data": "a7aa6d32f6de5c758908fbdac8f47cbce091f01ca01598438aa244cb86b02cc8",
+  "script": "bb9840eb49e917b035d4b9f577dbe0e5e736f71d489910b05a6c24dc39041d88",
+  "inference": "28bca0b79ccfa87ea19d1016b9cc5fdbeee1df621420bd53d4d71da76b502bb9",
+  "device": "mps",
+  "fallback": false,
+  "torch": "2.5.1",
+  "seed": 917231,
+  "epochs": 32,
+  "batch": 512,
+  "gains": [
+    0.08,
+    0.18,
+    0.32
+  ],
+  "loss": "Huber on residual and 1.5 times paired residual Huber",
+  "selection": "min validation MAE + paired MAE. Choose gain by mean validation one-ply improvement; ties favor smaller gain. If validation is negative, retain experimental status. Evaluate once on separate maps. No online submission."
+}

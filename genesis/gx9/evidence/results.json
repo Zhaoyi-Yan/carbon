@@ -1,0 +1,1507 @@
+{
+  "selected": "X9",
+  "screen": {},
+  "combination": {
+    "tested": null
+  },
+  "games": 10,
+  "holdout": {
+    "X8safe": {
+      "summary": {
+        "paired": {
+          "n": 8,
+          "wins": 3,
+          "draws": 0,
+          "mean": -73.83
+        },
+        "seats": [
+          {
+            "n": 4,
+            "wins": 2,
+            "draws": 0,
+            "mean": 29.05
+          },
+          {
+            "n": 4,
+            "wins": 1,
+            "draws": 0,
+            "mean": -176.7
+          }
+        ],
+        "positive_maps": 1,
+        "times": [
+          {
+            "slow": 0,
+            "mean_ms": 536.821,
+            "max_ms": 633.633
+          },
+          {
+            "slow": 0,
+            "mean_ms": 535.441,
+            "max_ms": 695.776
+          }
+        ],
+        "early": 1,
+        "faults": 0,
+        "swept": 0,
+        "swept_against": 1,
+        "map_ci95": {
+          "wins": [
+            0.125,
+            0.5
+          ],
+          "margin": [
+            -524.2925,
+            366.2525
+          ]
+        },
+        "periods": {
+          "0-100": {
+            "margin": -107.58,
+            "bank": 118.4,
+            "hiring": 0.0,
+            "trees_net": -225.98,
+            "lost_load": 19.93
+          },
+          "100-250": {
+            "margin": 75.09,
+            "bank": -245.06,
+            "hiring": -18.75,
+            "trees_net": 338.91,
+            "lost_load": 8.58
+          },
+          "250-299": {
+            "margin": -41.34,
+            "bank": -51.64,
+            "hiring": 11.25,
+            "trees_net": -0.95,
+            "lost_load": -42.6
+          },
+          "0-299": {
+            "margin": -73.83,
+            "bank": -178.3,
+            "hiring": -7.5,
+            "trees_net": 111.98,
+            "lost_load": -14.09
+          }
+        }
+      },
+      "pairs": [
+        [
+          587585940,
+          1315.85,
+          -277.2
+        ],
+        [
+          1665844980,
+          -731.62,
+          -643.89
+        ],
+        [
+          1230805278,
+          -785.36,
+          717.55
+        ],
+        [
+          1104388173,
+          317.34,
+          -503.27
+        ]
+      ],
+      "rows": [
+        {
+          "seed": 587585940,
+          "seat": 0,
+          "layout": "abf76cfef1f595dbfa4bf868869b93ce40985a0ef740cee77001c02c74977ce1",
+          "turns": 299,
+          "status": "completed",
+          "win": true,
+          "draw": false,
+          "scores": [
+            7252.66,
+            5936.81
+          ],
+          "cash": [
+            7252.66,
+            5936.81
+          ],
+          "full": true,
+          "margin": 1315.85,
+          "checkpoints": {
+            "25": {
+              "trees_net": 42.013,
+              "bank": -66.253,
+              "hiring": 0,
+              "forest_turns": -6,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": -24.24
+            },
+            "50": {
+              "trees_net": 106.754,
+              "bank": 14.596,
+              "hiring": -60,
+              "forest_turns": -48,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 61.35
+            },
+            "100": {
+              "trees_net": 60.613,
+              "bank": -214.673,
+              "hiring": -30,
+              "forest_turns": -70,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": -184.06
+            },
+            "150": {
+              "trees_net": 507.77,
+              "bank": -838.07,
+              "hiring": -30,
+              "forest_turns": -103,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": -360.3
+            },
+            "200": {
+              "trees_net": 906.916,
+              "bank": -420.526,
+              "hiring": 0,
+              "forest_turns": 80,
+              "lost_load": -18.395,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 486.39
+            },
+            "250": {
+              "trees_net": 803.361,
+              "bank": 659.849,
+              "hiring": 60,
+              "forest_turns": 49,
+              "lost_load": -459.065,
+              "dead_planters": 0,
+              "dead_collectors": -2,
+              "margin": 1523.21
+            },
+            "299": {
+              "trees_net": 1039.347,
+              "bank": 186.503,
+              "hiring": 90,
+              "forest_turns": 31,
+              "lost_load": -348.481,
+              "dead_planters": -1,
+              "dead_collectors": 0,
+              "margin": 1315.85
+            }
+          },
+          "totals": [
+            {
+              "hiring": -2340,
+              "trees_net": 2322.691453298783,
+              "forest_turns": 1505,
+              "unproductive": 0,
+              "bank": 7189.968546701217,
+              "lost_load": 489.28206761511,
+              "dead_collectors": 53,
+              "dead_planters": 21
+            },
+            {
+              "hiring": -2430,
+              "trees_net": 1283.3444634978896,
+              "forest_turns": 1474,
+              "unproductive": 0,
+              "bank": 7003.465536502111,
+              "lost_load": 837.7632624,
+              "dead_collectors": 53,
+              "dead_planters": 22
+            }
+          ],
+          "players": [
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.3935761660104617,
+              "total_act_seconds": 166.4963167818496,
+              "max_act_seconds": 0.6258456670329906,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.19986641703872,
+              "total_act_seconds": 164.17122591653606,
+              "max_act_seconds": 0.625189250044059,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 587585940,
+          "seat": 1,
+          "layout": "abf76cfef1f595dbfa4bf868869b93ce40985a0ef740cee77001c02c74977ce1",
+          "turns": 299,
+          "status": "completed",
+          "win": false,
+          "draw": false,
+          "scores": [
+            7556.02,
+            7278.82
+          ],
+          "cash": [
+            7556.02,
+            7278.82
+          ],
+          "full": true,
+          "margin": -277.2,
+          "checkpoints": {
+            "25": {
+              "trees_net": 4.864,
+              "bank": 30.866,
+              "hiring": -30,
+              "forest_turns": 8,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 5.73
+            },
+            "50": {
+              "trees_net": 40.915,
+              "bank": 148.115,
+              "hiring": -30,
+              "forest_turns": 15,
+              "lost_load": -129.835,
+              "dead_planters": 1,
+              "dead_collectors": -2,
+              "margin": 159.03
+            },
+            "100": {
+              "trees_net": 398.345,
+              "bank": -538.635,
+              "hiring": 0,
+              "forest_turns": 108,
+              "lost_load": -216.226,
+              "dead_planters": 2,
+              "dead_collectors": -2,
+              "margin": -140.29
+            },
+            "150": {
+              "trees_net": 640.259,
+              "bank": -1019.349,
+              "hiring": 30,
+              "forest_turns": 249,
+              "lost_load": -351.2,
+              "dead_planters": 2,
+              "dead_collectors": -3,
+              "margin": -349.09
+            },
+            "200": {
+              "trees_net": 1253.597,
+              "bank": -1970.397,
+              "hiring": -30,
+              "forest_turns": 562,
+              "lost_load": 80.795,
+              "dead_planters": 2,
+              "dead_collectors": -1,
+              "margin": -746.8
+            },
+            "250": {
+              "trees_net": 1302.906,
+              "bank": -1735.686,
+              "hiring": -120,
+              "forest_turns": 613,
+              "lost_load": 544.853,
+              "dead_planters": 4,
+              "dead_collectors": 0,
+              "margin": -552.78
+            },
+            "299": {
+              "trees_net": 1302.88,
+              "bank": -1460.08,
+              "hiring": -120,
+              "forest_turns": 604,
+              "lost_load": 561.739,
+              "dead_planters": 4,
+              "dead_collectors": 1,
+              "margin": -277.2
+            }
+          },
+          "totals": [
+            {
+              "hiring": -2250,
+              "trees_net": 2547.386594602999,
+              "forest_turns": 1722,
+              "unproductive": 0,
+              "bank": 6901.433405397001,
+              "lost_load": 1000.975209,
+              "dead_planters": 27,
+              "dead_collectors": 42
+            },
+            {
+              "hiring": -2130,
+              "trees_net": 1244.5064187317348,
+              "forest_turns": 1118,
+              "unproductive": 0,
+              "bank": 8361.513581268266,
+              "lost_load": 439.23606599999994,
+              "dead_planters": 23,
+              "dead_collectors": 41
+            }
+          ],
+          "players": [
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.39441591699142,
+              "total_act_seconds": 162.61912520695478,
+              "max_act_seconds": 0.6308107499498874,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.2452954580076039,
+              "total_act_seconds": 162.61401378456503,
+              "max_act_seconds": 0.6257716249674559,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 1665844980,
+          "seat": 0,
+          "layout": "fe8c730f55e0a8c21dc4163e9f99fb6caea2cd599f012ff67c941f1af0022421",
+          "turns": 299,
+          "status": "completed",
+          "win": false,
+          "draw": false,
+          "scores": [
+            5932.19,
+            6663.81
+          ],
+          "cash": [
+            5932.19,
+            6663.81
+          ],
+          "full": true,
+          "margin": -731.62,
+          "checkpoints": {
+            "25": {
+              "trees_net": 8.559,
+              "bank": -17.939,
+              "hiring": 30,
+              "forest_turns": 18,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 20.62
+            },
+            "50": {
+              "trees_net": 67.882,
+              "bank": -44.782,
+              "hiring": -30,
+              "forest_turns": 48,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": -6.9
+            },
+            "100": {
+              "trees_net": 167.671,
+              "bank": 93.389,
+              "hiring": -60,
+              "forest_turns": 117,
+              "lost_load": 0,
+              "dead_planters": 2,
+              "dead_collectors": 0,
+              "margin": 201.06
+            },
+            "150": {
+              "trees_net": 356.85,
+              "bank": -546.9,
+              "hiring": -180,
+              "forest_turns": 157,
+              "lost_load": 171.08,
+              "dead_planters": 5,
+              "dead_collectors": 2,
+              "margin": -370.05
+            },
+            "200": {
+              "trees_net": 302.914,
+              "bank": -792.664,
+              "hiring": -240,
+              "forest_turns": 77,
+              "lost_load": 149.791,
+              "dead_planters": 6,
+              "dead_collectors": 2,
+              "margin": -729.75
+            },
+            "250": {
+              "trees_net": 677.273,
+              "bank": -1396.433,
+              "hiring": -330,
+              "forest_turns": 253,
+              "lost_load": 783.332,
+              "dead_planters": 6,
+              "dead_collectors": 5,
+              "margin": -1049.16
+            },
+            "299": {
+              "trees_net": 769.282,
+              "bank": -1200.902,
+              "hiring": -300,
+              "forest_turns": 272,
+              "lost_load": 666.77,
+              "dead_planters": 6,
+              "dead_collectors": 6,
+              "margin": -731.62
+            }
+          },
+          "totals": [
+            {
+              "hiring": -2370,
+              "trees_net": 2075.4119085705306,
+              "forest_turns": 1585,
+              "unproductive": 0,
+              "lost_load": 953.9080677930195,
+              "dead_planters": 28,
+              "bank": 6146.778091429469,
+              "dead_collectors": 46
+            },
+            {
+              "hiring": -2070,
+              "trees_net": 1306.1295468866265,
+              "forest_turns": 1313,
+              "unproductive": 0,
+              "bank": 7347.680453113374,
+              "lost_load": 287.13779999999997,
+              "dead_planters": 22,
+              "dead_collectors": 40
+            }
+          ],
+          "players": [
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.202133499959018,
+              "total_act_seconds": 158.92301588167902,
+              "max_act_seconds": 0.6271996659925207,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.1463010419975035,
+              "total_act_seconds": 158.67721762193833,
+              "max_act_seconds": 0.6222728330176324,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 1665844980,
+          "seat": 1,
+          "layout": "fe8c730f55e0a8c21dc4163e9f99fb6caea2cd599f012ff67c941f1af0022421",
+          "turns": 299,
+          "status": "completed",
+          "win": false,
+          "draw": false,
+          "scores": [
+            7715.44,
+            7071.55
+          ],
+          "cash": [
+            7715.44,
+            7071.55
+          ],
+          "full": true,
+          "margin": -643.89,
+          "checkpoints": {
+            "25": {
+              "trees_net": -18.399,
+              "bank": 13.579,
+              "hiring": 0,
+              "forest_turns": -15,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": -4.82
+            },
+            "50": {
+              "trees_net": -119.164,
+              "bank": 63.994,
+              "hiring": 30,
+              "forest_turns": -77,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": -25.17
+            },
+            "100": {
+              "trees_net": -804.403,
+              "bank": 419.403,
+              "hiring": 0,
+              "forest_turns": -303,
+              "lost_load": 45.485,
+              "dead_planters": -2,
+              "dead_collectors": 2,
+              "margin": -385.0
+            },
+            "150": {
+              "trees_net": -698.069,
+              "bank": 227.879,
+              "hiring": -30,
+              "forest_turns": -334,
+              "lost_load": -57.1,
+              "dead_planters": 0,
+              "dead_collectors": 1,
+              "margin": -500.19
+            },
+            "200": {
+              "trees_net": -699.498,
+              "bank": -497.942,
+              "hiring": -120,
+              "forest_turns": -428,
+              "lost_load": 188.003,
+              "dead_planters": 1,
+              "dead_collectors": 3,
+              "margin": -1317.44
+            },
+            "250": {
+              "trees_net": -543.319,
+              "bank": -604.531,
+              "hiring": -120,
+              "forest_turns": -426,
+              "lost_load": -82.993,
+              "dead_planters": 2,
+              "dead_collectors": 2,
+              "margin": -1267.85
+            },
+            "299": {
+              "trees_net": -623.447,
+              "bank": 69.557,
+              "hiring": -90,
+              "forest_turns": -506,
+              "lost_load": -238.929,
+              "dead_planters": 2,
+              "dead_collectors": 0,
+              "margin": -643.89
+            }
+          },
+          "totals": [
+            {
+              "hiring": -1920,
+              "trees_net": 1493.4758275640024,
+              "forest_turns": 1210,
+              "unproductive": 0,
+              "bank": 7418.074172435998,
+              "lost_load": 290.5878306,
+              "dead_planters": 23,
+              "dead_collectors": 34
+            },
+            {
+              "hiring": -1830,
+              "trees_net": 2116.922692326798,
+              "forest_turns": 1716,
+              "unproductive": 0,
+              "lost_load": 529.5171,
+              "dead_planters": 21,
+              "bank": 7348.517307673202,
+              "dead_collectors": 34
+            }
+          ],
+          "players": [
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.4177535829949193,
+              "total_act_seconds": 162.59293137147324,
+              "max_act_seconds": 0.6957764999824576,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.135362791013904,
+              "total_act_seconds": 161.77296474855393,
+              "max_act_seconds": 0.6311419170233421,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 370171436,
+          "seat": 0,
+          "layout": "b8d4e118359e0b3a841e2a04b14fa66abd77d285174c22a30e34adb2c5b1e1d6",
+          "turns": 249,
+          "status": "completed",
+          "win": false,
+          "draw": false,
+          "scores": [
+            -52,
+            10265.72
+          ],
+          "cash": [
+            5.7,
+            10368.24
+          ],
+          "full": false,
+          "margin": -10362.54,
+          "checkpoints": {
+            "25": {
+              "trees_net": -3.123,
+              "bank": 30.233,
+              "hiring": -30,
+              "forest_turns": -5,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": -2.89
+            },
+            "50": {
+              "trees_net": -129.613,
+              "bank": 3.183,
+              "hiring": 90,
+              "forest_turns": -72,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": -36.43
+            },
+            "100": {
+              "trees_net": -832.985,
+              "bank": -518.195,
+              "hiring": 90,
+              "forest_turns": -344,
+              "lost_load": 146.466,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": -1261.18
+            },
+            "150": {
+              "trees_net": -2352.246,
+              "bank": -1612.334,
+              "hiring": 180,
+              "forest_turns": -910,
+              "lost_load": 435.363,
+              "dead_planters": 1,
+              "dead_collectors": 2,
+              "margin": -3784.58
+            },
+            "200": {
+              "trees_net": -3892.876,
+              "bank": -3302.914,
+              "hiring": 150,
+              "forest_turns": -1568,
+              "lost_load": 435.363,
+              "dead_planters": 1,
+              "dead_collectors": 2,
+              "margin": -7045.79
+            },
+            "249": {
+              "trees_net": -4872.918,
+              "bank": -5669.622,
+              "hiring": 180,
+              "forest_turns": -2020,
+              "lost_load": 467.05,
+              "dead_planters": 1,
+              "dead_collectors": 3,
+              "margin": -10362.54
+            }
+          },
+          "totals": [
+            {
+              "hiring": -420,
+              "trees_net": 96.2513151325171,
+              "forest_turns": 72,
+              "unproductive": 1,
+              "bank": 249.44868486748288,
+              "lost_load": 472.9342784271594,
+              "dead_planters": 7,
+              "dead_collectors": 7
+            },
+            {
+              "hiring": -600,
+              "trees_net": 4969.169554391825,
+              "forest_turns": 2092,
+              "unproductive": 0,
+              "bank": 5919.070445608175,
+              "lost_load": 5.8845,
+              "dead_planters": 6,
+              "dead_collectors": 4
+            }
+          ],
+          "players": [
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.2110450000036508,
+              "total_act_seconds": 124.8790686687571,
+              "max_act_seconds": 0.6222116670105606,
+              "slow_steps": 0,
+              "calls": 249,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.143214416981209,
+              "total_act_seconds": 125.96253395825624,
+              "max_act_seconds": 0.6138583330321126,
+              "slow_steps": 0,
+              "calls": 249,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": false
+        },
+        {
+          "seed": 370171436,
+          "seat": 1,
+          "layout": "b8d4e118359e0b3a841e2a04b14fa66abd77d285174c22a30e34adb2c5b1e1d6",
+          "turns": 299,
+          "status": "completed",
+          "win": true,
+          "draw": false,
+          "scores": [
+            5670.17,
+            6217.78
+          ],
+          "cash": [
+            5670.17,
+            6217.78
+          ],
+          "full": true,
+          "margin": 547.61,
+          "checkpoints": {
+            "25": {
+              "trees_net": -30.521,
+              "bank": 11.711,
+              "hiring": 30,
+              "forest_turns": -21,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 11.19
+            },
+            "50": {
+              "trees_net": -57.609,
+              "bank": -9.981,
+              "hiring": 90,
+              "forest_turns": -46,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 22.41
+            },
+            "100": {
+              "trees_net": 276.095,
+              "bank": 67.695,
+              "hiring": 30,
+              "forest_turns": 23,
+              "lost_load": 0,
+              "dead_planters": -1,
+              "dead_collectors": 0,
+              "margin": 373.79
+            },
+            "150": {
+              "trees_net": 443.674,
+              "bank": 598.796,
+              "hiring": 30,
+              "forest_turns": 51,
+              "lost_load": -6.919,
+              "dead_planters": 0,
+              "dead_collectors": -1,
+              "margin": 1072.47
+            },
+            "200": {
+              "trees_net": 162.795,
+              "bank": 500.725,
+              "hiring": 30,
+              "forest_turns": 9,
+              "lost_load": 12.022,
+              "dead_planters": 0,
+              "dead_collectors": -1,
+              "margin": 693.52
+            },
+            "250": {
+              "trees_net": 166.32,
+              "bank": 53.98,
+              "hiring": 120,
+              "forest_turns": -8,
+              "lost_load": -38.978,
+              "dead_planters": -2,
+              "dead_collectors": -2,
+              "margin": 340.3
+            },
+            "299": {
+              "trees_net": 488.514,
+              "bank": -90.904,
+              "hiring": 150,
+              "forest_turns": 103,
+              "lost_load": 190.404,
+              "dead_planters": -3,
+              "dead_collectors": -1,
+              "margin": 547.61
+            }
+          },
+          "totals": [
+            {
+              "hiring": -1980,
+              "trees_net": 1726.398874135759,
+              "forest_turns": 1387,
+              "unproductive": 0,
+              "lost_load": 258.7632,
+              "dead_planters": 17,
+              "bank": 6391.381125864241,
+              "dead_collectors": 45
+            },
+            {
+              "hiring": -2130,
+              "trees_net": 1237.8850938185988,
+              "forest_turns": 1284,
+              "unproductive": 0,
+              "bank": 6482.284906181401,
+              "lost_load": 68.358803232,
+              "dead_planters": 20,
+              "dead_collectors": 46
+            }
+          ],
+          "players": [
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.1174578749923967,
+              "total_act_seconds": 157.27902004646603,
+              "max_act_seconds": 0.6227288750233129,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.036220374982804,
+              "total_act_seconds": 155.95499229081906,
+              "max_act_seconds": 0.628531624970492,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": false
+        },
+        {
+          "seed": 1230805278,
+          "seat": 0,
+          "layout": "5838711fa095f8e8f7c5fc6aefc432a1ecbcd0d46938e687b7a389beb1dc2233",
+          "turns": 299,
+          "status": "completed",
+          "win": false,
+          "draw": false,
+          "scores": [
+            7039.96,
+            7825.32
+          ],
+          "cash": [
+            7039.96,
+            7825.32
+          ],
+          "full": true,
+          "margin": -785.36,
+          "checkpoints": {
+            "25": {
+              "trees_net": -54.78,
+              "bank": 40.11,
+              "hiring": 0,
+              "forest_turns": -21,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": -14.67
+            },
+            "50": {
+              "trees_net": -251.675,
+              "bank": 136.695,
+              "hiring": 0,
+              "forest_turns": -120,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": -114.98
+            },
+            "100": {
+              "trees_net": -915.547,
+              "bank": 612.437,
+              "hiring": 60,
+              "forest_turns": -468,
+              "lost_load": 306.152,
+              "dead_planters": -1,
+              "dead_collectors": -1,
+              "margin": -243.11
+            },
+            "150": {
+              "trees_net": -910.433,
+              "bank": 119.413,
+              "hiring": 150,
+              "forest_turns": -427,
+              "lost_load": 98.616,
+              "dead_planters": -3,
+              "dead_collectors": -2,
+              "margin": -641.02
+            },
+            "200": {
+              "trees_net": -1041.758,
+              "bank": 239.218,
+              "hiring": 90,
+              "forest_turns": -472,
+              "lost_load": 104.521,
+              "dead_planters": -2,
+              "dead_collectors": -1,
+              "margin": -712.54
+            },
+            "250": {
+              "trees_net": -798.121,
+              "bank": 328.491,
+              "hiring": 120,
+              "forest_turns": -455,
+              "lost_load": -162.696,
+              "dead_planters": -2,
+              "dead_collectors": -2,
+              "margin": -349.63
+            },
+            "299": {
+              "trees_net": -911.68,
+              "bank": 6.32,
+              "hiring": 120,
+              "forest_turns": -536,
+              "lost_load": -81.548,
+              "dead_planters": -3,
+              "dead_collectors": 0,
+              "margin": -785.36
+            }
+          },
+          "totals": [
+            {
+              "hiring": -1500,
+              "trees_net": 769.3826809465281,
+              "forest_turns": 1297,
+              "unproductive": 0,
+              "bank": 7690.577319053472,
+              "lost_load": 416.66069999999996,
+              "dead_planters": 12,
+              "dead_collectors": 33
+            },
+            {
+              "hiring": -1620,
+              "trees_net": 1681.0623284409985,
+              "forest_turns": 1833,
+              "unproductive": 0,
+              "bank": 7684.257671559001,
+              "lost_load": 498.20823400409995,
+              "dead_planters": 15,
+              "dead_collectors": 33
+            }
+          ],
+          "players": [
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.40974804101279,
+              "total_act_seconds": 165.11653159110574,
+              "max_act_seconds": 0.6336325829615816,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.220385292021092,
+              "total_act_seconds": 162.3121488277684,
+              "max_act_seconds": 0.6274224999942817,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 1230805278,
+          "seat": 1,
+          "layout": "5838711fa095f8e8f7c5fc6aefc432a1ecbcd0d46938e687b7a389beb1dc2233",
+          "turns": 299,
+          "status": "completed",
+          "win": true,
+          "draw": false,
+          "scores": [
+            6199.64,
+            6917.19
+          ],
+          "cash": [
+            6199.64,
+            6917.19
+          ],
+          "full": true,
+          "margin": 717.55,
+          "checkpoints": {
+            "25": {
+              "trees_net": 51.979,
+              "bank": 17.001,
+              "hiring": -30,
+              "forest_turns": 25,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": 38.98
+            },
+            "50": {
+              "trees_net": 110.715,
+              "bank": -128.465,
+              "hiring": 0,
+              "forest_turns": 67,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": -17.75
+            },
+            "100": {
+              "trees_net": -86.852,
+              "bank": 490.022,
+              "hiring": -30,
+              "forest_turns": -7,
+              "lost_load": 0,
+              "dead_planters": 1,
+              "dead_collectors": 0,
+              "margin": 373.17
+            },
+            "150": {
+              "trees_net": 100.48,
+              "bank": 843.28,
+              "hiring": 60,
+              "forest_turns": -61,
+              "lost_load": 0,
+              "dead_planters": -2,
+              "dead_collectors": 0,
+              "margin": 1003.76
+            },
+            "200": {
+              "trees_net": 169.902,
+              "bank": 1201.358,
+              "hiring": 60,
+              "forest_turns": -148,
+              "lost_load": -185.646,
+              "dead_planters": -1,
+              "dead_collectors": -1,
+              "margin": 1431.26
+            },
+            "250": {
+              "trees_net": 395.631,
+              "bank": 768.759,
+              "hiring": 120,
+              "forest_turns": -201,
+              "lost_load": -391.998,
+              "dead_planters": -2,
+              "dead_collectors": -2,
+              "margin": 1284.39
+            },
+            "299": {
+              "trees_net": 399.636,
+              "bank": 197.914,
+              "hiring": 120,
+              "forest_turns": -148,
+              "lost_load": -436.753,
+              "dead_planters": -2,
+              "dead_collectors": -3,
+              "margin": 717.55
+            }
+          },
+          "totals": [
+            {
+              "hiring": -2550,
+              "trees_net": 1527.2741022640002,
+              "forest_turns": 1405,
+              "unproductive": 0,
+              "bank": 7859.915897735999,
+              "lost_load": 264.5129999999999,
+              "dead_planters": 18,
+              "dead_collectors": 59
+            },
+            {
+              "hiring": -2670,
+              "trees_net": 1127.638197225886,
+              "forest_turns": 1553,
+              "unproductive": 0,
+              "bank": 7662.001802774114,
+              "lost_load": 701.265609,
+              "dead_collectors": 62,
+              "dead_planters": 20
+            }
+          ],
+          "players": [
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.3954882500111125,
+              "total_act_seconds": 164.9974972861237,
+              "max_act_seconds": 0.6361509999842383,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.1974124169792049,
+              "total_act_seconds": 164.08005164493807,
+              "max_act_seconds": 0.6260625409777276,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 1104388173,
+          "seat": 0,
+          "layout": "e19002d61e307ddcd6d03fdd23842f3ee5958fdce200ec04d35166c1c09c72c8",
+          "turns": 299,
+          "status": "completed",
+          "win": true,
+          "draw": false,
+          "scores": [
+            5674.55,
+            5357.21
+          ],
+          "cash": [
+            5674.55,
+            5357.21
+          ],
+          "full": true,
+          "margin": 317.34,
+          "checkpoints": {
+            "25": {
+              "trees_net": -8.513,
+              "bank": 11.763,
+              "hiring": 30,
+              "forest_turns": 10,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 33.25
+            },
+            "50": {
+              "trees_net": 83.583,
+              "bank": 6.617,
+              "hiring": -90,
+              "forest_turns": 22,
+              "lost_load": 31.97,
+              "dead_planters": 2,
+              "dead_collectors": 1,
+              "margin": 0.2
+            },
+            "100": {
+              "trees_net": -391.964,
+              "bank": 377.044,
+              "hiring": -30,
+              "forest_turns": -206,
+              "lost_load": 35.746,
+              "dead_planters": 0,
+              "dead_collectors": 1,
+              "margin": -44.92
+            },
+            "150": {
+              "trees_net": -483.217,
+              "bank": 409.127,
+              "hiring": -60,
+              "forest_turns": -161,
+              "lost_load": 41.62,
+              "dead_planters": 0,
+              "dead_collectors": 2,
+              "margin": -134.09
+            },
+            "200": {
+              "trees_net": -484.682,
+              "bank": 424.432,
+              "hiring": 0,
+              "forest_turns": -185,
+              "lost_load": 12.959,
+              "dead_planters": -1,
+              "dead_collectors": 1,
+              "margin": -60.25
+            },
+            "250": {
+              "trees_net": -646.243,
+              "bank": 983.283,
+              "hiring": 0,
+              "forest_turns": -224,
+              "lost_load": -23.682,
+              "dead_planters": -1,
+              "dead_collectors": 1,
+              "margin": 337.04
+            },
+            "299": {
+              "trees_net": -566.044,
+              "bank": 853.384,
+              "hiring": 30,
+              "forest_turns": -263,
+              "lost_load": -138.325,
+              "dead_planters": -2,
+              "dead_collectors": 1,
+              "margin": 317.34
+            }
+          },
+          "totals": [
+            {
+              "hiring": -3060,
+              "trees_net": 1378.1731814418863,
+              "forest_turns": 1355,
+              "unproductive": 0,
+              "lost_load": 232.07694300000003,
+              "dead_planters": 33,
+              "bank": 7276.376818558114,
+              "dead_collectors": 62
+            },
+            {
+              "hiring": -3090,
+              "trees_net": 1944.2174393308223,
+              "forest_turns": 1618,
+              "unproductive": 0,
+              "lost_load": 370.4020403208,
+              "dead_planters": 35,
+              "bank": 6422.992560669178,
+              "dead_collectors": 61
+            }
+          ],
+          "players": [
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.1192742499988526,
+              "total_act_seconds": 157.6707220879034,
+              "max_act_seconds": 0.6197114589740522,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.189179833047092,
+              "total_act_seconds": 157.7713868850842,
+              "max_act_seconds": 0.6208118330105208,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        },
+        {
+          "seed": 1104388173,
+          "seat": 1,
+          "layout": "e19002d61e307ddcd6d03fdd23842f3ee5958fdce200ec04d35166c1c09c72c8",
+          "turns": 299,
+          "status": "completed",
+          "win": false,
+          "draw": false,
+          "scores": [
+            6924.01,
+            6420.74
+          ],
+          "cash": [
+            6924.01,
+            6420.74
+          ],
+          "full": true,
+          "margin": -503.27,
+          "checkpoints": {
+            "25": {
+              "trees_net": -15.635,
+              "bank": 37.555,
+              "hiring": 0,
+              "forest_turns": -3,
+              "lost_load": 0,
+              "dead_planters": 0,
+              "dead_collectors": 0,
+              "margin": 21.92
+            },
+            "50": {
+              "trees_net": -139.43,
+              "bank": 313.52,
+              "hiring": 30,
+              "forest_turns": -94,
+              "lost_load": 0,
+              "dead_planters": -1,
+              "dead_collectors": 0,
+              "margin": 204.09
+            },
+            "100": {
+              "trees_net": -235.705,
+              "bank": -291.785,
+              "hiring": 90,
+              "forest_turns": -131,
+              "lost_load": -11.716,
+              "dead_planters": -3,
+              "dead_collectors": 0,
+              "margin": -437.49
+            },
+            "150": {
+              "trees_net": -407.278,
+              "bank": 202.108,
+              "hiring": 150,
+              "forest_turns": -146,
+              "lost_load": -11.716,
+              "dead_planters": -5,
+              "dead_collectors": 0,
+              "margin": -55.17
+            },
+            "200": {
+              "trees_net": -469.941,
+              "bank": 167.621,
+              "hiring": 120,
+              "forest_turns": -119,
+              "lost_load": 20.326,
+              "dead_planters": -4,
+              "dead_collectors": 0,
+              "margin": -182.32
+            },
+            "250": {
+              "trees_net": -288.081,
+              "bank": -17.039,
+              "hiring": 120,
+              "forest_turns": -176,
+              "lost_load": 20.326,
+              "dead_planters": -4,
+              "dead_collectors": 0,
+              "margin": -185.12
+            },
+            "299": {
+              "trees_net": -514.166,
+              "bank": -79.104,
+              "hiring": 90,
+              "forest_turns": -181,
+              "lost_load": -97.197,
+              "dead_planters": -4,
+              "dead_collectors": -3,
+              "margin": -503.27
+            }
+          },
+          "totals": [
+            {
+              "hiring": -1740,
+              "trees_net": 996.2033143124572,
+              "forest_turns": 1501,
+              "unproductive": 0,
+              "lost_load": 181.33990015679998,
+              "dead_planters": 18,
+              "bank": 7084.536685687543,
+              "dead_collectors": 31
+            },
+            {
+              "hiring": -1830,
+              "trees_net": 1510.3695025970019,
+              "forest_turns": 1682,
+              "unproductive": 0,
+              "lost_load": 278.5373246163072,
+              "dead_planters": 22,
+              "bank": 7163.640497402998,
+              "dead_collectors": 34
+            }
+          ],
+          "players": [
+            {
+              "name": "X8safe",
+              "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+              "init_seconds": 1.2952462499961257,
+              "total_act_seconds": 157.81431638041977,
+              "max_act_seconds": 0.6358639170066454,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            },
+            {
+              "name": "X9",
+              "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+              "init_seconds": 1.25819733296521,
+              "total_act_seconds": 160.74488479353022,
+              "max_act_seconds": 0.6181083340197802,
+              "slow_steps": 0,
+              "calls": 299,
+              "search_enabled": null,
+              "searches": null,
+              "failure": null
+            }
+          ],
+          "counted": true
+        }
+      ]
+    }
+  },
+  "pilot_gate": false,
+  "schedule": "20da8af43b38ecc8659955ffb12951a27560468e488a9b77b4e3a9ffb8b1ceec"
+}

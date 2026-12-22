@@ -1,0 +1,48 @@
+{
+  "seeds": [
+    587585940,
+    1665844980,
+    370171436,
+    1230805278,
+    1104388173
+  ],
+  "layouts": [
+    "abf76cfef1f595dbfa4bf868869b93ce40985a0ef740cee77001c02c74977ce1",
+    "fe8c730f55e0a8c21dc4163e9f99fb6caea2cd599f012ff67c941f1af0022421",
+    "b8d4e118359e0b3a841e2a04b14fa66abd77d285174c22a30e34adb2c5b1e1d6",
+    "5838711fa095f8e8f7c5fc6aefc432a1ecbcd0d46938e687b7a389beb1dc2233",
+    "e19002d61e307ddcd6d03fdd23842f3ee5958fdce200ec04d35166c1c09c72c8"
+  ],
+  "canonical": [
+    "18390b3b4e9a0aef0d932e5c9f076a638149d70f250d8a49787c846d7c553aba",
+    "7ab245880c45e9ca639d3164af3d7feb99775b1ff67ee164794d1f1c6168f640",
+    "3aef1c83cb9cc725190ff6248fcc13fd1a635d22ed937719d5884f3719230ebd",
+    "ab6a0657e0493d9f54efe0c0e07b703fd3eaf9d9933ee5bc07686caeab8ac296",
+    "327b6c3ed3d14c11091634b50bf692c5f7a06dedbfda13906212629937a7bec5"
+  ],
+  "jobs": 5,
+  "order": 923735,
+  "rule": "Pilot only. First 5 fresh maps, both seats. Count only full 299-move pairs. Keep all losses and faults. Require >=7/10, >=3/5 each seat, >=4 positive maps, positive paired mean and zero candidate steps above 1s before further testing. No automatic promotion or upload.",
+  "entries": {
+    "X9": {
+      "tag": "carbon-baseline-x8-safe",
+      "revision": "ba759b69ea838e38fdb256ad1c5aec068c9ca7c5",
+      "parent": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27",
+      "sha256": "64c0c7153e83388f42968e37eff79e6683e13a1c6d7339b235ffc3b5fef0003d",
+      "bytes": 4631492,
+      "builder": "03e7cadd0704eb7d7727e48542a88539cc63edfeb54866be09abc0ababece5b6",
+      "features": "387e6131d2ea86ac169904a64ded37cc005477048e205587fd7ef3969ef81bc6",
+      "inference": "28bca0b79ccfa87ea19d1016b9cc5fdbeee1df621420bd53d4d71da76b502bb9",
+      "weights": "5844e3f82ed10792153aaf7ea86fdc8172ec085118a5490de8566602b312f6c2",
+      "fit": "816fa9d75ffc7c3ebdd9f615d0e4ed2cbea22d6a41c92ec90c7610f828155749",
+      "gain": 0.32
+    },
+    "X8safe": {
+      "tag": "carbon-baseline-x8-safe",
+      "revision": "ba759b69ea838e38fdb256ad1c5aec068c9ca7c5",
+      "sha256": "c819025c7d9215613ca018d3951a4f5b382dda9255e17b5bcf14dc325d0e6b27"
+    }
+  },
+  "profile": "932140ff45793f5c5be32cadb5616662bb706fff4244a53f09b1f0131dabc820",
+  "script": "fac7ec92fff3d44ede37f4567f42b2e93aafa7419f8e4b67a7016783c2386f8f"
+}
