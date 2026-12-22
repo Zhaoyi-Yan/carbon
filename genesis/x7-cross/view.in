@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carbon · 18 张地图的同局面分叉</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 3.5vw;max-width:1230px;background:#f5f5ef;color:#162c2f;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(23px,4vw,34px);margin:0 0 6px}h2{font-size:20px;margin:0}p{margin:6px 0 14px;color:#476267}
+section{background:white;border:1px solid #d8e3e0;padding:18px;margin:17px 0;border-radius:12px}
+select,button{font:inherit;color:inherit;border:1px solid #b4cac5;border-radius:6px;padding:6px 12px;background:white;cursor:pointer}select{max-width:100%}button.on{background:#154a49;color:white;border-color:#154a49}
+.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #edf0ed}th:first-child,td:first-child{text-align:left}th{color:#466362;font-size:13px;background:#f5f8f5}
+td.change{font-weight:650}.win{color:#006c57}.loss{color:#b54427}.bar{height:12px;width:140px;background:linear-gradient(90deg,#f1f4f3 49.5%,#b2c2be 49.5% 50.5%,#f1f4f3 50.5%);position:relative}
+.bar i{position:absolute;height:12px}td button{padding:3px 8px}
+small{color:#54706d}#tip{border-left:3px solid #c88a35;padding-left:10px;margin:16px 0 0}
+</style>
+<header>CARBON　/　X7　·　离线分析</header>
+<h1>改一步，双方各多赚了多少？</h1>
+<p>18 张地图　·　5 种对手　·　41 条短续局　·　每条 30 步<br>累计净收益为当前现金减起点现金。分差为我方现金减对方现金，改善量为改动后分差减对照分差。表内保留两位小数。</p>
+<section>
+<div class="flex"><select id="mode" aria-label="分叉对照"></select><div id="windows"></div></div>
+<p id="desc"></p>
+<div class="scroll"><table><thead><tr><th>查看局面</th><th>对手</th><th>对照我方</th><th>对照对方</th><th>改后我方</th><th>改后对方</th><th>对照分差</th><th>改后分差</th><th>改善量</th><th>相对对照</th></tr></thead><tbody id="board"></tbody></table></div>
+<div id="tip"></div>
+</section>
+<section>
+<h2 id="title"></h2><p id="meta"></p>
+<div class="scroll"><table><thead><tr><th>方案</th><th>一方</th><th>起点现金</th><th>入库</th><th>树净收入</th><th>招募支出</th><th>累计净收益</th><th>当前现金</th><th>在途碳</th><th>工人 / 树</th><th>断流步数</th></tr></thead><tbody id="detail"></tbody></table></div>
+<p id="bridge"></p>
+<small>同一历史局面、首步固定对手原指令。随后 X7 与原对手按各自观测重新决策，搜索深度上限 4。断流指无树且现金低于 20。树净收入含种树和夺树成本、碰撞收益及现金舍入。各检查点共用同一条轨迹。</small>
+</section>
+<script>
+const games=/*ARCHIVE*/;
+const opts=[
+ ['reserve','original','预留资金 − 原行动','前 8 步暂缓会让现金跌破 20 的招募。','资金够用和收入恢复要分开看。第 1 张图留钱后仍断流 17 步。'],
+ ['restore','original','断流抢回款 − 原行动','无树且现金低于 20 时，优先让距离最近且能补足缺口的载碳工回库。','4 张图都更早脱离首次断流，但 30 步时我方的累计净收益全部下降。'],
+ ['press','original','主动封锁 − 原行动','调一名轻载工靠近对方有返程车的基地，最多 6 步。','第 9、11 张图都是首步空车相撞，30 步后的结果却相反。'],
+ ['lead','original','首车先回 − 原行动','基地旁有对方轻载工，要求前车向基地走近。','5 张图中有 4 张的首车在第一步被截。选样要求原行动与直走不同。'],
+ ['pair','original','两车协同 − 原行动','在首车先回的基础上，安排第二辆车错开到达，其他人由策略自行决策。','30 步均值接近零。对照第 15、16 张图可见，己方多入库不保证分差改善。'],
+ ['pair','lead','两车协同 − 仅首车先回','直接比较同样安排首车、只改变第二辆车的两条分支。','这组差值单独衡量追加第二辆车调度的影响，和前两组共用相同的 5 张图。']];
+const names={original:'原行动',reserve:'预留资金',restore:'抢回款',press:'主动封锁',lead:'首车先回',pair:'两车协同'};
+const $=id=>document.getElementById(id),fmt=x=>x.toFixed(2),signed=x=>(x>0?'+':'')+fmt(x);
+let opt=2,h=30,pick=9;
+$('mode').innerHTML=opts.map((o,j)=>'<option value="'+j+'">'+o[2]+'</option>').join('');
+$('mode').value=opt;
+$('mode').onchange=e=>{opt=+e.target.value;pick=0;render()};
+function render(){
+ const [a,b,label,desc,tip]=opts[opt],pool=games.filter(c=>c.scores[a]),chosen=pool.find(c=>c.id===pick)||pool[0];
+ pick=chosen.id;
+ $('desc').textContent=desc;
+ $('windows').innerHTML=[10,20,30].map(t=>'<button class="'+(t===h?'on':'')+'" onclick="h='+t+';render()">+'+t+' 步</button>').join(' ');
+ const arr=pool.map(c=>{const x=c.scores[a][h],y=c.scores[b][h];return [y.ours.net,y.foe.net,x.ours.net,x.foe.net,y.gap,x.gap,x.gap-y.gap]});
+ const max=Math.max(1,...arr.map(v=>Math.abs(v[6]))),count=arr.filter(v=>v[6]>0).length;
+ arr.push(arr[0].map((_,k)=>arr.reduce((s,v)=>s+v[k],0)/pool.length));
+ $('board').innerHTML=arr.map((v,j)=>{
+   const c=pool[j],d=v[6],w=Math.abs(d)/max*50,info=c?'<button class="'+(c.id===pick?'on':'')+'" onclick="pick='+c.id+';render()">#'+c.id+'　'+c.seed+'</button>':'平均';
+   return '<tr><td>'+info+'</td><td>'+(c?(c.foe==='Tingchao'?'昆仑听潮':c.foe):count+'/'+pool.length+' 改善')+'</td>'+v.slice(0,6).map(z=>'<td>'+fmt(z)+'</td>').join('')+'<td class="change '+(d>0?'win':'loss')+'">'+signed(d)+'</td><td><div class="bar"><i style="left:'+(d<0?50-w:50)+'%;width:'+w+'%;background:'+(d>0?'#208776':'#c55c39')+'"></i></div></td></tr>'
+ }).join('');
+ $('tip').textContent=tip;
+ const c=chosen;
+ $('title').textContent='#'+c.id+'　'+c.seed+'　·　第 '+c.t+' → '+(c.t+h)+' 步';
+ $('meta').textContent='原局 '+c.actor+' 对 '+c.foe+'　·　我方 '+c.seat+' 号位　·　起点分差 '+signed(c.start[0].cash-c.start[1].cash);
+ $('detail').innerHTML=[b,a].map(m=>['ours','foe'].map((side,k)=>{
+  const v=c.scores[m][h][side];
+  return '<tr><td>'+names[m]+'</td><td>'+(k?'对方':'我方')+'</td>'+[c.start[k].cash,v.bank,v.tree,v.hire,v.net,v.cash,v.cargo].map(x=>'<td>'+fmt(x)+'</td>').join('')+'<td>'+v.workers+' / '+v.trees+'</td><td>'+v.dry+'</td></tr>'
+ }).join('')).join('');
+ const swing=k=>['ours','foe'].reduce((s,r,i)=>s+(1-2*i)*(c.scores[a][h][r][k]-c.scores[b][h][r][k]),0);
+ $('bridge').textContent='分差改善 '+signed(swing('net'))+'　＝　入库差变化 '+signed(swing('bank'))+'　＋　树净收入差变化 '+signed(swing('tree'))+'　＋　招募支出节省差 '+signed(-swing('hire'));
+}
+render();
+</script></html>
