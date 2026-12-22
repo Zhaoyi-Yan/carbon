@@ -1,0 +1,85 @@
+{
+  "commit": "a389935da38f7f832aacbccc2e014328f23c503d",
+  "reference": [
+    "public",
+    "check"
+  ],
+  "targets": [
+    "extra",
+    "local"
+  ],
+  "sources": {
+    "x7-forward/evidence/split.json": "1e34c44314750251f0aaf48fc73af5d9a30c4b5364208c78312cc4fc862bcc9c",
+    "x7-mix/evidence/maps.json": "9867418154d157b437ed5ebb67a901ad28db3fa2ca0fcc79ebe981d42fcbfaba",
+    "x7-mix/evidence/windows.jsonl.gz": "abfcacc383beea4ee2a4e72201295c56c98bc8371d2b4e5c17a3bc3a02f8d28e",
+    "x7-mix/tactics.py": "dcbe7fbdaacc3a18119e4e7a563685ad5c8c56cfd3fd8d60c5fa553b02cda842",
+    "x7-mix/scoring.py": "989d08032ca9fb248f452d986f816c8636b9112bb5d0bb8ca0bee1c96ce8b2a3",
+    "x7-economy/ledger.py": "6ed1e866811eb44ec6ec8905fa334b9090efcbcc7cf1fa4617a70a9d33b61837"
+  },
+  "scripts": {
+    "history.py": "3c60ce5d91b622929a74ad104ef836a0b1ba0dd78c3d3e0e5cd4448c27ec59a0",
+    "score.py": "8c9a0aa53c37d94a8446d419423508293f0bf7aae5bb69f46982cccd907cb3d1"
+  },
+  "policy": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "sample": "both sides of uninterrupted games, step 30 through T-6 every 20 turns; forecast next six",
+  "summary": "equal weight per map, same maps for all windows; 3000 paired map resamples",
+  "neighbors": 64,
+  "match": "current public board summary, closest distinct games excluding both target versions",
+  "reweight": "within those same boards, 25% uniform + 75% exp(-squared distance / 8) by visible style",
+  "events": [
+    "deposit100",
+    "pressure",
+    "capture40",
+    "tree",
+    "hire",
+    "expose60"
+  ],
+  "amounts": [
+    "bank",
+    "net"
+  ],
+  "windows": [
+    [
+      2,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      20,
+      6
+    ]
+  ],
+  "methods": [
+    "recent2",
+    "past10",
+    "past20",
+    "past30",
+    "past20_skip2",
+    "past20_skip6"
+  ],
+  "history_filter": [
+    10,
+    16,
+    20,
+    30
+  ],
+  "primary": "20 vs current on extra replay maps: mean six-event Brier. Replicate on local. Require lower error and upper paired 95% limit below 0 on both; compare vs 2-turn and stale history.",
+  "secondary": "10 and 30, separate events, bank and net MAE, replay map and opponent subgroups. Same eight archived paths with fixed vs history weights: +6 worker Brier and top hit.",
+  "seed": 221231,
+  "caveat": "No rollouts, fitting, action labels as inputs, tuning on results or deployment."
+}
