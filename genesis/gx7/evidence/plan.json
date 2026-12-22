@@ -1,0 +1,14 @@
+{
+  "epochs": 8,
+  "seed": 712220,
+  "batch": 2048,
+  "lr": 0.0017,
+  "device": "mps",
+  "fallback": false,
+  "selection": "minimum validation CE across epochs, before opening the game test",
+  "gate": "held-out CE below frozen base and top-1 accuracy at least equal on worker orders",
+  "training": "one Yig-v2 seat per game. Original 35/7/7 grouped split. Four rotations.",
+  "objective": "CE plus squared residual penalty. No change to value, recruitment or opponent.",
+  "script": "91b29da61afa3cb32732af0d760402871601fa04a08d1047ade86f5ce1e41f6d",
+  "encoding": "59d19385fa5f0ea49e6c18ec7d51fefe83d4027cfbbd37869a52a83a363cbb84"
+}

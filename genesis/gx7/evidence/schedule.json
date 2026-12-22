@@ -1,0 +1,57 @@
+{
+  "entries": {
+    "X7": {
+      "sha256": "f8992980857b8983a295ae6a37d919e804bd1b95ff95b0416d08ac4cc4cc782c",
+      "bytes": 4345049,
+      "base": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+      "weights": "52f84e769659ad3b367e98faf06942c2de88d1f0ddb6cdb577d0bd755a088654",
+      "builder": "a5a34f40f6688bdb1e00928105dfc4f0b2e8e26760f65ebdf86fd1e1c2fb7e22",
+      "runtime": "55ff2593d53a74c655fad5aa5547118d81477687c95d9cb6d750c5821330108b"
+    },
+    "G6": {
+      "sha256": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+      "tag": "carbon-baseline-genesis-g6",
+      "commit": "e1dbc248df4a0df47fa309ace02890e00df1cfc2"
+    },
+    "Tingchao": {
+      "sha256": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+      "url": "https://117.72.210.134/source/fde5a58cea402f9ee9c88787fb179f42"
+    }
+  },
+  "seeds": [
+    958165802,
+    357127173,
+    803328410,
+    1544163924,
+    215985277,
+    127438536,
+    1657807754
+  ],
+  "layouts": [
+    "2a6880ec60ff26af04bee7aa449a0b9d2ec0d37a0d9738fcc5e8eb387ccd7061",
+    "33463c56f6d19bfe8a6fbf09344a4d7e6fa2f6b0c5e1951602bdb92c67ea68f6",
+    "959a12f0d1a509defc4879c405560d71c40b33150bdac7b4894bcc68e00d47d0",
+    "11261bacdcf0f63f3b72720d8dd4b09124a4b8acdb87131c77856566baf57367",
+    "8eb9142415a8395b68ffbbad322c8993449adf4f5a980902fd283cb640be7749",
+    "993a9260db64567e92055cacae6b58824e34d46596aa7036cc67e12beb0ebbcf",
+    "b34e3357dae789de9ceb26dc6713728df24e7924d36c4579916914e3b1be2a84"
+  ],
+  "maps": {
+    "G6": [
+      958165802,
+      357127173
+    ],
+    "Tingchao": [
+      803328410,
+      1544163924,
+      215985277,
+      127438536,
+      1657807754
+    ]
+  },
+  "jobs": 5,
+  "order": 797412,
+  "rule": "One attempt. G6 on two maps first, then Tingchao on five other maps. Both seats, no replay replacements. Require a winning record against each rival, both overall and on complete 299-turn pairs, zero candidate steps over a second and no faults for either player. Passing allows one placement test only, not promotion.",
+  "training": "d55064eef381e25ab1392dcc5111442427b2e67fa4a8e6da0a8fb2d5bbcc74c2",
+  "validation": "c4e7c16bdfa8dc43317bea22dc9b8a488c36a33d9dd0d56b1fbf88e8ff37360a"
+}
