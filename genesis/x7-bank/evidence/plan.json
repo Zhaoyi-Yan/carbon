@@ -1,0 +1,68 @@
+{
+  "public_snapshot": "dbf8d81f00122193a5460fd4e42788765f8c3c39",
+  "archives": {
+    "gx4/evidence/holdout.jsonl.gz": "4990d242d40696d567ddd7f8ef73c7d2ded1a8c492862160776960aa86559bff",
+    "gx5/evidence/holdout.jsonl.gz": "8faa1c89eae6cfbfa25a4bc1b15144d007a78bf8880bc3a9dc129a02e9623600",
+    "gx6/evidence/holdout.jsonl.gz": "cbfd18bad92da34540d7197539ff8fc75cf6845bf6e4d41c6c33da4a1c27a37b",
+    "gx7/evidence/holdout.jsonl.gz": "582cc0c4cf54744b514b7317c00991a366931452fede6731c98a88edbb769b3a"
+  },
+  "excluded_local": [
+    215985277,
+    249116111,
+    352045035,
+    411561005,
+    487997239,
+    803328410,
+    948207946,
+    984325213,
+    1008744676,
+    1050869227,
+    1116707710,
+    1234015788,
+    1435498952,
+    1544163924,
+    1649144695,
+    1657807754,
+    1851226527,
+    1972496964,
+    2018937236
+  ],
+  "forecast": {
+    "t0": 30,
+    "stride": 5,
+    "horizons": [
+      3,
+      5,
+      10
+    ],
+    "methods": [
+      "zero",
+      "distance",
+      "intent",
+      "route"
+    ],
+    "primary": "5 steps, per-base MAE, actual credits",
+    "other": "uninterrupted delivery from present load, team and bank margin",
+    "press": "enemy collector within 1 of base and carrying <=10"
+  },
+  "effect": {
+    "t0": 30,
+    "horizons": [
+      10,
+      20,
+      30
+    ],
+    "origin": "pre-action; includes contact turn",
+    "exchange": "nearest relevant pair of empty collectors, invader within 2 of home",
+    "take": "individual carrier with >=40 at risk within one simultaneous move",
+    "flow": "all actual positive captures; stop at first exit from workers",
+    "match": "within panel & phase, other seed, no replacement, fixed metric; no outcomes used",
+    "phase": [
+      30,
+      100,
+      200
+    ],
+    "caliper": 3.5,
+    "reference": "home defender or cargo victim first"
+  }
+}

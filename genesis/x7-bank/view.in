@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carbon · 基地回款与拦截</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f2f4f2;color:#182e31;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;max-width:1100px;padding:3vw}
+header{color:#146454;font-weight:650;letter-spacing:.1em}
+h1{font-size:clamp(24px,4vw,34px);margin:5px 0}h2{font-size:21px;margin:0}p{color:#455e60;margin:6px 0 14px}section{background:#fff;border:1px solid #dce5e1;border-radius:14px;margin:15px 0;padding:18px}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+button,select{padding:5px 10px;font:inherit;background:white;border-radius:6px;border:1px solid #abc4bc;color:inherit;cursor:pointer;max-width:100%}button.chosen{color:white;background:#165c50}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{padding:7px 10px;text-align:right;border-bottom:1px solid #ebefed}th{font-size:13px;color:#496062;background:#f0f6f4}td:first-child,th:first-child{text-align:left}
+.meter{background:#edf2f0;height:12px;min-width:110px}.meter div{height:100%;background:#447898}b{color:#0a7160}.note{padding:9px 13px;background:#f4f7f6;border-left:3px solid #e2ae6c;margin-top:14px}#mass{display:flex;width:100%;height:23px;border-radius:5px;overflow:hidden}#legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0}i{display:inline-block;height:11px;width:11px;margin-right:5px}small{color:#456366}
+</style>
+<header>CARBON　/　X7　·　离线复盘</header>
+<div class="row"><h1>基地能收到多少碳？</h1><select id="set" aria-label="数据分组" onchange="render()"><option value="public">公开回放 · 172 场</option><option value="local">本地回放 · 136 场</option></select></div>
+<p>每个时点独立估算双方四座基地。预测只看当前和之前两帧，所有结果来自已保存的动作。</p>
+<section>
+<div class="row"><h2>01　单座基地的预测误差</h2><div id="soon"></div></div>
+<div class="row"><select id="target" aria-label="预测目标" onchange="render()"><option value="actual">全部实际入库</option><option value="safe">当前在途碳安全入库</option></select><select id="unit" aria-label="基地范围" onchange="render()"><option value="base">全部基地</option><option value="pressed">仅受压基地</option></select></div>
+<p id="truth"></p>
+<div class="scroll"><table><thead><tr><th>方法</th><th>预测均值</th><th>平均偏差</th><th>平均绝对误差</th><th>越短越准</th></tr></thead><tbody id="errors"></tbody></table></div>
+<div class="note" id="adv"></div></section>
+<section>
+<div class="row"><h2>02　兑子与拦截之后</h2><div id="later"></div></div>
+<p>每格为事件组减相近对照组。空车兑子从守库方看，被截从损失货物一方看。净收益为期内现金变化，已扣招募和投资。观察关联不能直接当作行动收益。</p>
+<div class="scroll"><table><thead><tr><th>事件</th><th>配对数</th><th>我方入库</th><th>对方入库</th><th>我方净收益</th><th>对方净收益</th><th>分差变化</th><th>改善占比</th></tr></thead><tbody id="events"></tbody></table></div>
+<small>按受威胁的基地四格内己方总载碳划分，兑子两行分别列出两个子组。重载指被截前载碳至少 40。使用事后收紧条件的匹配样本。</small></section>
+<section>
+<div class="row"><h2>03　这批碳最终去了哪里？</h2><select id="band" aria-label="拦截位置" onchange="render()"><option value="heavy">全部重载拦截</option><option value="heavy_near">距拦截方最近基地 ≤ 3 格</option><option value="heavy_far">距拦截方最近基地 > 3 格</option><option value="all">包括轻载的全部拦截</option></select></div>
+<p id="caption"></p><div id="mass"></div><div id="legend"></div>
+<small>只跟踪被夺走的那部分碳，后采的碳单独排除。按事件载量加权，二次易手会继续追踪。同一碳量若被多次夺走也可能进入多条事件记录。</small></section>
+<script>
+const data=/*DATA*/, el=k=>document.getElementById(k),fmt=x=>(+x).toFixed(1),sgn=x=>(x>0?'+':'')+fmt(x),pct=x=>fmt(x*100)+'%';
+let h=5,l=10;
+function render(){
+ const panel=el('set').value,target=el('target').value,unit=el('unit').value;
+ const buttons=(ns,key,v)=>ns.map(n=>'<button class="'+(n===v?'chosen':'')+'" onclick="'+key+'='+n+';render()">'+n+' 步</button>').join(' ');
+ el('soon').innerHTML=buttons([3,5,10],'h',h);el('later').innerHTML=buttons([10,20,30],'l',l);
+ let rows=data.accuracy.filter(r=>r.panel===panel&&r.target===target&&+r.h===h&&r.unit===unit);
+ const labels={distance:'仅按距离',intent:'加方向和载量',route:'再看路径风险'};
+ el('truth').textContent=rows[0].N+' 个基地观测，实际均值 '+fmt(rows[0].truth)+' 碳。受压指库旁一格内有对方载碳不超过 10 的采碳工。';
+ let max=Math.max(...rows.map(r=>+r.mae));
+ el('errors').innerHTML=rows.map(r=>'<tr><td>'+labels[r.method]+'</td><td>'+fmt(r.forecast)+'</td><td>'+sgn(r.bias)+'</td><td>'+fmt(r.mae)+'</td><td><div class="meter"><div style="width:'+100*r.mae/max+'%"></div></div></td></tr>').join('');
+ const d=data.direction.find(r=>r.panel===panel&&r.target===target&&+r.h===h);
+ el('truth').textContent+=' 路径预测的平均绝对误差在受压时为 '+fmt(d.press_mae)+'，其余基地为 '+fmt(d.unpress_mae)+'。';
+ el('adv').innerHTML='双方全队对比（全部基地）　预测差至少 30，覆盖 '+pct(d.coverage)+' 的局面。预判入库更多的一方确实领先 <b>'+pct(d.correct)+'</b>，实际持平 '+pct(d.tied)+'。';
+ let label={all:'空车兑子合计',under_100:'　附近不足 100 碳',ready_100:'　附近至少 100 碳'};
+ el('events').innerHTML=data.events.filter(r=>r.panel===panel&&+r.h===l).sort((a,b)=>(a.kind==='take')-(b.kind==='take')).map(r=>'<tr><td>'+(r.kind==='take'?'重载被截':label[r.group])+'</td><td>'+r.N+'</td>'+['bank','other_bank','net','other_net','net_gap'].map(k=>'<td style="color:'+(k==='net_gap'?(+r[k]>0?'#006f59':'#a73925'):'inherit')+'">'+sgn(r[k])+'</td>').join('')+'<td>'+pct(r.positive)+'</td></tr>').join('');
+ const m=data.mass.find(r=>r.panel===panel&&r.band===el('band').value&&+r.h===l);
+ el('caption').textContent=m.N+' 笔拦截，共 '+fmt(m.amount)+' 碳，距接触起点 '+l+' 步。';
+ const parts=[['拦截方入库',m.captor_bank,'#135e52'],['原方收回入库',m.victim_bank,'#5384b5'],['双方树吸收',+m.captor_tree + +m.victim_tree,'#dfa756'],['落地',m.ground,'#6d6267'],['仍在途',m.on_worker,'#b8c7cb']];
+ el('mass').innerHTML=parts.map(([s,v,c])=>'<div style="width:'+100*v+'%;background:'+c+'"></div>').join('');
+ el('legend').innerHTML=parts.map(([s,v,c])=>'<span><i style="background:'+c+'"></i>'+s+' '+pct(v)+'</span>').join('');
+}
+render();
+</script></html>
