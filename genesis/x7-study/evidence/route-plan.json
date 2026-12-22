@@ -1,0 +1,15 @@
+{
+  "start": 55,
+  "seed": 1657807754,
+  "depths": [
+    3,
+    5
+  ],
+  "horizon": 20,
+  "policy": "f8992980857b8983a295ae6a37d919e804bd1b95ff95b0416d08ac4cc4cc782c",
+  "foe": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "anchor": "same as other_base, 56 has an empty collector at home and a loaded ally two cells to its right",
+  "direct": "request two straight moves home for that runner",
+  "escort": "first wait while the empty collector steps to the intervening cell. Then send the runner home, moving the escort back to base if still present.",
+  "caution": "Geometry chosen from the two historical cases. No use of current enemy orders. No lookahead or random-map estimate, no more branches after these."
+}

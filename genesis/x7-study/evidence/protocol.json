@@ -1,0 +1,24 @@
+{
+  "seed": 1657807754,
+  "policy": "f8992980857b8983a295ae6a37d919e804bd1b95ff95b0416d08ac4cc4cc782c",
+  "foe": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "first_turn": 55,
+  "horizon": 30,
+  "depths": [
+    3,
+    5
+  ],
+  "arms": [
+    "recorded",
+    "cancel",
+    "other_base",
+    "reserve"
+  ],
+  "recorded": "both archived actions for 55 -> 56 only",
+  "cancel": "remove only X7 recruit on 55 -> 56",
+  "other_base": "move only that recruit to the other base",
+  "reserve": "cancel and veto subsequent hires leaving less than 20 through 62 -> 63",
+  "outcomes": "cash margin shift vs recorded at 10/20/30, deposits, tree income, workers, dry turns",
+  "budget": "equal depth, normal pruning, wall clock disabled, replan from 56; no saved future actions",
+  "history": "masked, pre-fork opponent beliefs rebuilt with full batch sizes"
+}

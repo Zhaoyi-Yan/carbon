@@ -1,0 +1,17 @@
+{
+  "start": [
+    64,
+    63
+  ],
+  "seed": 1657807754,
+  "depths": [
+    3,
+    5
+  ],
+  "horizon": 20,
+  "policy": "f8992980857b8983a295ae6a37d919e804bd1b95ff95b0416d08ac4cc4cc782c",
+  "foe": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "change": "On the first 6 transitions, divert opposing collectors carrying at most 10 that would end adjacent to or on an X7 base. Prefer vacant exits toward their own home. No X7 orders used.",
+  "control": "Identical X7 first action. Both players replan from the next observation.",
+  "limit": "Opponent availability intervention, not a proposed action for X7. Other contact also changes."
+}

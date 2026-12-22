@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X7 对听潮 · 两次现金断流</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f6;color:#162c37;font:16px/1.65 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:950px;margin:auto;padding:32px 16px 60px}article{background:white;border:1px solid #d6dee3;border-radius:15px;padding:clamp(14px,3vw,28px);margin:18px 0}
+header{font-weight:650;color:#506470;font-size:14px;letter-spacing:1px}h1,h2,p{margin:6px 0}h1{font-size:clamp(24px,4vw,36px)}h2{font-size:20px}
+p,small{color:#4b616e}small{display:block;font-size:14px}button,select{color:#1a394b;background:#f4f8fa;border:1px solid #c7d3da;border-radius:8px;font:inherit;padding:6px 12px;cursor:pointer}button[aria-pressed=true]{background:#173346;color:white}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0}b{color:#006957}strong{color:#a83b21}svg{width:100%;display:block;overflow:visible}svg text{font:14px system-ui;fill:#516772}
+input{width:100%;accent-color:#006957}table{width:100%;border-collapse:collapse;text-align:right;line-height:1.45}td,th{padding:8px 3px;border-bottom:1px solid #e2e8eb}th{font-weight:580;color:#455b6a}th:first-child,td:first-child{text-align:left}tr:last-child td{border:0}output{font-weight:700;margin-left:auto}em{color:#173346;font-style:normal;font-weight:600}
+.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:center}.note{background:#ecf5f1;border-left:3px solid #006957;padding:12px;margin-top:12px;font-size:15px}.selected{background:#f1f7f5}
+@media(max-width:720px){.grid{display:block}body,button,select{font-size:14px}main{padding-top:16px}td,th{padding:6px 3px}svg text{font-size:17px}}
+</style>
+<main>
+<header>CARBON  /  X7 · 本地回放　地图 1657807754</header>
+<h1>为什么车上有碳，基地却没钱？</h1>
+<p>切换出生位，拖动回合查看原局。下方分叉从同一局面开始，单独比较操作的影响。</p>
+<article>
+<nav><button id="s0">0 号位</button><button id="s1">1 号位</button><output id="time"></output></nav>
+<div class="grid"><div>
+<nav><label>走势 <select id="field"><option value="0">现金</option><option value="1">在途碳</option><option value="2">累计入库</option><option value="3">树净收益</option><option value="4">工人数</option><option value="5">树木数</option><option value="6">树剩余总步数</option></select></label> <b>━ X7</b> <strong>━ 听潮</strong></nav>
+<svg viewBox="0 0 490 236" role="img" aria-label="双方逐步走势" id="plot"></svg>
+<input aria-label="回合" type="range" min="1" max="124" value="64" id="turn">
+<nav id="marks"></nav></div>
+<table><thead><tr><th>原局</th><th><b>X7</b></th><th><strong>听潮</strong></th></tr></thead><tbody id="now"></tbody></table></div>
+<div class="note" id="event"></div>
+<small>图中只显示共同的前 124 步。贴库数指己方有多少座基地在曼哈顿距离 1 内有敌方载碳不超过 10 的采碳工，包含基地本格。</small>
+</article>
+<article>
+<h2>第 55 步分叉，20 步后的全队账目</h2>
+<nav>双方推演深度 <button id="d3">3 步</button><button id="d5">5 步</button></nav>
+<table><thead><tr><th>我方操作</th><th>入库</th><th>断流步数</th><th>现金分差</th><th>较原招募</th></tr></thead><tbody id="arms"></tbody></table>
+<div class="note" id="line"></div>
+<small>断流指无树且现金低于 20。分差均从 X7 视角计算。原招募只固定第一步的原指令，之后双方重新决策。换库后直冲和空车开路均从换库招募分叉。不同推演深度是敏感性检验。</small>
+</article>
+<small>原局与短分叉来自已存档行动。该页在本地运行，不请求外部数据。没有训练新模型或开新整局。</small>
+</main>
+<script>
+const [data,arms]=DATA_HERE;
+let seat=1,depth=3;
+const el=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString('zh-CN',{maximumFractionDigits:2});
+const signed=x=>(x>0?'+':'')+fmt(Math.round(x*100)/100);
+function draw(){
+const t=+el('turn').value,f=+el('field').value,rows=data[seat],v=rows[t-1];
+el('time').textContent='第 '+t+' 步';
+el('now').innerHTML=['现金','在途碳','累计入库','树净收益','工人','树','树剩余总步数','贴库数'].map((k,i)=>'<tr class="'+(i===f?'selected':'')+'"><td>'+k+'</td><td>'+fmt(v[0][i])+'</td><td>'+fmt(v[1][i])+'</td></tr>').join('');
+const vals=rows.flatMap(pair=>pair.map(u=>u[f])),hi=Math.max(...vals,1),lo=Math.min(...vals,0);
+const x=i=>58+(i-1)*414/123,y=n=>196-(n-lo)*175/(hi-lo);
+let out='';
+for(let j=0;j<=4;j++){let q=lo+(hi-lo)*j/4;out+='<path d="M58 '+y(q)+'H472" stroke="#d9e2e5"/><text x="50" y="'+(y(q)+5)+'" text-anchor="end">'+fmt(Math.round(q*10)/10)+'</text>'}
+for(let i of [1,25,50,75,100,124])out+='<text x="'+x(i)+'" y="222" text-anchor="middle">'+i+'</text>';
+out+='<path d="M'+x(t)+' 14V196" stroke="#213b4a" stroke-dasharray="4 4"/>';
+for(let s of [1,0]){let col=s?'#c34b2d':'#008168';out+='<polyline points="'+rows.map((r,i)=>x(i+1)+','+y(r[s][f])).join(' ')+'" fill="none" stroke="'+col+'" stroke-width="2.7"/><circle cx="'+x(t)+'" cy="'+y(v[s][f])+'" r="5" fill="'+col+'" stroke="white"/>'}
+el('plot').innerHTML=out;
+el('event').textContent=seat?'第 50 步，X7 手头还领先 3.81，但树的剩余寿命合计只有 15 步，对方有 145 步。第 63 步最后一棵树枯萎。第 76 步小额回款刚够种一棵树，第 83 步又被夺走。':'第 44 步以后没有再入库。第 64 步最后一棵树枯萎，现金固定在 14.32。第 124 步失去所有工人，提前淘汰。';
+el('marks').innerHTML=[40,50,55,seat?63:64,76,83,100,124].map(i=>'<button data-t="'+i+'">'+i+'</button>').join('');
+el('arms').innerHTML='';
+let a=arms[seat+'-'+depth];
+for(let [id,label] of Object.entries({recorded:'原招募',cancel:'停招一次',reserve:'短期留钱',other_base:'换库招募',direct:'换库后直冲',escort:'换库后空车开路'})){
+const [bank,dry,gap]=a[id];el('arms').innerHTML+='<tr class="'+(id==='direct'?'selected':'')+'"><td>'+label+'</td><td>'+fmt(bank)+'</td><td>'+dry+'</td><td>'+signed(gap)+'</td><td>'+signed(gap-a.recorded[2])+'</td></tr>'}
+el('line').textContent=(!seat&&depth===3?'首车交回 39.97。':'首车被截，随后其他工人完成入库。')+' 与只换库相比，直冲在 20 步内使全队分差变化 '+signed(a.direct[2]-a.other_base[2])+' 分。';
+for(let [id,value] of [['s0',seat===0],['s1',seat===1],['d3',depth===3],['d5',depth===5]])el(id).setAttribute('aria-pressed',value);
+}
+el('marks').onclick=e=>{if(e.target.dataset.t){el('turn').value=e.target.dataset.t;draw()}};
+el('s0').onclick=()=>{seat=0;draw()};el('s1').onclick=()=>{seat=1;draw()};
+el('d3').onclick=()=>{depth=3;draw()};el('d5').onclick=()=>{depth=5;draw()};
+el('turn').oninput=el('field').onchange=draw;draw();
+</script>
+</html>
