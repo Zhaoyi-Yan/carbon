@@ -1,0 +1,31 @@
+{
+  "protocol": "forward-v1",
+  "frozen_policy": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "scripts": {
+    "source.py": "1d89dd2c1cb0e8fe72088e0e2d5dabda3a7e4e7461d5866f3b9030ab5bedf91f",
+    "predict.py": "e636e348baad163b6c21f244d656aea88d1ef3fbcb5c7368fc1a08d6fc4b1581",
+    "run.py": "e376bcff64dfe458f41f1693fcdd6e1e94bed56e94586e7961e2bc4d94f6305f",
+    "score.py": "0ce79627ecac1044b0b43af58dc9cd276a655d1b1f80c17c5d3a02bcee062f8e"
+  },
+  "prior_protocol": "32790b1b2456fdfe51dd23fcf3bf73781a02ee9c1b4bb263899e489dc72c65f8",
+  "frozen_crossing": "ac304707ecceeaf46800a993a07ae20f1ed8329b38d62ce2599e4a23be4bf462",
+  "forks": {
+    "x7": "487a9168e7a7961aef6676a6bec156f2098a358bddf8092f46424cca69622662",
+    "g6": "8c093b1ff53b0cb14c767cb7ccf05c44a4e29e5bad7d6b3cf19ce25b0aff3c99",
+    "g9": "bfc9aec5b77d7c4450617b98913f0261328814ebb990b24f1d0c291c3b2dbd71",
+    "g12": "26a6cf56246d74db9279f9565f50dcb331d65bb472609a9e5668b9f30af4db7d"
+  },
+  "split": "1e34c44314750251f0aaf48fc73af5d9a30c4b5364208c78312cc4fc862bcc9c",
+  "observations": "one seat masked up to t; fork inputs include only candidate own first orders",
+  "gate_windows": "train games only, up to 3 points per match, starting 30,115,200 + deterministic jitter 0..49",
+  "trajectories": "8 D4 views, equal weight, 6 simultaneous steps, both seats choose again, same opponent first reply",
+  "capability": "team difference in actual receipts over t+7..t+11 traced only to cargo on board at t+6",
+  "action": "190 paired roots. Pick alternative if strictly higher score. Final realized gap at +20, ties keep original.",
+  "checks": [
+    "replay mean absolute error of predicted transport margin < persistence of current 5-step estimate",
+    "adding predicted t+6 bank to predicted t+6 cash produces positive mean paired gain over cash only at +20",
+    "more decisions improved than harmed on that same comparison"
+  ],
+  "reporting": "no hyperparameter tuning. map bootstrap intervals and leave-one-source-out are secondary",
+  "if_pass": "MPS multitask pilot, train only on train maps, validation early stopping, test final once; no deployment"
+}

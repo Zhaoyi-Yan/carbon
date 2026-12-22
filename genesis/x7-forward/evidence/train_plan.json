@@ -1,0 +1,49 @@
+{
+  "seed": 6620,
+  "epochs": 32,
+  "patience": 5,
+  "batch": 512,
+  "lr": 0.0017,
+  "weight_decay": 0.008,
+  "dropout": [
+    0.12,
+    0.18
+  ],
+  "device": "mps",
+  "fallback": false,
+  "selection": "min validation mean scaled MAE over net20, net14 and future6 team margins",
+  "fields": [
+    "net5",
+    "net10",
+    "net14",
+    "net20",
+    "net30",
+    "bank5",
+    "bank10",
+    "bank20",
+    "tree5",
+    "tree10",
+    "tree20",
+    "tree30",
+    "hire5",
+    "hire10",
+    "dead5",
+    "dead10",
+    "pressure5",
+    "pressure10",
+    "old5",
+    "future6",
+    "win"
+  ],
+  "checkpoint": "value.npz",
+  "run": "one training run; never select by archived forks or test",
+  "input": "per-side visible public state including last seven frames; no player IDs, map IDs or seed",
+  "torch_version": "2.5.1",
+  "prior": "74c9ff5c467df296335c9e33d6d899665343546bb0288c097740863d2bd7dfe0",
+  "split": "1e34c44314750251f0aaf48fc73af5d9a30c4b5364208c78312cc4fc862bcc9c",
+  "code": {
+    "model.py": "18fafb680654c4b1db07d0030a5acbd2e22a79a5dd0ea75fc65753a3f9147d3f",
+    "samples.py": "c307596542eba6584dd1c2325974fa9146606597c43c06c05608ff4cc8c12869",
+    "fit.py": "9089639da853471520699ce243f18b1ca6d178b0dc16bb3117198162451b5293"
+  }
+}
