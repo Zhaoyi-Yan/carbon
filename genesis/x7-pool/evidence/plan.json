@@ -1,0 +1,542 @@
+{
+  "parent": "a36ab1988c6a316c080dbf8b821a17ca228d1cc1",
+  "archive": "82f8c3ee70b67817a281d9ccf38e33be5a3b5c95c9fe7550b8de27ee6e811bf1",
+  "exclusions": {
+    "x7-mix/evidence/roots.json": "a193b57816a77d99c11233e931c2892a06893adbd8f1c013aebb394622c7bacc",
+    "x7-forward/evidence/split.json": "1e34c44314750251f0aaf48fc73af5d9a30c4b5364208c78312cc4fc862bcc9c",
+    "x7-lanes/evidence/games.json": "32ad83f2bf97c33b95297de8c0b6080409cdbb3f2734226747c09d3378002cc1"
+  },
+  "inventory": "efc814998950ac166026e78215291ba34cfddad3d757c2cae1a56976902d3105",
+  "seed": 731026,
+  "versions": {
+    "X7": "f8992980857b8983a295ae6a37d919e804bd1b95ff95b0416d08ac4cc4cc782c",
+    "Deepseek": "bc982f0e4af49921b1540014c8e9ea1bb8b3020a19d61d882b7556d206667cbe",
+    "Seaborgium": "cddd0edca159afa9e23c3c0b88df1c16214683d0041782145f5c0f16c0c41592",
+    "G4": "3c30a01c041f4ebd1bcb856199f1c0c9b112926128424d236ba2686ac56ddd8d",
+    "G6": "694c67b227cf9ad027d376eb6778203d8f33f88e4c6e97844ec3a49723bff075",
+    "Tingchao": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae"
+  },
+  "depth": 4,
+  "horizon": 20,
+  "screen": [
+    "Tingchao",
+    "G4",
+    "G6",
+    "Seaborgium"
+  ],
+  "holdout": "Deepseek",
+  "selection": "highest mean pairwise worker command disagreement, ties by shuffle; no outcomes",
+  "actions": "logged own first move vs one press or lead change; X7 takes over at step 1",
+  "target": "20-step change in own minus opposing cash, alternative minus original",
+  "predictor": "mean of Tingchao, mean(G4,G6), Seaborgium; positive selects alternative",
+  "comparisons": [
+    "always original",
+    "G4 alone",
+    "each panel member alone"
+  ],
+  "tests": "Deepseek only primary; report both signs and both >=60 in magnitude separately",
+  "cases": [
+    {
+      "id": 1,
+      "group": "349a6960bccaf0c71c1236da29c98b03a1e75e2b8a3fe16d36f53ab0ac3129f0",
+      "sample": "random",
+      "options": [
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-20"
+          ],
+          "base": 70,
+          "seed": 1654700715,
+          "layout": "e1aff05606f698cb285a4307fdd50a4601da8fd2b5c420bdc27f51bd6a6cd1c4",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 0,
+          "t": 58,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 18
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "group": "1fc37ad108e221406a26c5d7745685de2edbe91744b3e64713c2ab818a781a5e",
+      "sample": "random",
+      "options": [
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-14"
+          ],
+          "base": 64,
+          "seed": 467723350,
+          "layout": "fc88e61f9fa04d219ed72991648f12a7d3039d6e328f006d447efe9fd2079ba9",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 1,
+          "t": 46,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 35
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "group": "23204e81d62f3e043d273c5ce4539bf91854fd18a2402cba8a3a553ca1a474c9",
+      "sample": "random",
+      "options": [
+        {
+          "test": "convoy",
+          "units": [
+            "player-0-worker-1",
+            "player-0-worker-43"
+          ],
+          "base": 64,
+          "seed": 899433914,
+          "layout": "341350003ef170d906ba22df7b87360518efd9b91c45b4a76998f9e10e0dca93",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 0,
+          "t": 199,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 104
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "group": "9c1193bea6ae9790ee59292cf460e8d0db6096ffa3f3581a1bca877adcab29fd",
+      "sample": "random",
+      "options": [
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-18",
+            "player-1-worker-2"
+          ],
+          "base": 70,
+          "seed": 1281739750,
+          "layout": "fde7e556f692b7e7aba93872f74df639982d574b70f0dd4b71bc6c612a15ec2c",
+          "actor": "MasterReal",
+          "foe": "G4",
+          "seat": 1,
+          "t": 60,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 166
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "group": "b1d3d0a1331716bc1e078ec278021fa76ac50ff690f4c76a9510f86f964799d1",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-15"
+          ],
+          "base": 70,
+          "seed": 851328447,
+          "layout": "1b73d7f19e07336248121df2f99a688c1dfe11c5a4b50973a67f1fece421aa26",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 0,
+          "t": 50,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 42
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-6"
+          ],
+          "base": 154,
+          "seed": 851328447,
+          "layout": "1b73d7f19e07336248121df2f99a688c1dfe11c5a4b50973a67f1fece421aa26",
+          "actor": "X2",
+          "foe": "Seaborgium",
+          "seat": 0,
+          "t": 56,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 266
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-0"
+          ],
+          "base": 154,
+          "seed": 851328447,
+          "layout": "1b73d7f19e07336248121df2f99a688c1dfe11c5a4b50973a67f1fece421aa26",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 0,
+          "t": 46,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 82
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "group": "2ef64641514ec3fcafe14a1bdde88f36fe637df78ecc81e15aade939ca8b4e96",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-13"
+          ],
+          "base": 64,
+          "seed": 280041153,
+          "layout": "2be4ffd506c28125ba1385c22dc45162ceb56f57e8aa8bd379010f7e633266cb",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 1,
+          "t": 83,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 119
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-27"
+          ],
+          "base": 64,
+          "seed": 280041153,
+          "layout": "2be4ffd506c28125ba1385c22dc45162ceb56f57e8aa8bd379010f7e633266cb",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 1,
+          "t": 173,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 39
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-11"
+          ],
+          "base": 160,
+          "seed": 280041153,
+          "layout": "2be4ffd506c28125ba1385c22dc45162ceb56f57e8aa8bd379010f7e633266cb",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 1,
+          "t": 82,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 79
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "group": "53d494319061084c9414ee9a006d17ed8f89654d9aa82ac574079397464c2d5e",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "convoy",
+          "units": [
+            "player-0-worker-17",
+            "player-0-worker-14"
+          ],
+          "base": 160,
+          "seed": 691749492,
+          "layout": "5d43e504083b2d534fd31f363aebd0f083d67dbecf9568103575280217a33a73",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 0,
+          "t": 63,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 26
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-0-worker-12",
+            "player-0-worker-13"
+          ],
+          "base": 160,
+          "seed": 691749492,
+          "layout": "5d43e504083b2d534fd31f363aebd0f083d67dbecf9568103575280217a33a73",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 0,
+          "t": 62,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 66
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-0-worker-25",
+            "player-0-worker-15"
+          ],
+          "base": 160,
+          "seed": 691749492,
+          "layout": "5d43e504083b2d534fd31f363aebd0f083d67dbecf9568103575280217a33a73",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 0,
+          "t": 104,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 106
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "group": "a35498786b28d6c78c00f4cd716ea483d0b7e0b6c6e0aedf8abed3aed30793d0",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-31",
+            "player-1-worker-43"
+          ],
+          "base": 70,
+          "seed": 2063405904,
+          "layout": "55f24bf0a4b0489f949c2e472ec5b7362a3a5c6fa94b50df7e7885a2c9c4de34",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 1,
+          "t": 220,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 47
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-15",
+            "player-1-worker-18"
+          ],
+          "base": 70,
+          "seed": 2063405904,
+          "layout": "55f24bf0a4b0489f949c2e472ec5b7362a3a5c6fa94b50df7e7885a2c9c4de34",
+          "actor": "G4",
+          "foe": "Seaborgium",
+          "seat": 1,
+          "t": 114,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 127
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-21",
+            "player-1-worker-23"
+          ],
+          "base": 154,
+          "seed": 2063405904,
+          "layout": "55f24bf0a4b0489f949c2e472ec5b7362a3a5c6fa94b50df7e7885a2c9c4de34",
+          "actor": "X1",
+          "foe": "Seaborgium",
+          "seat": 1,
+          "t": 177,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 199
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "group": "2e4a4429ff88d0f1a3a9325e2890a46c835ad18cf8b54493ebb79e36b0ac9344",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-9"
+          ],
+          "base": 70,
+          "seed": 1003638626,
+          "layout": "22b491f9ec5571a6f1c838ba0a0f952e23614ab682f24a5fbb0ab5cbcbf6289d",
+          "actor": "X3",
+          "foe": "Seaborgium",
+          "seat": 0,
+          "t": 95,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 346
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-17"
+          ],
+          "base": 70,
+          "seed": 1003638626,
+          "layout": "22b491f9ec5571a6f1c838ba0a0f952e23614ab682f24a5fbb0ab5cbcbf6289d",
+          "actor": "X1",
+          "foe": "Seaborgium",
+          "seat": 0,
+          "t": 86,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 202
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-0-worker-6"
+          ],
+          "base": 154,
+          "seed": 1003638626,
+          "layout": "22b491f9ec5571a6f1c838ba0a0f952e23614ab682f24a5fbb0ab5cbcbf6289d",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 0,
+          "t": 66,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 90
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "group": "bf999ddb6643cff90fa2972c07c2603c77e3ca447a75da56527d27738b8eb0c0",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-19"
+          ],
+          "base": 64,
+          "seed": 1687949209,
+          "layout": "2637068aa7eed7aa0d1add876a1778ec310e8e3cf9dc81586bcce05263d6726a",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 1,
+          "t": 108,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 111
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-9"
+          ],
+          "base": 64,
+          "seed": 1687949209,
+          "layout": "2637068aa7eed7aa0d1add876a1778ec310e8e3cf9dc81586bcce05263d6726a",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 1,
+          "t": 60,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 71
+        },
+        {
+          "test": "press",
+          "units": [
+            "player-1-worker-18"
+          ],
+          "base": 160,
+          "seed": 1687949209,
+          "layout": "2637068aa7eed7aa0d1add876a1778ec310e8e3cf9dc81586bcce05263d6726a",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 1,
+          "t": 104,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 31
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "group": "d4eb5703513b1c3ec1e15545ef09823c5c1e667ed7ac1a7f96dcd111ecb5dc15",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "convoy",
+          "units": [
+            "player-0-worker-9",
+            "player-0-worker-0"
+          ],
+          "base": 160,
+          "seed": 415189271,
+          "layout": "f2c52463f3607bf2a56ddb385be3097863eee8db92c7b898648c5f8bb191b86f",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 0,
+          "t": 93,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 72
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-0-worker-9",
+            "player-0-worker-10"
+          ],
+          "base": 64,
+          "seed": 415189271,
+          "layout": "f2c52463f3607bf2a56ddb385be3097863eee8db92c7b898648c5f8bb191b86f",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 0,
+          "t": 106,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 32
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "group": "5b6e840d123d4eba0540cfe6d5d685b24ffc4b29706b276ad91dc8380a9cef05",
+      "sample": "disagreement",
+      "options": [
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-8",
+            "player-1-worker-17"
+          ],
+          "base": 154,
+          "seed": 601329990,
+          "layout": "b273622ed14469ca215be8c1d736405411a71478d04259d8cdf2df7bb29386d9",
+          "actor": "X2",
+          "foe": "G4",
+          "seat": 1,
+          "t": 109,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 77
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-8",
+            "player-1-worker-41"
+          ],
+          "base": 154,
+          "seed": 601329990,
+          "layout": "b273622ed14469ca215be8c1d736405411a71478d04259d8cdf2df7bb29386d9",
+          "actor": "X3",
+          "foe": "G4",
+          "seat": 1,
+          "t": 146,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 117
+        },
+        {
+          "test": "convoy",
+          "units": [
+            "player-1-worker-34",
+            "player-1-worker-30"
+          ],
+          "base": 154,
+          "seed": 601329990,
+          "layout": "b273622ed14469ca215be8c1d736405411a71478d04259d8cdf2df7bb29386d9",
+          "actor": "X1",
+          "foe": "G4",
+          "seat": 1,
+          "t": 144,
+          "file": "gx/evidence/actions.jsonl.gz",
+          "index": 37
+        }
+      ]
+    }
+  ]
+}
