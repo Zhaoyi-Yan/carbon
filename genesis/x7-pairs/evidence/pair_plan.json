@@ -1,0 +1,32 @@
+{
+  "script": "829f65029f1bb4ee41cded6cb5dd98d5d059377212fef4ad67101412d85861a5",
+  "value": "c5eb58be8065802c5eb863d2b32b4e05308069341ea1c187ab1ca7c8b1acb5b1",
+  "features": [
+    "cash",
+    "cargo",
+    "pressure",
+    "mark",
+    "net5",
+    "net14",
+    "net30",
+    "bank10",
+    "tree20",
+    "hire10",
+    "dead5",
+    "pressure5",
+    "old5",
+    "future6",
+    "win",
+    "votes",
+    "uncertainty"
+  ],
+  "seed": 62821,
+  "reg": 0.18,
+  "scale": 180.0,
+  "lr": 0.012,
+  "epochs": 60,
+  "patience": 9,
+  "loss": "map-balanced pair logistic loss, weight by abs(gap)/160 clipped to 0.25..2.0, skip ties",
+  "selection": "minimum validation loss, identity at epoch 0 permitted. No training on external.",
+  "prior": "5777e6484fae282e8af9af22ab3b37f54aa123edfe626cd60cae21e4fda3949b"
+}

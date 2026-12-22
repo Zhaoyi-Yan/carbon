@@ -1,0 +1,35 @@
+{
+  "baseline_commit": "e013b3b24350277eb0c764245ee7f921ec89cb84",
+  "value": "c5eb58be8065802c5eb863d2b32b4e05308069341ea1c187ab1ca7c8b1acb5b1",
+  "forecast_policy": "db2c4be3e40dde04917c12cf69742f65f07afacbf472a487d5d2f7594f044eae",
+  "seed": 62821,
+  "rollout": 6,
+  "decision_at": 20,
+  "orientations": 8,
+  "previous_split": "1e34c44314750251f0aaf48fc73af5d9a30c4b5364208c78312cc4fc862bcc9c",
+  "legacy_pairs": "bc7f03f4b914281bfa09341360b81f50757dd5eb034c56478417d3476e5a088c",
+  "extra": {
+    "online.jsonl.gz": "fce8eea91e6ee08a8c5fdaf97619f53b2f7a70ecc04d161d660dde0675a9f8a5",
+    "online-forks.jsonl.gz": "869ed1f561d958523b4aee22f9fe4d6add859da80ebaed0325f431b3a7d3d634"
+  },
+  "folds": "e2ffaea8b861e07f6cd18199b40f02bed7c65e7f90abc5637c72f5ed7dfe4e53",
+  "source": {
+    "common.py": "0d317cfecd1e3e5e5032b43810f4d5f4ad5a697dc2fcc3903fa532b7f84c08bf",
+    "behavior.py": "da777a696d8cd05aa04561ccbcdced0e2d4fd57959c7cbbb8b4c77053df0bd65",
+    "adapt.py": "1f259f9a2fbb587cb308d6aa42e38f8c4d4cc2ae56a71eb79152b2b0b531ee7e",
+    "simulate.py": "606af5bfc6e9ecdd4fb800e7bfe414fa744b80031a01af704d5778b91b2e736e",
+    "plan.py": "38869b4d8551e683045879dbd5524296151b1624f9a04b944633cc0e5a67474f"
+  },
+  "opponent": "train and validation games only, one held-out test pass and worker-only corrections",
+  "primary_opponent": "held-out six-turn location multiclass Brier with separate death token; lower is better",
+  "secondary_opponent": "first move accuracy, six-turn team margins in cash, cargo, pressure and traced receipts",
+  "variants": [
+    "A original",
+    "B revised opponents",
+    "C paired score",
+    "D both"
+  ],
+  "primary_pair": "realized cash-margin gain at +20 vs preserving original, choose alternate if strict > 0",
+  "pair_fit": "MPS regularized linear Bradley-Terry residual over cash6 plus frozen net14. No bias. Train exclusively on A rollouts for C and D. Three train folds, one validation, one test, rotate five times. External: equal mean of the five frozen scores, independent 45 historical G4 loss forks, no tuning.",
+  "criteria": "Report signed effects and seed-cluster intervals. No in-game changes or promotion."
+}
