@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 6 步的领先能保持多久？ · Carbon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#182d2a;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1010px;padding:30px 20px;margin:auto}h1{font-size:clamp(24px,4vw,36px);margin:6px 0}h2{font-size:19px;margin:0 0 10px}
+header{border-top:4px solid #136850;padding:16px 0}small,p{color:#50655e}small{font-weight:600;letter-spacing:1px}p{margin:6px 0 10px}section{background:white;border:1px solid #d9ded7;border-radius:12px;padding:20px;margin:12px 0}label{display:grid;gap:4px;color:#435f58;font-size:13px}
+nav,.grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}nav{grid-template-columns:1fr 1fr 2fr}select{min-width:0;border:1px solid #aebfb6;font:inherit;background:white;border-radius:6px;padding:9px 5px;color:#13342d;width:100%}nav>*{min-width:0}
+.row{display:flex;gap:8px;justify-content:space-between;align-items:baseline;border-bottom:1px solid #edf0e9;padding:6px 0}.row b{font-size:17px}.up{color:#006f55}.down{color:#af4429}.tag{background:#e8eee7;border-radius:6px;padding:2px 8px;font-size:13px}svg{width:100%;display:block}svg text{font-size:15px;fill:#344941}#meta{font-size:14px}#timeline{overflow:auto}#timeline svg{min-width:555px}
+.grid section{margin:0}footer{font-size:13px;color:#52695e;margin:18px 0}.grid .row:last-child{border:0}
+@media(max-width:700px){nav{grid-template-columns:1fr 1fr}label:last-child{grid-column:1/-1}.grid{grid-template-columns:1fr}main{padding:16px 10px}section{padding:12px}}
+</style></head><body><main>
+<header><small>CARBON　/　X7　·　历史分叉复盘</small><h1>第 6 步的领先能保持多久？</h1>
+<p>190 组分叉能追踪到第 20 步。两个时点都有现金差的 176 组中，102 组更换了领先方案。以下数值均为替代方案相对原方案的双方现金分差变化，正数表示替代方案更好。</p></header>
+<nav>
+<label>来源<select id="panel"><option value="">全部存档</option><option value="x7">X7　跨图干预</option><option value="g6">G6　经济与运输</option><option value="g9">G9　回库与围堵</option><option value="g12">G12　协同清路</option></select></label>
+<label>第 6 步至第 20 步<select id="filter"><option value="">全部结果</option><option value="flip">领先反转</option><option value="same">领先保持</option><option value="tie">有平手</option><option value="short">缺少第 20 步</option></select></label>
+<label id="pick">分叉起点<select id="which"></select></label></nav>
+<section aria-live="polite"><h2 id="name"></h2><p id="meta"></p><div id="timeline"></div>
+<p id="sentence"></p></section>
+<div class="grid"><section><h2>当时能估到多少</h2><div id="early"></div><p>首步按存档结算，再从两条分支各自的局面预测 5 步。实战仍需推测对手的首步。</p></section>
+<section><h2>第 6 步再看一次</h2><div id="late"></div><p>此处已看到第 6 步。三种估值各自以当时的现金差为起点。实战在首步无法直接取得这些局面。</p></section></div>
+<section><h2>第 7 至 20 步，钱从哪来</h2><div id="flows"></div><p>旧货指首步结算后车上已有的碳。途中换手包含夺回后入库、交给对方基地。开支为正表示相对少花了钱。各项按未取整金额相加。</p></section>
+<footer>离线复盘 · 双方名称为母局版本，历史分叉的续走算法随批次变化。各组分叉有选择偏差，结果只用于诊断。图中的横坐标从分叉起点计算，线段仅连接已记录的时点。</footer>
+</main><script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id), num=v=>(+v>0?'+':'')+(+v).toFixed(2), color=v=>+v>0?'up':+v<0?'down':'';
+const category=r=>!r.after_20?'short':+r.flip?'flip':+r.early*+r.late>0?'same':'tie';
+function rows(id,items){
+ el(id).innerHTML=items.map(([label,n])=>'<div class="row">'+label+'<b class="'+color(n)+'">'+num(n)+'</b></div>').join('');
+}
+function render(){
+ const r=data[+el('which').value];
+ if(!r||!el('which').value)return;
+ el('name').textContent=r.panel.toUpperCase()+' #'+r.case+'　'+r.actor+' 对 '+r.opponent;
+ el('meta').textContent='种子 '+r.seed+'　·　'+r.seat+' 号位　·　第 '+r.t+' 步分叉　·　'+r.mode;
+ const pts=[0,1,4,6,10,11,20,30].filter(k=>!k||r['after_'+k]).map(k=>[k,k?+r['after_'+k]:0]);
+ const bound=Math.max(1,...pts.map(p=>Math.abs(p[1]))), x=k=>42+674*k/pts.at(-1)[0], y=v=>111-72*v/bound;
+ let svg='<svg viewBox="0 0 760 245" role="img" aria-label="各时点实际分差变化"><path d="M42 111H716" stroke="#adc1b5" stroke-dasharray="5 4"/>';
+ svg+='<polyline stroke="#536762" points="'+pts.map(([k,v])=>x(k)+','+y(v)).join(' ')+'" stroke-width="2" fill="none"/>';
+ for(const [k,v] of pts){
+  const label=[4,6,20,30].includes(k)||(k===10&&!r.after_20);
+  svg+='<circle cx="'+x(k)+'" cy="'+y(v)+'" r="5" fill="'+(v>0?'#006f55':v<0?'#af4429':'#68746e')+'"><title>'+k+' 步　'+num(v)+'</title></circle>';
+  if(label)svg+='<text text-anchor="middle" x="'+x(k)+'" y="'+(y(v)+(k===4?24:-14))+'">'+num(v)+'</text>';
+  if(!k||label)svg+='<text text-anchor="middle" x="'+x(k)+'" y="233">'+k+' 步</text>';
+ }
+ el('timeline').innerHTML=svg+'</svg>';
+ el('sentence').textContent='第 6 步 '+num(r.after_6)+(r.after_20?'　→　第 20 步 '+num(r.after_20):'　·　仅有 10 步记录')+(r.after_30?'　→　第 30 步 '+num(r.after_30):'');
+ rows('early',[['首步结算',r.after_1],['首步现金加预计旧货回款',r.book5],['再计树木和工人',r.joint5],['第 6 步实际',r.after_6]]);
+ if(!r.after_20){for(const id of ['late','flows'])el(id).textContent='存档不足 20 步，未计入这一项。';return}
+ rows('late',[['现金加全部在途碳',+r.early + +r.cargo6],['现金加预计旧货回款',+r.early + +r.bank6],['现金加综合预测',+r.early + +r.net6],['第 20 步实际',r.late]]);
+ rows('flows',[['旧货直接交回己方',r.safe],['旧货换手或交入对方基地',r.contested],['首步后新采碳入库',r.fresh],['树木毛收入',r.gross],['种树及夺树开支的影响',r.investment],['招募开支的影响',r.hiring],['合计',+r.late - +r.early]]);
+}
+function filter(){
+ const panel=el('panel').value, f=el('filter').value;
+ const matches=r=>(!panel||panel===r.panel)&&(!f||f===category(r));
+ const indices=data.map((r,i)=>i).filter(i=>matches(data[i]));
+ const pick=el('which'), prior=pick.value;
+ pick.replaceChildren(...indices.map(i=>new Option(data[i].panel.toUpperCase()+' #'+data[i].case+'　'+data[i].seed+'　·　'+data[i].seat+' 号位',i)));
+ el('pick').firstChild.textContent='分叉起点　'+indices.length+' 组';
+ document.querySelectorAll('section').forEach(s=>s.hidden=!indices.length);
+ if(indices.length){pick.value=prior!==''&&indices.includes(+prior)?prior:indices[0];render()}
+}
+el('panel').onchange=el('filter').onchange=filter;
+el('which').onchange=render;
+filter(); el('which').value=data.findIndex(r=>r.panel==='x7'&&r.case==='16');render();
+</script></body></html>

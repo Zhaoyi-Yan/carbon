@@ -1,0 +1,48 @@
+{
+  "model": "f7848f0dfe4c9a2b12b10c9e9eba23d0e23bb33584592c6c1b2be1a095c6d986",
+  "lanes": "ac304707ecceeaf46800a993a07ae20f1ed8329b38d62ce2599e4a23be4bf462",
+  "ledger": "6ed1e866811eb44ec6ec8905fa334b9090efcbcc7cf1fa4617a70a9d33b61837",
+  "forks": {
+    "x7": "487a9168e7a7961aef6676a6bec156f2098a358bddf8092f46424cca69622662",
+    "g6": "8c093b1ff53b0cb14c767cb7ccf05c44a4e29e5bad7d6b3cf19ce25b0aff3c99",
+    "g9": "bfc9aec5b77d7c4450617b98913f0261328814ebb990b24f1d0c291c3b2dbd71",
+    "g12": "26a6cf56246d74db9279f9565f50dcb331d65bb472609a9e5668b9f30af4db7d"
+  },
+  "archive": {
+    "g4/evidence/actions.jsonl.gz": "b640fb8aeaf7fae030fd5d2dd08f76ea51349050291cad72a90bbad38547a3af",
+    "g4/evidence/confirm/actions.jsonl.gz": "941a3bf90a0f5aba7aff3e4e3b36f948349aaa561ebb15a5b4ee542f21cf95cd",
+    "g8/evidence/actions.jsonl.gz": "6bcdd84dc3c884f7633a56341471e967d16a61ab7e6880e26a788e5377baf4b6",
+    "g11/evidence/actions.jsonl.gz": "4dfabb32f361e86d623c9f058c04010d313f3e42c423f83566bcec7f17b9e0ea"
+  },
+  "replay_panels": [
+    "public",
+    "local",
+    "check"
+  ],
+  "stride": 10,
+  "t0": 30,
+  "history": 7,
+  "view": "side alternates per window, predicts both sides from that single point of view",
+  "horizons": [
+    3,
+    5,
+    10
+  ],
+  "primary": 5,
+  "comparison": {
+    "x7": "same 18 primary decisions as rank.py",
+    "g6": "stored alternative vs original",
+    "g9": "first distinct alternative vs control, sufficient horizon required",
+    "g12": "coordinated clearing vs original, as archived"
+  },
+  "target": "actual change in team cash margin. First step observed, then H forecast steps",
+  "variants": [
+    "transport",
+    "book",
+    "trees",
+    "workers",
+    "joint",
+    "no_fresh"
+  ],
+  "decision": "No use in search. Analyze only after fixed batch. No training or new rollouts."
+}
