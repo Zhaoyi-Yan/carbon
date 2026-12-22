@@ -1,0 +1,16 @@
+{
+  "method": "final",
+  "initial": "43294275a192fddd5e8126323b59b77b313c20ee1292154ee03383bf2a432daa",
+  "code": "ac304707ecceeaf46800a993a07ae20f1ed8329b38d62ce2599e4a23be4bf462",
+  "index": "f3dcb66ccfe6deee7b88b126199fef5e5da79e3cd477e2f662a5a97326190c44",
+  "snapshot": "effe91a570b84db9a25cb53c542873340f872bdb",
+  "filter": "DONE, >=40 turns, exclude all earlier seeds, studies and files",
+  "primary": "pressed 5-step all credits per base; MAE, mean bias, RMSE, zero and >=100 strata",
+  "guardrails": "per panel: MAE lower than old, half, zero; absolute bias <=10; MAE on >=100 no worse than old+10; overall MAE no higher",
+  "test": "check",
+  "reused": [
+    "public",
+    "local",
+    "extra"
+  ]
+}

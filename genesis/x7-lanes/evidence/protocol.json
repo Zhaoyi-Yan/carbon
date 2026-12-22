@@ -1,0 +1,37 @@
+{
+  "forecast_sha": "6f184368582df4cfac6456952b65aed7585424806cd41f9c92a06429967c2349",
+  "old": "a21f2d40b58ab02f9995a53db7ad6abf3361cb451745a0edd99840f98bf9fb51",
+  "old_forecasts": "abf379245f7c62a09ba5b008453a62082d5383878ccdfd6dea5e1418cb54573a",
+  "extra_commit": "1df403fbe6c97fee70928df0e3f8b8a46161cf45",
+  "extra_index": "cc08cf1511e1ffd89570b187a4dd467c0a19b0cddee12cc174b2beac315a1e99",
+  "samples": "previous 172 public and 136 local; gx/current independent replay set excluding duplicate identities/seeds and X7 studies",
+  "names": [
+    "old",
+    "half",
+    "lane",
+    "exchange",
+    "cargo",
+    "combined"
+  ],
+  "flags": [
+    "pressed",
+    "direct",
+    "multiple",
+    "pair",
+    "recent",
+    "marked",
+    "persistent",
+    "stalled"
+  ],
+  "horizons": [
+    3,
+    5,
+    10
+  ],
+  "history": "previous 6 frames and current players only",
+  "primary": "pressed 5-step all credits per base; MAE, mean bias, RMSE, zero and >=100 strata",
+  "guardrails": "per panel: MAE lower than old, half, zero; absolute bias <=10; MAE on >=100 no worse than old+10; overall MAE no higher",
+  "secondary": "existing cargo; gap; 3 and 10 steps; ablate release and marked-load terms; compare non-pressure",
+  "sensitivity": "paired resampling by seed, fixed 2000 bootstrap draws",
+  "decision": "diagnostics only; no search, tuning, matches, training or deployment"
+}

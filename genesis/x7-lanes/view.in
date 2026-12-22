@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>受压基地的回款预测</title>
+<style>
+*{box-sizing:border-box}body{max-width:1130px;margin:auto;padding:3vw;background:#f2f5f2;color:#172f33;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,b{color:#146957;font-weight:650}h1{font-size:clamp(23px,4vw,34px);margin:5px 0}h2{font-size:20px;margin:0}p{color:#475e62;margin:8px 0 13px}
+section{border:1px solid #d7e3db;border-radius:12px;padding:17px;background:white;margin:16px 0}
+.flex{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #aac5bb;border-radius:6px;padding:5px 10px;cursor:pointer;max-width:100%}button.selected{background:#165a4f;color:white}
+.scroll{overflow:auto}table{white-space:nowrap;width:100%;border-collapse:collapse}th,td{padding:7px 10px;border-bottom:1px solid #e6ede9;text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:13px;color:#475e62;background:#f1f6f3}.focus{background:#edf6f2}
+.bar{width:100px;background:#e2eae6;height:10px}.bar i{display:block;height:100%;background:#517993}.focus i{background:#128067}.note{padding:10px;background:#f4f7f5;border-left:3px solid #d5a255;margin-top:15px}small{color:#456366}.neg{color:#9d4422}
+</style>
+<header>CARBON　/　X7　·　回放验证</header>
+<h1>基地受压时，多少碳能安全入库？</h1>
+<div class="flex"><select id="panel" aria-label="回放组" onchange="render()"><option value="check">独立复核 · 399 场</option><option value="extra">首批补充 · 400 场</option><option value="public">前十参赛 · 172 场</option><option value="local">本地 · 136 场</option></select>
+<select id="target" aria-label="目标" onchange="render()"><option value="truth">基地实际入库</option><option value="safe">当前货物安全入库</option></select><div id="buttons"></div></div>
+<section>
+<h2>01　预测偏差与漏掉的大单</h2><p id="sample"></p>
+<div class="scroll"><table><thead><tr><th>方法</th><th>预测均值</th><th>平均偏差</th><th>绝对误差</th><th>越短越准</th><th>零入库误报</th><th>大额识别</th><th>大额误差</th></tr></thead><tbody id="errors"></tbody></table></div>
+<small>受压指敌方载碳不超过 10 的采碳工距基地一格以内。误报率为实收零时预测至少 50 的占比。大额识别率为实收至少 100 时预测至少 50 的占比。误差均为平均绝对误差。</small>
+<div class="note" id="direction"></div>
+</section>
+<section>
+<h2>02　运输判断能否替代现金判断？</h2>
+<p id="ranks"></p>
+<div class="scroll"><table><thead><tr><th>存档分叉</th><th>对手</th><th>旧预测</th><th>新预测</th><th>实际入库差变化</th><th>树净收益差变化</th><th>多花招募费</th><th>现金差变化</th></tr></thead><tbody id="cases"></tbody></table></div>
+<small>本表固定使用先前 18 张图，与上方回放组独立。各列均为干预相对于对照的变化，正数代表我方相对增加。现金差变化等于入库差变化加树净收益差变化，再减去双方招募支出差的变化。仅当预测和实测同号才计对。</small>
+</section>
+<script>
+const data=/*RESULTS*/,el=id=>document.getElementById(id),fmt=n=>(+n).toFixed(1),sign=n=>(n>0?'+':'')+fmt(n),pct=x=>fmt(100*x)+'%';
+const labels={old:'旧路径预测',half:'统一减半',lane:'通道控制',exchange:'通道与兑子',combined:'首轮合并版',gates:'修正空车绕库',motion:'加返程动向',final:'新版（含缴获）'};
+let h=5;
+function render(){
+ const panel=el('panel').value,target=el('target').value,filter=x=>x.panel===panel&&x.target===target&&+x.h===h;
+ const r=data.rows.filter(filter),m=Math.max(...r.map(x=>+x.mae)),z=r[0];
+ el('buttons').innerHTML=[3,5,10].map(t=>'<button class="'+(t===h?'selected':'')+'" onclick="h='+t+';render()">'+t+' 步</button>').join(' ');
+ el('sample').innerHTML=z.n+' 个受压基地观测，实收均值 <b>'+fmt(z.truth)+'</b>。其中 '+z.zero_n+' 个没有入库，'+z.big_n+' 个入库至少 100。';
+ el('errors').innerHTML=r.map(x=>'<tr class="'+(x.method==='final'?'focus':'')+'"><td>'+labels[x.method]+'</td><td>'+fmt(x.pred)+'</td><td>'+sign(x.bias)+'</td><td>'+fmt(x.mae)+'</td><td><div class="bar"><i style="width:'+100*x.mae/m+'%"></i></div></td><td>'+pct(x.zero_fp50)+'</td><td>'+pct(x.big_recall50)+'</td><td>'+fmt(x.big_mae)+'</td></tr>').join('');
+ const g=data.gap.filter(filter),before=g[0],after=g[g.length-1];
+ el('direction').innerHTML='至少一座基地受压的 '+after.n+' 个局面，双方全队入库差的平均绝对误差从 '+fmt(before.gap_mae)+' 降至 <b>'+fmt(after.gap_mae)+'</b>。预测差至少 30 时，方向命中 '+pct(before.correct)+' → '+pct(after.correct)+'，覆盖率 '+pct(before.coverage)+' → '+pct(after.coverage)+'。';
+ const pool=data.cases.filter(x=>+x.pred_steps===h),group={restore:'抢回款',reserve:'预留现金',press:'主动封锁',pair:'两车协同'};
+ const scores=key=>['old','final'].map(a=>pool.filter(x=>x[key]*x[a]>0).length).join(' → ')+' / '+pool.filter(x=>+x[key]!==0).length;
+ el('ranks').textContent='两条分支的第一步按真实存档结算，再预测 '+h+' 步，总计 '+(h+1)+' 步。入库差方向判断正确数 '+scores('bank')+'，现金差方向判断正确数 '+scores('cash')+'。';
+ el('cases').innerHTML=pool.map(r=>'<tr><td>#'+r.case+'　'+group[r.arm]+'</td><td>'+r.foe+'</td>'+['old','final','bank','trees','hire','cash'].map(k=>'<td class="'+(k==='cash'&&r[k]<0?'neg':'')+'">'+sign(r[k])+'</td>').join('')+'</tr>').join('');
+}
+render();
+</script></html>
