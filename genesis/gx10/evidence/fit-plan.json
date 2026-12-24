@@ -1,0 +1,26 @@
+{
+  "seed": 102401,
+  "epochs": 14,
+  "batch": 384,
+  "lr": 0.00016,
+  "kl": 0.8,
+  "drift": 0.012,
+  "scale": 0.18,
+  "score": 0.14,
+  "choose": "minimize validation pairwise loss including KL and drift, before reading test, report even if nonpositive",
+  "loss": "weighted logistic on change in paired log odds vs parent. Advantage=tanh((two-sided win change + .14 * change in asinh score)/.18).",
+  "keys": [
+    "dec.m2",
+    "dec.m2b",
+    "pol.stay",
+    "pol.dir",
+    "pol.sb",
+    "pol.db",
+    "rec.w",
+    "rec.b"
+  ],
+  "script": "bd77e11bdf22e2e6d288a8f7cee14e5cf84c18b200d8b74faf2352d71c2fe210",
+  "plan": "d5b550eac6ab5eb931af00f790b10b4a477af06aae9dee4cd86aa48579fc6e66",
+  "collector": "2dd96dccf7e9204bd16be60d1debf13ceb04eb5698441df56958498ddde574bb",
+  "core": "073130ef42acdf9a51f2dfb62e516950651da6c43cb177ef78c41a14f302a695"
+}

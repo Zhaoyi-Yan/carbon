@@ -1,0 +1,404 @@
+{
+  "schedule": "0270b78cd4c284bafe6782bbce6cbeea6f5fd8b0e7156cb544aae0ae00771261",
+  "engine": "0fef48294793290f1abf2a4d8f7c464e988c12b7c40f242a2079dc1dc38a3c9c",
+  "raw": "b592adaddaf7bfb0e779ecdcc495eca39edbf9f96ef19712ca2f6209d6c94afc",
+  "csv": "7249d96146492afcc4fbb4fd8c4b2517000b6a12ab39230a4397e567e42710f5",
+  "script": "0ed5fbf9fff1a42693ab2512ed85078ad8f9cceccf797f3b5c5e47c899a643d3",
+  "all": {
+    "W": 30,
+    "D": 2,
+    "L": 8,
+    "fault": 0
+  },
+  "paired": {
+    "W": 30,
+    "D": 2,
+    "L": 8,
+    "fault": 0
+  },
+  "timing": {
+    "calls": 11960,
+    "max": 0.11028791702119634,
+    "mean": 0.03420783438641258,
+    "slow": 0,
+    "failures": 0
+  },
+  "versus": {
+    "X8-safe": {
+      "all": {
+        "W": 9,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "full_games": {
+        "W": 9,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "paired": {
+        "W": 9,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "left": {
+        "W": 4,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "right": {
+        "W": 5,
+        "D": 0,
+        "L": 0,
+        "fault": 0
+      },
+      "n_pairs": 5,
+      "map_positive": 4,
+      "map_interval": [
+        -2494.4,
+        1740.28
+      ],
+      "games": 10,
+      "pair_means": [
+        {
+          "seed": 493387539,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            659.54,
+            1000.45
+          ],
+          "valid": true,
+          "mean": 829.995
+        },
+        {
+          "seed": 1533790234,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            704.2,
+            1970.42
+          ],
+          "valid": true,
+          "mean": 1337.31
+        },
+        {
+          "seed": 1638029244,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            91.08,
+            1747.44
+          ],
+          "valid": true,
+          "mean": 919.26
+        },
+        {
+          "seed": 1710694669,
+          "seat0": "L",
+          "seat1": "W",
+          "margins": [
+            -11765.15,
+            2005.61
+          ],
+          "valid": true,
+          "mean": -4879.77
+        },
+        {
+          "seed": 1887461447,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            1874.75,
+            2760.02
+          ],
+          "valid": true,
+          "mean": 2317.385
+        }
+      ],
+      "results": {
+        "margin": 104.836,
+        "bank": 106.473,
+        "tree": 184.363,
+        "hire": -186.0,
+        "t0_50": 77.825,
+        "t50_100": 157.122,
+        "t100_250": -268.122,
+        "t250_279": -250.405,
+        "t279_299": 388.416
+      }
+    },
+    "Tingchao": {
+      "all": {
+        "W": 9,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "full_games": {
+        "W": 9,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "paired": {
+        "W": 9,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "left": {
+        "W": 5,
+        "D": 0,
+        "L": 0,
+        "fault": 0
+      },
+      "right": {
+        "W": 4,
+        "D": 0,
+        "L": 1,
+        "fault": 0
+      },
+      "n_pairs": 5,
+      "map_positive": 5,
+      "map_interval": [
+        899.98,
+        1847.65
+      ],
+      "games": 10,
+      "pair_means": [
+        {
+          "seed": 493387539,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            172.24,
+            1228.58
+          ],
+          "valid": true,
+          "mean": 700.41
+        },
+        {
+          "seed": 1533790234,
+          "seat0": "W",
+          "seat1": "L",
+          "margins": [
+            2463.85,
+            -160.95
+          ],
+          "valid": true,
+          "mean": 1151.45
+        },
+        {
+          "seed": 1638029244,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            1966.81,
+            2656.76
+          ],
+          "valid": true,
+          "mean": 2311.785
+        },
+        {
+          "seed": 1710694669,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            769.38,
+            1397.03
+          ],
+          "valid": true,
+          "mean": 1083.205
+        },
+        {
+          "seed": 1887461447,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            586.22,
+            2044.7
+          ],
+          "valid": true,
+          "mean": 1315.46
+        }
+      ],
+      "results": {
+        "margin": 1312.462,
+        "bank": 902.065,
+        "tree": 593.397,
+        "hire": -183.0,
+        "t0_50": 86.983,
+        "t50_100": 370.424,
+        "t100_250": 455.774,
+        "t250_279": 35.581,
+        "t279_299": 363.7
+      }
+    },
+    "PPO-v373-net": {
+      "all": {
+        "W": 12,
+        "D": 2,
+        "L": 6,
+        "fault": 0
+      },
+      "full_games": {
+        "W": 12,
+        "D": 2,
+        "L": 6,
+        "fault": 0
+      },
+      "paired": {
+        "W": 12,
+        "D": 2,
+        "L": 6,
+        "fault": 0
+      },
+      "left": {
+        "W": 6,
+        "D": 1,
+        "L": 3,
+        "fault": 0
+      },
+      "right": {
+        "W": 6,
+        "D": 1,
+        "L": 3,
+        "fault": 0
+      },
+      "n_pairs": 10,
+      "map_positive": 6,
+      "map_interval": [
+        -2.61,
+        724.89
+      ],
+      "games": 20,
+      "pair_means": [
+        {
+          "seed": 345130698,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            1133.56,
+            1133.56
+          ],
+          "valid": true,
+          "mean": 1133.56
+        },
+        {
+          "seed": 493387539,
+          "seat0": "D",
+          "seat1": "D",
+          "margins": [
+            0.0,
+            0.0
+          ],
+          "valid": true,
+          "mean": 0.0
+        },
+        {
+          "seed": 509622210,
+          "seat0": "L",
+          "seat1": "L",
+          "margins": [
+            -3.52,
+            -3.52
+          ],
+          "valid": true,
+          "mean": -3.52
+        },
+        {
+          "seed": 730822369,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            177.26,
+            177.26
+          ],
+          "valid": true,
+          "mean": 177.26
+        },
+        {
+          "seed": 1533790234,
+          "seat0": "L",
+          "seat1": "L",
+          "margins": [
+            -41.22,
+            -41.22
+          ],
+          "valid": true,
+          "mean": -41.22
+        },
+        {
+          "seed": 1583551949,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            12.86,
+            12.86
+          ],
+          "valid": true,
+          "mean": 12.86
+        },
+        {
+          "seed": 1638029244,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            1177.22,
+            1177.22
+          ],
+          "valid": true,
+          "mean": 1177.22
+        },
+        {
+          "seed": 1710694669,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            1293.35,
+            1293.35
+          ],
+          "valid": true,
+          "mean": 1293.35
+        },
+        {
+          "seed": 1830372391,
+          "seat0": "W",
+          "seat1": "W",
+          "margins": [
+            129.95,
+            129.95
+          ],
+          "valid": true,
+          "mean": 129.95
+        },
+        {
+          "seed": 1887461447,
+          "seat0": "L",
+          "seat1": "L",
+          "margins": [
+            -462.23,
+            -462.23
+          ],
+          "valid": true,
+          "mean": -462.23
+        }
+      ],
+      "results": {
+        "margin": 341.723,
+        "bank": 239.751,
+        "tree": 50.972,
+        "hire": 51.0,
+        "t0_50": -7.178,
+        "t50_100": 77.56,
+        "t100_250": -1.707,
+        "t250_279": 293.156,
+        "t279_299": -20.108
+      }
+    }
+  }
+}
